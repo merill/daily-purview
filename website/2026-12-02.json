@@ -1,0 +1,232 @@
+{
+  "newFiles": [],
+  "modifiedFiles": [
+    {
+      "filename": "Purview/copilot-in-purview-posture-agent-get-started.md",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 2,
+      "changes": 6,
+      "patch": "diff --git a/Purview/copilot-in-purview-posture-agent-get-started.md b/Purview/copilot-in-purview-posture-agent-get-started.md\nindex c125635..d16a681 100644\n--- a/Purview/copilot-in-purview-posture-agent-get-started.md\n+++ b/Purview/copilot-in-purview-posture-agent-get-started.md\n@@ -41,11 +41,9 @@ source_path: Purview/copilot-in-purview-posture-agent-get-started.md\n cmProducts:\n - https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea\n - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03921bea-3752-4ddc-98c2-5aa70db91565\n-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5\n spProducts:\n - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492\n - https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/09911d3e-3eb9-4c8d-ab86-ce80d8d36bbd\n-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132\n platformId: 51d08a71-a569-560a-f61e-6e623fd724aa\n ---\n \n@@ -89,6 +87,10 @@ If you enable and deploy the agent with your organizational user account, see Pe\n \r\n There are different permissions and roles needed to perform different functions with the agent. For more information, see [Permissions in the Microsoft Purview portal](purview-permissions), and [Roles and role groups in the Microsoft Purview portals](/en-us/microsoft-365/security/office-365-security/permissions-in-the-security-and-compliance-center).\r\n \r\n+Note\r\n+\r\n+While in use, the Microsoft Purview Data Security Posture Agent may create investigations in Data Security Investigations or cases in eDiscovery which are hidden from view.\r\n+\r\n #### Permissions for deploying the Posture Agent\r\n \r\n Use an account that has **the following roles as described** in the table.\r\n",
+      "baseCommitSha": "6c5242ad93f6103d387d479abbd29799a054656e",
+      "commitSha": "470bec6ec65e2d58f66a86b614d5ac25659a4273",
+      "commitMessage": "Mirror Learn: 3 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-01 07:00:34 +0000",
+      "githubUrl": "https://github.com/merill/purview-docs-mirror/blob/main/Purview/copilot-in-purview-posture-agent-get-started.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/purview/copilot-in-purview-posture-agent-get-started",
+      "eventId": "purview-docs:470bec6ec65e2d58f66a86b614d5ac25659a4273:modified:Purview/copilot-in-purview-posture-agent-get-started.md",
+      "firstSeenAt": "2026-12-02T05:57:55.620Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "Posture Agent may create hidden investigations or eDiscovery cases",
+        "summary": "The documentation now states that, while in use, the Microsoft Purview Data Security Posture Agent may create investigations in Data Security Investigations or cases in eDiscovery that are hidden from view.",
+        "adminImpact": "Administrators may not see these agent-created investigations or cases when reviewing the respective areas.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "Purview/dlp-ol365-win32-policy-tips.md",
+      "status": "modified",
+      "additions": 8,
+      "deletions": 2,
+      "changes": 10,
+      "patch": "diff --git a/Purview/dlp-ol365-win32-policy-tips.md b/Purview/dlp-ol365-win32-policy-tips.md\nindex 3f21fcf..ad455a9 100644\n--- a/Purview/dlp-ol365-win32-policy-tips.md\n+++ b/Purview/dlp-ol365-win32-policy-tips.md\n@@ -7,10 +7,12 @@ feedback_system: None\n uhfHeaderId: MSDocsHeader-Purview\n f1.keywords:\n - CSH\n-ms.author: kreagle\n+ms.author: joibarr\n author: k-reagle\n manager: laurawi\n-ms.date: 2026-08-04T00:00:00.0000000Z\n+ms.date: 2026-11-30T00:00:00.0000000Z\n+ai-usage: ai-assisted\n+ms.custom: msecd-doc-authoring-1032\n audience: Admin\n search.appverid: MET150\n ms.topic: reference\n@@ -758,6 +760,10 @@ For more information on sensitivity labels, see [Learn about sensitivity labels]\n \r\n The oversharing dialog is available in DLP for Outlook desktop for E5 users. When enabled in a DLP rule, this feature displays popups for warning, override, or block actions to end users who are sharing labeled or sensitive emails in Outlook desktop.\r\n \r\n+Note\r\n+\r\n+**Custom compliance URL**: To show a rule-specific \"Learn more\" link in the oversharing dialog, set **NotifyPolicyTipUrl** on the DLP rule. Also set **NotifyPolicyTipDisplayOption** to **Dialog**. Without **Dialog**, users see the organization-wide URL from `Set-PolicyConfig -ComplianceUrl`.\r\n+\r\n For information about legacy AIP Add-in, see [admin guide for the AIP client](/en-us/azure/information-protection/rms-client/clientv2-admin-guide-customizations#implement-pop-up-messages-in-outlook-that-warn-justify-or-block-emails-being-sent).\r\n \r\n There are multiple types of oversharing dialogs that can be presented to your users.\r\n",
+      "baseCommitSha": "6c5242ad93f6103d387d479abbd29799a054656e",
+      "commitSha": "470bec6ec65e2d58f66a86b614d5ac25659a4273",
+      "commitMessage": "Mirror Learn: 3 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-01 07:00:34 +0000",
+      "githubUrl": "https://github.com/merill/purview-docs-mirror/blob/main/Purview/dlp-ol365-win32-policy-tips.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/purview/dlp-ol365-win32-policy-tips",
+      "eventId": "purview-docs:470bec6ec65e2d58f66a86b614d5ac25659a4273:modified:Purview/dlp-ol365-win32-policy-tips.md",
+      "firstSeenAt": "2026-12-02T05:57:55.634Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "Documentation adds guidance for rule-specific DLP links",
+        "summary": "The page now explains how to display a rule-specific “Learn more” URL by setting NotifyPolicyTipUrl and NotifyPolicyTipDisplayOption to Dialog. Without Dialog, users see the organization-wide URL configured with Set-PolicyConfig -ComplianceUrl.",
+        "adminImpact": "Administrators configuring DLP oversharing dialogs can use these settings to control the link shown to users.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "Purview/dlp-policy-tips-reference.md",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 4,
+      "changes": 11,
+      "patch": "diff --git a/Purview/dlp-policy-tips-reference.md b/Purview/dlp-policy-tips-reference.md\nindex d42b673..e09dc39 100644\n--- a/Purview/dlp-policy-tips-reference.md\n+++ b/Purview/dlp-policy-tips-reference.md\n@@ -6,10 +6,11 @@ breadcrumb_path: /purview/breadcrumb/toc.json\n feedback_system: Standard\n uhfHeaderId: MSDocsHeader-Purview\n f1.keywords: CSH\n-ms.author: kreagle\n+ms.author: joibarr\n author: k-reagle\n manager: laurawi\n-ms.date: 2025-09-03T00:00:00.0000000Z\n+ms.date: 2026-11-30T00:00:00.0000000Z\n+ai-usage: ai-assisted\n audience: Admin\n ms.topic: reference\n ms.service: purview\n@@ -23,7 +24,7 @@ ms.collection:\n - SPO_Content\n recommendations: false\n description: Learn how to add a policy tip to a data loss prevention (DLP) policy notify a user that they're working with content that conflicts with a DLP policy.\n-ms.custom: seo-marvel-apr2021\n+ms.custom: seo-marvel-apr2021, msecd-doc-authoring-1032\n locale: en-us\n document_id: df40ebef-197d-85f5-7ef6-53cd6eaf106f\n document_version_independent_id: df40ebef-197d-85f5-7ef6-53cd6eaf106f\n@@ -79,7 +80,9 @@ This short table highlights some common DLP support for policy tips across Outlo\n | [Microsoft provided sensitive information types (SIT)](sit-sensitive-information-type-learn-about) | Yes | Yes | Yes |\r\n | [Custom SITs](sit-create-a-custom-sensitive-information-type) | Yes | Yes | Yes |\r\n | [Exact data match SITs](sit-learn-about-exact-data-match-based-sits) | Yes | Yes | Yes |\r\n-| [Custom compliance URL to further educate end users](dlp-policy-reference#policy-tips-and-user-notifications-configuration-options) | Yes | No | No |\r\n+| [Custom compliance URL to further educate end users](dlp-policy-reference#policy-tips-and-user-notifications-configuration-options) | Yes^1^ | No | No |\r\n+\r\n+^1^ Configure the URL with the **NotifyPolicyTipUrl** parameter on the DLP rule. The rule-specific URL is shown only in the policy tip popup dialog. Set **NotifyPolicyTipDisplayOption** to **Dialog** to enable the popup dialog. Outlook on the web shows the organization-wide URL set with `Set-PolicyConfig -ComplianceUrl`.\r\n \r\n ## Support Matrix for DLP policy tips across Microsoft apps\r\n \r\n",
+      "baseCommitSha": "6c5242ad93f6103d387d479abbd29799a054656e",
+      "commitSha": "470bec6ec65e2d58f66a86b614d5ac25659a4273",
+      "commitMessage": "Mirror Learn: 3 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-01 07:00:34 +0000",
+      "githubUrl": "https://github.com/merill/purview-docs-mirror/blob/main/Purview/dlp-policy-tips-reference.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/purview/dlp-policy-tips-reference",
+      "eventId": "purview-docs:470bec6ec65e2d58f66a86b614d5ac25659a4273:modified:Purview/dlp-policy-tips-reference.md",
+      "firstSeenAt": "2026-12-02T05:57:55.648Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "Custom DLP compliance URL behavior is now documented",
+        "summary": "The documentation adds a footnote explaining that rule-specific URLs use NotifyPolicyTipUrl, appear only in the policy tip dialog, and require NotifyPolicyTipDisplayOption to be set to Dialog. It also documents the Outlook on the web URL behavior.",
+        "adminImpact": "Administrators can use these details to verify how custom compliance URLs are configured and displayed.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    }
+  ],
+  "deletedFiles": [],
+  "messageCenterItems": [
+    {
+      "id": "MC1574655",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-01",
+      "title": "Microsoft Purview | Data Lifecycle Management - Support version trimming for retained data in OneDrive and SharePoint",
+      "summary": "Microsoft Purview now supports trimming retained file versions in OneDrive and SharePoint to reduce storage bloat without breaking compliance. Admins with proper RBAC can enable this policy from December 2026 (preview) and January 2027 (general availability) to save costs while maintaining legal holds.",
+      "product": {
+        "slug": "purview",
+        "name": "Microsoft Purview",
+        "short": "Purview",
+        "learn": "https://learn.microsoft.com/en-us/purview/",
+        "icon": "purview.svg"
+      },
+      "topic": {
+        "slug": "general",
+        "name": "General",
+        "icon": "/assets/topics/general.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1574655/",
+      "originalUrl": "https://mc.merill.net/message/MC1574655",
+      "body": "<p><b><b>What and Why:</b></b></p><p>Let tenants trim file-version bloat created by retention, without breaking compliance promises. SharePoint/compliance admins at large, regulated enterprises must cap and reclaim storage consumed by retained file versions, while keeping legal-hold and records promises intact. Admins with appropriate Purview RBAC can enable version cleanup for ODB/SPO content even when retention policies are in effect. This would be a policy scoped setting that essentially overrides the default behavior where all versions are retained. When turned on, SharePoint's version management will be permitted to trim file versions per the defined limits except for specific protected cases.</p><p><b><b>Rollout Schedule:</b></b></p><p>Public Preview: We will begin rolling out early December 2026 and expect to complete by mid-January 2027.</p><p>General Availability (Global): We will begin rolling out mid January 2027 and expect to complete by mid February 2027.</p><p><b><b>Impact on Your Organization:</b></b></p><p>Save cost and clear space by deleting unwanted versions of files while compliant.</p><p><b><b>Action Required/Recommendations:</b></b></p><p>Admins may read the <a href=\"https://learn.microsoft.com/en-us/sharepoint/trim-versions#version-trim-modes\" rel=\"noopener noreferrer\">Trim existing versions - SharePoint in Microsoft 365 | Microsoft Learn</a> guide around Version Trimming in ODSP.</p><p><b><b>Compliance considerations:</b></b></p><p>No compliance considerations identified, review as appropriate for your organization.</p>",
+      "category": "planForChange",
+      "services": [
+        "Microsoft Purview"
+      ],
+      "tags": [
+        "New feature",
+        "Admin impact"
+      ],
+      "startDate": "2026-12-01T01:02:28Z",
+      "endDate": "2027-04-01T07:00:00Z",
+      "lastModifiedDateTime": "2026-12-01T01:02:47.647Z",
+      "version": "2026-12-01T01:02:47.647Z",
+      "eventId": "message-center:MC1574655:2026-12-01T01:02:47.647Z",
+      "firstSeenAt": "2026-12-02T05:58:09.446Z"
+    },
+    {
+      "id": "MC999442",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-01",
+      "title": "Microsoft Purview | Data Lifecycle Management: Retention based on “last accessed” for OneDrive and SharePoint files",
+      "summary": "Microsoft Purview will enable retention policies in OneDrive and SharePoint based on the \"last accessed\" date for Office files, starting preview in late January 2027 and general availability in early March 2027. This helps delete obsolete data and improve Microsoft 365 Copilot responses, with no admin action needed before rollout.",
+      "product": {
+        "slug": "purview",
+        "name": "Microsoft Purview",
+        "short": "Purview",
+        "learn": "https://learn.microsoft.com/en-us/purview/",
+        "icon": "purview.svg"
+      },
+      "topic": {
+        "slug": "general",
+        "name": "General",
+        "icon": "/assets/topics/general.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC999442/",
+      "originalUrl": "https://mc.merill.net/message/MC999442",
+      "body": "<p>Updated November 30, 2026: We have updated the timeline. Thank you for your patience.</p><p>Enable admins to apply retention policy or retention label in OneDrive and SharePoint for files that have not been accessed by anyone in the organization after a period of time. In this release, users will be able to set up delete policies based on Last Accessed Date of Office file types. Non-office file types are not supported in this release.</p><p>This message is associated with Microsoft 365 Roadmap ID <a href=\"https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=472030\" rel=\"noopener noreferrer\">472030</a>.</p><p><b>When this will happen:</b></p><p>Preview: We will begin rolling out late January 2027 (previously mid-January) and expect to complete by early March 2027 (previously late February)</p><p>General Availability (Worldwide): We will begin rolling out early March 2027 (previously late February) and expect to complete by early April 2027 (previously late March)</p><p><b>How this will affect your organization:</b></p><p>This feature will help delete obsolete data, which will improve the quality and relevance of Microsoft 365 Copilot responses.</p><p>This feature will be available by default.</p><p>After the rollout, admins can use the retention control <i>When items were last accessed</i> when configuring labels and policies.</p><p><i>Retention settings</i> page in Purview with the new “last accessed” option for retention policies:</p><p></p><p><b>What you need to do to prepare:</b></p><p>This rollout will happen automatically by the specified date with no admin action required before the rollout. Review your current configuration to determine the impact for your organization. You may want to notify your users about this change and update any relevant documentation.</p><p>Before rollout, we will update this post with new documentation.</p>",
+      "category": "planForChange",
+      "services": [
+        "Microsoft Purview"
+      ],
+      "tags": [
+        "Updated message",
+        "New feature",
+        "Admin impact"
+      ],
+      "startDate": "2025-02-07T00:43:46Z",
+      "endDate": "2027-05-10T07:00:00Z",
+      "lastModifiedDateTime": "2026-12-01T00:40:12.903Z",
+      "version": "2026-12-01T00:40:12.903Z",
+      "eventId": "message-center:MC999442:2026-12-01T00:40:12.903Z",
+      "firstSeenAt": "2026-12-02T05:58:09.446Z"
+    },
+    {
+      "id": "MC1486289",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-11-30",
+      "title": "Microsoft Purview |Unified Classification Management Experience",
+      "summary": "Microsoft Purview will launch a unified Classification Management experience, consolidating classifier management for admins. Public preview starts October 2026; general availability begins March 2027. Admins can manage sensitive info types, Exact Data Match, trainable classifiers, and document fingerprinting in one portal with group-based controls via Entra ID.",
+      "product": {
+        "slug": "purview",
+        "name": "Microsoft Purview",
+        "short": "Purview",
+        "learn": "https://learn.microsoft.com/en-us/purview/",
+        "icon": "purview.svg"
+      },
+      "topic": {
+        "slug": "classification",
+        "name": "Labels and classification",
+        "icon": "/assets/topics/classification.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1486289/",
+      "originalUrl": "https://mc.merill.net/message/MC1486289",
+      "body": "<p>Updated November 30, 2026: We have updated the timeline. Thank you for your patience.&nbsp;</p><p><b><b>What and Why:</b></b></p><p>Microsoft Purview is introducing a unified Classification Management experience that brings classifier management into one consistent experience, helping admins discover and manage their organization's classifiers.</p><p>This message is associated with Microsoft 365 Roadmap ID 570844</p><p><b><b>Rollout Schedule:</b></b></p><p>General Availability (Worldwide): We will begin rolling out March 2027 (previously mid-November 2026) and expect to complete by end of March 2027 (previously late November 2026).</p><p>Public Preview (Worldwide): We will begin rolling out on early October 2026 and expect to complete by mid-October 2026.</p><p><b><b>Impact on Your Organization:</b></b></p><p>Admins will have a unified experience for discovering and managing classifiers in the Microsoft Purview portal, bringing sensitive information types, Exact Data Match classifiers, trainable classifiers, and document fingerprinting together in a consistent management experience.</p><p><b><b>Action Required/Recommendations:</b></b></p><p>Plan to review the unified Classifiers experience in the Microsoft Purview portal when it becomes available. Use the product tour and teaching bubbles to learn about the experience, then explore search, filters, and classifier details to find and understand the classifiers your organization uses.</p><p>When creating a classifier, use the guidance in the creation experience to choose between sensitive information types (SITs), Exact Data Match (EDM), trainable classifiers, and document fingerprinting based on your scenario.</p><p><b>Picture1</b></p><p><b><b>Compliance considerations:</b></b></p><table><tbody><tr><td>Does the change include an admin control and, can it be controlled through Entra ID group membership?</td><td>Yes. The feature includes or affects admin controls, policies, permissions, roles, authentication, or management settings as described in this message. Review the linked documentation or admin center controls for group-based configuration support.</td></tr></tbody></table>",
+      "category": "stayInformed",
+      "services": [
+        "Microsoft Purview"
+      ],
+      "tags": [
+        "Updated message",
+        "New feature",
+        "Admin impact"
+      ],
+      "startDate": "2026-10-02T22:20:00Z",
+      "endDate": "2027-05-03T08:00:00Z",
+      "lastModifiedDateTime": "2026-11-30T23:21:32.787Z",
+      "version": "2026-11-30T23:21:32.787Z",
+      "eventId": "message-center:MC1486289:2026-11-30T23:21:32.787Z",
+      "firstSeenAt": "2026-12-02T05:58:09.446Z"
+    }
+  ],
+  "summary": {
+    "totalCommits": 1,
+    "totalFiles": 3,
+    "authors": [
+      "github-actions[bot]"
+    ]
+  },
+  "englishSummary": {
+    "overview": "Today's report includes 0 new, 3 updated, and 0 removed Microsoft Purview documentation files across 1 documentation area.",
+    "groups": [
+      {
+        "category": "Doc update",
+        "title": "Microsoft Purview",
+        "summary": "The documentation now states that, while in use, the Microsoft Purview Data Security Posture Agent may create investigations in Data Security Investigations or cases in eDiscovery that are hidden from view. The page now explains how to display a rule-specific “Learn more” URL by setting NotifyPolicyTipUrl and NotifyPolicyTipDisplayOption to Dialog. Without Dialog, users see the organization-wide URL configured with Set-PolicyConfig -ComplianceUrl. The documentation adds a footnote explaining that rule-specific URLs use NotifyPolicyTipUrl, appear only in the policy tip dialog, and require NotifyPolicyTipDisplayOption to be set to Dialog. It also documents the Outlook on the web URL behavior.",
+        "sourceFiles": [
+          "Purview/copilot-in-purview-posture-agent-get-started.md",
+          "Purview/dlp-ol365-win32-policy-tips.md",
+          "Purview/dlp-policy-tips-reference.md"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "category": "Doc update",
+        "headline": "Microsoft Purview",
+        "detail": "The documentation now states that, while in use, the Microsoft Purview Data Security Posture Agent may create investigations in Data Security Investigations or cases in eDiscovery that are hidden from view. The page now explains how to display a rule-specific “Learn more” URL by setting NotifyPolicyTipUrl and NotifyPolicyTipDisplayOption to Dialog. Without Dialog, users see the organization-wide URL configured with Set-PolicyConfig -ComplianceUrl. The documentation adds a footnote explaining that rule-specific URLs use NotifyPolicyTipUrl, appear only in the policy tip dialog, and require NotifyPolicyTipDisplayOption to be set to Dialog. It also documents the Outlook on the web URL behavior."
+      }
+    ],
+    "generatedBy": "fallback"
+  }
+}

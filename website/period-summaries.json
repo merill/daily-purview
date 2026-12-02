@@ -567,6 +567,40 @@
         "outputTokens": 3152,
         "costUsd": 0.004133
       }
+    },
+    "2026-12-02": {
+      "headline": "Purview Posture Agent guidance flags hidden investigations and eDiscovery cases",
+      "overview": "Today’s three updates are documentation-led, with the clearest operational implication in Copilot in Purview: guidance now says the Microsoft Purview Data Security Posture Agent may create investigations in Data Security Investigations or cases in eDiscovery that are hidden from view. Two Data Loss Prevention pages align instructions for rule-specific “Learn more” links, including the required Dialog setting and Outlook on the web handling.",
+      "adminImpact": "Reviewers may not see agent-created investigations or cases in the respective areas. For DLP oversharing dialogs, administrators can set NotifyPolicyTipUrl together with NotifyPolicyTipDisplayOption to Dialog to expose a rule-specific link; without Dialog, users get the organization-wide URL set by Set-PolicyConfig -ComplianceUrl. The reference update also documents the Outlook on the web URL behavior.",
+      "keyChanges": [
+        {
+          "title": "Posture Agent activity may be hidden in investigations and eDiscovery",
+          "detail": "The getting-started guidance now states that, while in use, the Microsoft Purview Data Security Posture Agent may create investigations in Data Security Investigations or cases in eDiscovery that are hidden from view.",
+          "product": "Purview",
+          "sourceId": "doc-2026-12-02-copilot-in-purview-posture-agent-get-started-01"
+        },
+        {
+          "title": "DLP policy tips now specify the rule-specific URL switch",
+          "detail": "The Win32 policy-tip guidance explains that administrators must set NotifyPolicyTipUrl and NotifyPolicyTipDisplayOption to Dialog to display a rule-specific “Learn more” URL. Without Dialog, users see the organization-wide URL configured with Set-PolicyConfig -ComplianceUrl.",
+          "product": "Data Loss Prevention",
+          "sourceId": "doc-2026-12-02-dlp-ol365-win32-policy-tips-02"
+        },
+        {
+          "title": "DLP reference adds URL-display and Outlook on the web details",
+          "detail": "A new footnote states that rule-specific URLs use NotifyPolicyTipUrl, appear only in the policy-tip dialog, and require NotifyPolicyTipDisplayOption to be set to Dialog. The reference also documents the Outlook on the web URL behavior.",
+          "product": "Data Loss Prevention",
+          "sourceId": "doc-2026-12-02-dlp-policy-tips-reference-03"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-02T05:58:09.685Z",
+      "usage": {
+        "inputTokens": 1315,
+        "outputTokens": 1957,
+        "costUsd": 0.002611
+      }
     }
   },
   "weeks": {
@@ -753,6 +787,52 @@
         "outputTokens": 6705,
         "costUsd": 0.008846
       }
+    },
+    "2026-11-30": {
+      "headline": "Purview schedules version trimming and last-accessed retention for OneDrive and SharePoint",
+      "overview": "Microsoft is sequencing two Data Lifecycle Management changes for OneDrive and SharePoint: retained-version trimming in preview in December 2026 and general availability in January 2027, followed by last-accessed retention in preview in late January and general availability in early March. A unified Classification Management experience is also timed for March 2027, consolidating classifier controls. The documentation updates add an operational visibility caveat for Posture Agent-created investigations and eDiscovery cases and specify how DLP policy tips display rule-specific links.",
+      "adminImpact": "Version trimming requires appropriate RBAC and is intended to reduce storage bloat while maintaining compliance and legal holds; last-accessed retention requires no administrator action before rollout. Classification administrators will be able to manage sensitive info types, Exact Data Match, trainable classifiers, and document fingerprinting in one portal with Entra ID group-based controls. When reviewing Data Security Investigations or eDiscovery, remember that Posture Agent-created items may be hidden from view. For DLP oversharing dialogs, use NotifyPolicyTipUrl together with NotifyPolicyTipDisplayOption set to Dialog for a rule-specific Learn more link; otherwise users see the organization-wide URL configured with Set-PolicyConfig -ComplianceUrl.",
+      "keyChanges": [
+        {
+          "title": "Retained-version trimming targets OneDrive and SharePoint storage bloat",
+          "detail": "Microsoft Purview Data Lifecycle Management will support trimming retained file versions in OneDrive and SharePoint without breaking compliance. The capability is scheduled for preview from December 2026 and general availability in January 2027; administrators with appropriate RBAC can enable it.",
+          "product": "Purview",
+          "sourceId": "MC1574655"
+        },
+        {
+          "title": "Last-accessed retention adds a new basis for Office file policies",
+          "detail": "Retention policies for Office files in OneDrive and SharePoint will be able to use the last-accessed date. Preview is planned for late January 2027 and general availability for early March 2027, with no administrator action needed before rollout.",
+          "product": "Purview",
+          "sourceId": "MC999442"
+        },
+        {
+          "title": "Unified Classification Management consolidates classifier administration",
+          "detail": "The planned experience brings sensitive info types, Exact Data Match, trainable classifiers, and document fingerprinting into one portal, with group-based controls through Microsoft Entra ID. The announcement sets public preview at October 2026 and general availability at March 2027.",
+          "product": "Purview",
+          "sourceId": "MC1486289"
+        },
+        {
+          "title": "Posture Agent guidance flags investigations and cases hidden from view",
+          "detail": "The updated Copilot in Purview Posture Agent guidance states that, while the agent is in use, it may create investigations in Data Security Investigations or cases in eDiscovery that are hidden from view.",
+          "product": "Purview",
+          "sourceId": "doc-2026-12-02-copilot-in-purview-posture-agent-get-started-01"
+        },
+        {
+          "title": "Updated DLP guidance specifies rule-specific policy-tip links",
+          "detail": "The DLP guidance now specifies that NotifyPolicyTipUrl displays a rule-specific Learn more URL only when NotifyPolicyTipDisplayOption is set to Dialog. Without Dialog, users see the organization-wide URL configured with Set-PolicyConfig -ComplianceUrl.",
+          "product": "Data Loss Prevention",
+          "sourceId": "doc-2026-12-02-dlp-ol365-win32-policy-tips-02"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-02T05:58:09.685Z",
+      "usage": {
+        "inputTokens": 1518,
+        "outputTokens": 4082,
+        "costUsd": 0.005202
+      }
     }
   },
   "months": {
@@ -801,10 +881,50 @@
         "outputTokens": 7568,
         "costUsd": 0.010465
       }
+    },
+    "2026-12": {
+      "headline": "Purview schedules retained-version trimming and last-accessed retention for SharePoint and OneDrive",
+      "overview": "December brings two Data Lifecycle Management rollouts for OneDrive and SharePoint: retained file-version trimming is slated for preview in December 2026 and general availability in January 2027, while retention based on Office-file last-accessed dates is slated for preview in late January and general availability in early March. The other updates provide operational guidance for hidden Posture Agent investigations and eDiscovery cases and for configuring rule-specific DLP policy-tip links.",
+      "adminImpact": "Administrators with the appropriate RBAC can enable retained-version trimming during preview; the capability is intended to reduce storage bloat while maintaining compliance and legal holds. No action is required before the last-accessed retention rollout. When reviewing Data Security Investigations or eDiscovery, account for agent-created items that may be hidden. For DLP policy tips, use NotifyPolicyTipUrl with NotifyPolicyTipDisplayOption set to Dialog for a rule-specific link; otherwise users see the organization-wide URL configured with Set-PolicyConfig -ComplianceUrl.",
+      "keyChanges": [
+        {
+          "title": "Retained-version trimming targets OneDrive and SharePoint storage bloat",
+          "detail": "Data Lifecycle Management supports trimming retained file versions without breaking compliance or legal holds. The capability is scheduled for preview in December 2026 and general availability in January 2027, and administrators with proper RBAC can enable the policy.",
+          "product": "Purview",
+          "sourceId": "MC1574655"
+        },
+        {
+          "title": "Last-accessed dates become a retention basis for Office files",
+          "detail": "Retention policies for OneDrive and SharePoint Office files will be able to use the last accessed date. Preview is scheduled for late January 2027 and general availability for early March 2027, with no administrator action required before rollout.",
+          "product": "Purview",
+          "sourceId": "MC999442"
+        },
+        {
+          "title": "Posture Agent guidance flags hidden investigations and cases",
+          "detail": "The Data Security Posture Agent may create investigations in Data Security Investigations or cases in eDiscovery that are hidden from view while the agent is in use, so administrators may not see those items in the respective areas.",
+          "product": "Purview",
+          "sourceId": "doc-2026-12-02-copilot-in-purview-posture-agent-get-started-01"
+        },
+        {
+          "title": "DLP rule-specific Learn more links require dialog configuration",
+          "detail": "To display a rule-specific URL, configure NotifyPolicyTipUrl and set NotifyPolicyTipDisplayOption to Dialog. Without Dialog, users see the organization-wide URL configured with Set-PolicyConfig -ComplianceUrl.",
+          "product": "Data Loss Prevention",
+          "sourceId": "doc-2026-12-02-dlp-ol365-win32-policy-tips-02"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-02T05:58:09.685Z",
+      "usage": {
+        "inputTokens": 1667,
+        "outputTokens": 1882,
+        "costUsd": 0.002592
+      }
     }
   },
   "version": 3,
-  "generatedAt": "2026-11-26T23:07:56.530Z",
+  "generatedAt": "2026-12-02T05:58:09.685Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
@@ -899,18 +1019,24 @@
       "outputTokens": 30222,
       "requests": 6,
       "costUsd": 0.041158
+    },
+    "2026-12-02": {
+      "inputTokens": 4500,
+      "outputTokens": 7921,
+      "requests": 3,
+      "costUsd": 0.010405
     }
   },
   "lastRun": {
-    "inputTokens": 12669,
-    "outputTokens": 17425,
+    "inputTokens": 4500,
+    "outputTokens": 7921,
     "requests": 3,
-    "costUsd": 0.023444
+    "costUsd": 0.010405
   },
   "totalUsage": {
-    "inputTokens": 259806,
-    "outputTokens": 334783,
-    "requests": 72,
-    "costUsd": 0.453703
+    "inputTokens": 264306,
+    "outputTokens": 342704,
+    "requests": 75,
+    "costUsd": 0.464108
   }
 }
