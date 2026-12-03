@@ -601,6 +601,46 @@
         "outputTokens": 1957,
         "costUsd": 0.002611
       }
+    },
+    "2026-12-03": {
+      "headline": "Legacy Office formats appear in auto-labeling guidance as DSPM license terms surface",
+      "overview": "The period was documentation-led: all nine recorded changes were updates, with no new or removed items. The strongest administrator-relevant edits clarify legacy Office-format handling in SharePoint and OneDrive auto-labeling, make DSPM collection-policy licensing and billing prerequisites explicit, and consolidate scanner deployment checks. Remaining updates mainly improve links, examples, and entry points.",
+      "adminImpact": "Review affected auto-labeling policies when previously skipped legacy files need coverage; verify scanner SQL Server, SharePoint Server, connectivity, published-label, and long-path prerequisites; and confirm Purview E5-equivalent licensing plus any pay-as-you-go billing before using collection policies. For the DLP scanner start page, use the updated prerequisite links.",
+      "keyChanges": [
+        {
+          "title": "Legacy Office formats now appear in auto-labeling guidance",
+          "detail": "Information Protection guidance for SharePoint and OneDrive now lists .doc, .xls, and .ppt as supported by sensitivity-label auto-labeling policies. Existing policies process new and modified matching legacy files; to cover existing files that were previously skipped, administrators must edit and save the policy.",
+          "product": "Information Protection",
+          "sourceId": "doc-2026-12-03-sensitivity-labels-sharepoint-onedrive-files-09"
+        },
+        {
+          "title": "Collection-policy licensing and billing prerequisites are explicit",
+          "detail": "DSPM collection-policy guidance now states that the capability requires Purview E5 or equivalent per-seat licenses and that some capabilities require pay-as-you-go billing. Administrators should verify both arrangements before deploying or using collection policies.",
+          "product": "DSPM",
+          "sourceId": "doc-2026-12-03-collection-policies-policy-reference-03"
+        },
+        {
+          "title": "Scanner prerequisites spell out SQL, SharePoint, connectivity, and path checks",
+          "detail": "The scanner prerequisite guidance now calls for supported SQL Server coverage, a supported SharePoint Server build, internet connectivity aligned with Azure Rights Management requirements, and sensitivity labels published through a label policy. For paths longer than 260 characters, it consolidates guidance around enabling Win32 long paths through the specified Group Policy setting.",
+          "product": "Information Protection",
+          "sourceId": "doc-2026-12-03-deploy-scanner-prereqs-06"
+        },
+        {
+          "title": "DLP scanner setup guidance adopts prerequisite links and a generic example URL",
+          "detail": "The on-premises DLP scanner start page now links to scanner deployment prerequisites and label-configuration requirements, and replaces its SharePoint example URL with a generic contoso.com URL. The supplied guidance states no required administrator action beyond using the updated references.",
+          "product": "Data Loss Prevention",
+          "sourceId": "doc-2026-12-03-dlp-on-premises-scanner-get-started-08"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-03T10:25:33.136Z",
+      "usage": {
+        "inputTokens": 2040,
+        "outputTokens": 3155,
+        "costUsd": 0.004194
+      }
     }
   },
   "weeks": {
@@ -789,49 +829,49 @@
       }
     },
     "2026-11-30": {
-      "headline": "Purview schedules version trimming and last-accessed retention for OneDrive and SharePoint",
-      "overview": "Microsoft is sequencing two Data Lifecycle Management changes for OneDrive and SharePoint: retained-version trimming in preview in December 2026 and general availability in January 2027, followed by last-accessed retention in preview in late January and general availability in early March. A unified Classification Management experience is also timed for March 2027, consolidating classifier controls. The documentation updates add an operational visibility caveat for Posture Agent-created investigations and eDiscovery cases and specify how DLP policy tips display rule-specific links.",
-      "adminImpact": "Version trimming requires appropriate RBAC and is intended to reduce storage bloat while maintaining compliance and legal holds; last-accessed retention requires no administrator action before rollout. Classification administrators will be able to manage sensitive info types, Exact Data Match, trainable classifiers, and document fingerprinting in one portal with Entra ID group-based controls. When reviewing Data Security Investigations or eDiscovery, remember that Posture Agent-created items may be hidden from view. For DLP oversharing dialogs, use NotifyPolicyTipUrl together with NotifyPolicyTipDisplayOption set to Dialog for a rule-specific Learn more link; otherwise users see the organization-wide URL configured with Set-PolicyConfig -ComplianceUrl.",
+      "headline": "Purview’s priority cleanup hard-deletes retained files as classic DSPM nears retirement",
+      "overview": "The week’s strongest Purview changes pair an approval-gated hard-delete workflow for selected OneDrive and SharePoint content with the retirement of DSPM classic and DSPM for AI classic by the end of January 2027. Microsoft also outlined a unified Classification Management experience and two lifecycle additions: retention based on Office-file “last accessed” dates, with preview in late January 2027 and general availability in early March, and version trimming for retained OneDrive and SharePoint data, targeted for general availability by March 2027. Documentation updates were narrower but actionable: auto-labeling guidance now covers .doc, .xls, and .ppt files, while DLP guidance specifies the settings for rule-specific policy-tip links.",
+      "adminImpact": "Organizations using DSPM classic or DSPM for AI classic must transition workflows to the current DSPM experience before the end of January 2027. Hard-delete operations require eDiscovery approval. Administrators planning lifecycle changes should account for the announced rollout dates and review the version-trimming guidance. For sensitivity-label auto-labeling, edit and save existing policies if previously skipped legacy Office files need coverage. For DLP policy tips, use NotifyPolicyTipUrl with NotifyPolicyTipDisplayOption set to Dialog for a rule-specific link; otherwise users see the organization-wide URL configured through Set-PolicyConfig -ComplianceUrl. Collection-policy documentation also now requires Purview E5 or equivalent per-seat licensing, with pay-as-you-go billing for some",
       "keyChanges": [
         {
-          "title": "Retained-version trimming targets OneDrive and SharePoint storage bloat",
-          "detail": "Microsoft Purview Data Lifecycle Management will support trimming retained file versions in OneDrive and SharePoint without breaking compliance. The capability is scheduled for preview from December 2026 and general availability in January 2027; administrators with appropriate RBAC can enable it.",
+          "title": "Priority cleanup can hard-delete selected OneDrive and SharePoint content",
+          "detail": "Purview Data Lifecycle Management is rolling out a priority cleanup workflow from mid-August 2026 through February 2027. It lets administrators hard-delete specific OneDrive and SharePoint content while overriding retention policies, subject to required eDiscovery approval.",
           "product": "Purview",
-          "sourceId": "MC1574655"
+          "sourceId": "MC1261587"
         },
         {
-          "title": "Last-accessed retention adds a new basis for Office file policies",
-          "detail": "Retention policies for Office files in OneDrive and SharePoint will be able to use the last-accessed date. Preview is planned for late January 2027 and general availability for early March 2027, with no administrator action needed before rollout.",
+          "title": "Classic DSPM and DSPM for AI experiences retire by January 2027",
+          "detail": "Both classic experiences are scheduled to retire by the end of January 2027. Their capabilities are being unified in the current DSPM experience, which provides centralized posture management, reporting, and investigation features; organizations using the classic versions must transition their workflows.",
           "product": "Purview",
-          "sourceId": "MC999442"
+          "sourceId": "MC1481315"
         },
         {
-          "title": "Unified Classification Management consolidates classifier administration",
-          "detail": "The planned experience brings sensitive info types, Exact Data Match, trainable classifiers, and document fingerprinting into one portal, with group-based controls through Microsoft Entra ID. The announcement sets public preview at October 2026 and general availability at March 2027.",
+          "title": "Classification Management will consolidate classifier administration",
+          "detail": "The planned unified experience brings sensitive info types, Exact Data Match, trainable classifiers, and document fingerprinting into one portal, with group-based controls through Microsoft Entra ID. Public preview is listed as starting in October 2026, with general availability beginning in March 2027.",
           "product": "Purview",
           "sourceId": "MC1486289"
         },
         {
-          "title": "Posture Agent guidance flags investigations and cases hidden from view",
-          "detail": "The updated Copilot in Purview Posture Agent guidance states that, while the agent is in use, it may create investigations in Data Security Investigations or cases in eDiscovery that are hidden from view.",
+          "title": "Retention policies will use last-accessed dates for Office files",
+          "detail": "Purview will support retention policies in OneDrive and SharePoint based on the “last accessed” date for Office files. Preview is scheduled for late January 2027 and general availability for early March 2027, with the stated goal of removing obsolete data and improving Microsoft 365 Copilot responses.",
           "product": "Purview",
-          "sourceId": "doc-2026-12-02-copilot-in-purview-posture-agent-get-started-01"
+          "sourceId": "MC999442"
         },
         {
-          "title": "Updated DLP guidance specifies rule-specific policy-tip links",
-          "detail": "The DLP guidance now specifies that NotifyPolicyTipUrl displays a rule-specific Learn more URL only when NotifyPolicyTipDisplayOption is set to Dialog. Without Dialog, users see the organization-wide URL configured with Set-PolicyConfig -ComplianceUrl.",
-          "product": "Data Loss Prevention",
-          "sourceId": "doc-2026-12-02-dlp-ol365-win32-policy-tips-02"
+          "title": "Version trimming targets retained OneDrive and SharePoint data",
+          "detail": "Purview Data Lifecycle Management will support trimming versions of retained OneDrive and SharePoint data to reduce storage bloat while maintaining compliance. The notice targets general availability by March 2027 and directs administrators to the version-trimming guidance for implementation.",
+          "product": "Purview",
+          "sourceId": "MC1574655"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-02T05:58:09.685Z",
+      "generatedAt": "2026-12-03T10:25:33.136Z",
       "usage": {
-        "inputTokens": 1518,
-        "outputTokens": 4082,
-        "costUsd": 0.005202
+        "inputTokens": 2918,
+        "outputTokens": 6667,
+        "costUsd": 0.008584
       }
     }
   },
@@ -883,48 +923,54 @@
       }
     },
     "2026-12": {
-      "headline": "Purview schedules retained-version trimming and last-accessed retention for SharePoint and OneDrive",
-      "overview": "December brings two Data Lifecycle Management rollouts for OneDrive and SharePoint: retained file-version trimming is slated for preview in December 2026 and general availability in January 2027, while retention based on Office-file last-accessed dates is slated for preview in late January and general availability in early March. The other updates provide operational guidance for hidden Posture Agent investigations and eDiscovery cases and for configuring rule-specific DLP policy-tip links.",
-      "adminImpact": "Administrators with the appropriate RBAC can enable retained-version trimming during preview; the capability is intended to reduce storage bloat while maintaining compliance and legal holds. No action is required before the last-accessed retention rollout. When reviewing Data Security Investigations or eDiscovery, account for agent-created items that may be hidden. For DLP policy tips, use NotifyPolicyTipUrl with NotifyPolicyTipDisplayOption set to Dialog for a rule-specific link; otherwise users see the organization-wide URL configured with Set-PolicyConfig -ComplianceUrl.",
+      "headline": "Approval-gated hard deletes lead Purview’s lifecycle changes as classic DSPM nears retirement",
+      "overview": "December’s consequential changes include a priority cleanup workflow for hard-deleting selected OneDrive and SharePoint content despite retention policies, subject to eDiscovery approval, and an end-of-January 2027 retirement deadline for DSPM classic and DSPM for AI classic. Microsoft also announced last-access retention and version trimming for OneDrive and SharePoint. Most other entries were documentation maintenance, with the clearest operational exception being expanded guidance for auto-labeling legacy Office files.",
+      "adminImpact": "Organizations using DSPM classic or DSPM for AI classic must transition workflows to the current DSPM experience before the end of January 2027. Priority cleanup requires controlled review and eDiscovery approval. No action is required before the last-access retention rollout; administrators planning version trimming should review the implementation guidance. To label previously skipped legacy Office files, edit and save the relevant auto-labeling policy.",
       "keyChanges": [
         {
-          "title": "Retained-version trimming targets OneDrive and SharePoint storage bloat",
-          "detail": "Data Lifecycle Management supports trimming retained file versions without breaking compliance or legal holds. The capability is scheduled for preview in December 2026 and general availability in January 2027, and administrators with proper RBAC can enable the policy.",
-          "product": "Purview",
-          "sourceId": "MC1574655"
+          "title": "Priority cleanup can hard-delete selected OneDrive and SharePoint content",
+          "detail": "Purview Data Lifecycle Management is rolling out a workflow through February 2027 that can hard-delete specific files while overriding retention policies. The operation requires eDiscovery approval and administrator-controlled review.",
+          "product": "Purview | Data Lifecycle Management",
+          "sourceId": "MC1261587"
         },
         {
-          "title": "Last-accessed dates become a retention basis for Office files",
-          "detail": "Retention policies for OneDrive and SharePoint Office files will be able to use the last accessed date. Preview is scheduled for late January 2027 and general availability for early March 2027, with no administrator action required before rollout.",
-          "product": "Purview",
+          "title": "Classic DSPM experiences retire by the end of January 2027",
+          "detail": "DSPM classic and DSPM for AI classic are being retired and their capabilities consolidated into the current DSPM experience. Organizations using either classic experience must transition their workflows before the deadline.",
+          "product": "Purview | DSPM",
+          "sourceId": "MC1481315"
+        },
+        {
+          "title": "Last-access retention is scheduled for OneDrive and SharePoint",
+          "detail": "Purview will support retention policies based on the last-access date for Office files in OneDrive and SharePoint, with preview planned for late January 2027 and general availability in early March 2027. Microsoft states that no administrator action is needed before rollout.",
+          "product": "Purview | Data Lifecycle Management",
           "sourceId": "MC999442"
         },
         {
-          "title": "Posture Agent guidance flags hidden investigations and cases",
-          "detail": "The Data Security Posture Agent may create investigations in Data Security Investigations or cases in eDiscovery that are hidden from view while the agent is in use, so administrators may not see those items in the respective areas.",
-          "product": "Purview",
-          "sourceId": "doc-2026-12-02-copilot-in-purview-posture-agent-get-started-01"
+          "title": "Version trimming targets general availability by March 2027",
+          "detail": "Purview will support version trimming for retained OneDrive and SharePoint data, helping reduce storage bloat while maintaining compliance. The announcement says administrators should review the version-trimming guidance to implement it.",
+          "product": "Purview | Data Lifecycle Management",
+          "sourceId": "MC1574655"
         },
         {
-          "title": "DLP rule-specific Learn more links require dialog configuration",
-          "detail": "To display a rule-specific URL, configure NotifyPolicyTipUrl and set NotifyPolicyTipDisplayOption to Dialog. Without Dialog, users see the organization-wide URL configured with Set-PolicyConfig -ComplianceUrl.",
-          "product": "Data Loss Prevention",
-          "sourceId": "doc-2026-12-02-dlp-ol365-win32-policy-tips-02"
+          "title": "Auto-labeling guidance adds legacy .doc, .xls, and .ppt files",
+          "detail": "Updated Information Protection guidance lists .doc, .xls, and .ppt as supported formats for SharePoint and OneDrive sensitivity-label auto-labeling. It says existing policies process new and modified matching files automatically; to cover previously skipped files, administrators must edit and save the policy.",
+          "product": "Information Protection",
+          "sourceId": "doc-2026-12-03-sensitivity-labels-sharepoint-onedrive-files-09"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-02T05:58:09.685Z",
+      "generatedAt": "2026-12-03T10:25:33.136Z",
       "usage": {
-        "inputTokens": 1667,
-        "outputTokens": 1882,
-        "costUsd": 0.002592
+        "inputTokens": 3118,
+        "outputTokens": 5048,
+        "costUsd": 0.006681
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-02T05:58:09.685Z",
+  "generatedAt": "2026-12-03T10:25:33.136Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
@@ -1025,18 +1071,24 @@
       "outputTokens": 7921,
       "requests": 3,
       "costUsd": 0.010405
+    },
+    "2026-12-03": {
+      "inputTokens": 8076,
+      "outputTokens": 14870,
+      "requests": 3,
+      "costUsd": 0.019459
     }
   },
   "lastRun": {
-    "inputTokens": 4500,
-    "outputTokens": 7921,
+    "inputTokens": 8076,
+    "outputTokens": 14870,
     "requests": 3,
-    "costUsd": 0.010405
+    "costUsd": 0.019459
   },
   "totalUsage": {
-    "inputTokens": 264306,
-    "outputTokens": 342704,
-    "requests": 75,
-    "costUsd": 0.464108
+    "inputTokens": 272382,
+    "outputTokens": 357574,
+    "requests": 78,
+    "costUsd": 0.483567
   }
 }
