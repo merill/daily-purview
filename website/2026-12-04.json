@@ -1,0 +1,101 @@
+{
+  "newFiles": [],
+  "modifiedFiles": [
+    {
+      "filename": "Purview/audit-log-activities.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1,
+      "patch": "diff --git a/Purview/audit-log-activities.md b/Purview/audit-log-activities.md\nindex 85a6f49..5645835 100644\n--- a/Purview/audit-log-activities.md\n+++ b/Purview/audit-log-activities.md\n@@ -276,6 +276,7 @@ You can also search for Dragon Copilot admin activities by running the `Search-U\n | Deleted role assignment | DeletedRoleAssignment | A role assignment was removed. |\r\n | Deleted setting | DeletedSetting | A configuration setting was deleted. |\r\n | Deprovisioned product | DeprovisionedProduct | A product was deprovisioned from an environment. |\r\n+| Installed EHR Connector | InstalledEHRConnector | An EHR connector was installed in a Dragon Copilot environment from a published payload. |\r\n | Installed device connector | InstalledDeviceConnector | A device connector was installed or upgraded under an EHR connector from a published package. |\r\n | Installed device connector from package | InstalledDeviceConnectorFromPackage | A device connector was installed or upgraded under an EHR connector from a sideloaded device package. |\r\n | Listed billing plans | ListedBillingPlans | Billing plans were listed. |\r\n",
+      "baseCommitSha": "ab1b9bf1223fcf254fea248b2633aa516e9e39d7",
+      "commitSha": "7599c59e637e71886b9b4b00ca0671b8a2b754a6",
+      "commitMessage": "Mirror Learn: 1 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-03 12:43:07 +0000",
+      "githubUrl": "https://github.com/merill/purview-docs-mirror/blob/main/Purview/audit-log-activities.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/purview/audit-log-activities",
+      "eventId": "purview-docs:7599c59e637e71886b9b4b00ca0671b8a2b754a6:modified:Purview/audit-log-activities.md",
+      "firstSeenAt": "2026-12-04T08:39:57.108Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "Audit activity added for installed EHR connectors",
+        "summary": "The audit activity reference now includes “Installed EHR Connector,” recorded when an EHR connector is installed in a Dragon Copilot environment from a published payload.",
+        "adminImpact": "Administrators can use this activity to identify EHR connector installations in audit logs.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    }
+  ],
+  "deletedFiles": [],
+  "messageCenterItems": [
+    {
+      "id": "MC1385583",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-02",
+      "title": "Microsoft Purview | Data Lifecycle Management - Power Automate integration with records management",
+      "summary": "Microsoft Purview Records Management will integrate with Power Automate to enable custom workflows when retention-labeled items expire. Rolling out from late February to mid-May 2027, admins can trigger actions like relabeling or deletion via Power Automate flows, which must be explicitly configured. No user impact unless enabled.",
+      "product": {
+        "slug": "purview",
+        "name": "Microsoft Purview",
+        "short": "Purview",
+        "learn": "https://learn.microsoft.com/en-us/purview/",
+        "icon": "purview.svg"
+      },
+      "topic": {
+        "slug": "general",
+        "name": "General",
+        "icon": "/assets/topics/general.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1385583/",
+      "originalUrl": "https://mc.merill.net/message/MC1385583",
+      "body": "<p>Updated December 2, 2026: We have updated the timeline. Thank you for your patience.&nbsp;</p><p><b><b>What and Why:</b></b></p><p>Microsoft Purview Records Management will integrate with Power Automate to allow administrators to run custom workflows when retention-labeled items reach the end of their retention period. This enables automated post-retention handling using Power Automate across Microsoft 365 workloads.</p><p>This message is associated with Roadmap ID <a href=\"https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=558859\" rel=\"noopener noreferrer\">558859</a>.</p><p><b><b>Rollout Schedule:</b></b></p><p>General Availability (GCC, GCCH, and DoD): Rollout begins in <b>late February 2027</b> (previously January) and is expected to complete by <b>mid-May 2027</b> (previously end of January).</p><p><b><b>Impact on Your Organization:</b></b></p><p><b>Who is affected:</b> Records Management and Compliance administrators</p><p><b>Platforms/Services:</b></p><ul><li>Microsoft Purview</li><li>Power Automate</li><li>SharePoint Online</li><li>OneDrive for Business</li><li>Exchange Online</li></ul><p><b>What will happen:</b></p><ul><li>New actions are available in the <b>Microsoft 365 Compliance connector</b>:<ul><li>Apply a retention label on the item</li><li>Relabel an item at the end of retention</li><li>Delete an item at the end of retention</li><li>Trigger a new instance of the flow if an item can’t be located</li></ul></li><li>Admins can select a <b>pre‑existing Power Automate flow</b> to run when a retention label expires.</li><li>Existing retention labels and retention settings are <b>not changed</b>.</li><li>The feature is <b>not enabled by default</b>; flows must be explicitly selected during retention label configuration.</li><li>There is no user impact unless administrators configure and apply flows.</li></ul><p><b><b>Action Required / Recommendations:</b></b></p><p>No action is required. Review internal documentation and evaluate whether to use end-of-retention workflows.</p><p><b>Learn more: </b><a href=\"https://learn.microsoft.com/purview/retention-label-flow\" rel=\"noopener noreferrer\">Customize what happens at the end of the retention period | Microsoft Learn</a></p><p><b><b>Compliance considerations:</b></b></p><p></p><table><tbody><tr><td><b>Area</b></td><td><b>Explanation</b></td></tr><tr><td>Alteration of how existing customer data is processed</td><td>Retention‑labeled content can now trigger Power Automate workflows at the end of the retention period, extending how post‑retention actions are executed.</td></tr><tr><td>Retention policies, holds, or deletion workflows</td><td>Retention labels can invoke Power Automate flows at expiration in addition to built‑in disposition actions.</td></tr><tr><td>Admin monitoring and compliance demonstration</td><td>Administrators may use Power Automate workflows to add logging, approvals, or notifications related to retention expiration.</td></tr><tr><td>Third‑party or cross‑service integration</td><td>Microsoft Purview Records Management integrates with Power Automate through the Microsoft 365 Compliance connector.</td></tr><tr><td>Admin controls</td><td>Configuration is admin‑controlled through retention label settings and selection of pre‑existing Power Automate flows.</td></tr></tbody></table>",
+      "category": "stayInformed",
+      "services": [
+        "Microsoft Purview"
+      ],
+      "tags": [
+        "Updated message",
+        "New feature",
+        "Admin impact"
+      ],
+      "startDate": "2026-06-09T22:17:01Z",
+      "endDate": "2027-06-28T07:00:00Z",
+      "lastModifiedDateTime": "2026-12-02T19:17:45.41Z",
+      "version": "2026-12-02T19:17:45.41Z",
+      "eventId": "message-center:MC1385583:2026-12-02T19:17:45.41Z",
+      "firstSeenAt": "2026-12-04T08:40:02.705Z"
+    }
+  ],
+  "summary": {
+    "totalCommits": 1,
+    "totalFiles": 1,
+    "authors": [
+      "github-actions[bot]"
+    ]
+  },
+  "englishSummary": {
+    "overview": "Today's report includes 0 new, 1 updated, and 0 removed Microsoft Purview documentation files across 1 documentation area.",
+    "groups": [
+      {
+        "category": "Doc update",
+        "title": "Microsoft Purview",
+        "summary": "The audit activity reference now includes “Installed EHR Connector,” recorded when an EHR connector is installed in a Dragon Copilot environment from a published payload.",
+        "sourceFiles": [
+          "Purview/audit-log-activities.md"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "category": "Doc update",
+        "headline": "Microsoft Purview",
+        "detail": "The audit activity reference now includes “Installed EHR Connector,” recorded when an EHR connector is installed in a Dragon Copilot environment from a published payload."
+      }
+    ],
+    "generatedBy": "fallback"
+  }
+}
