@@ -663,6 +663,28 @@
         "outputTokens": 328,
         "costUsd": 0.000595
       }
+    },
+    "2026-12-05": {
+      "headline": "eDiscovery will add user-owned SharePoint Embedded containers as case data sources",
+      "overview": "Microsoft Purview eDiscovery is scheduled to support selecting user-owned SharePoint Embedded containers for cases, searches, and holds beginning in mid-December 2026. The capability will bring content from Microsoft Loop, Copilot Pages, and Notebooks into compliance investigations without requiring additional permissions.",
+      "adminImpact": "No administrator action is required before the rollout. After availability, eDiscovery users can select eligible user-owned SharePoint Embedded containers as data sources for relevant cases, searches, and holds.",
+      "keyChanges": [
+        {
+          "title": "User-owned SharePoint Embedded containers become eDiscovery data sources",
+          "detail": "Starting in mid-December 2026, Microsoft Purview eDiscovery will support selecting user-owned SharePoint Embedded containers for cases, searches, and holds. This includes content from Microsoft Loop, Copilot Pages, and Notebooks, with no extra permissions required.",
+          "product": "Microsoft Purview eDiscovery",
+          "sourceId": "MC1470884"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-05T10:57:25.456Z",
+      "usage": {
+        "inputTokens": 1030,
+        "outputTokens": 550,
+        "costUsd": 0.000866
+      }
     }
   },
   "weeks": {
@@ -851,49 +873,49 @@
       }
     },
     "2026-11-30": {
-      "headline": "OneDrive and SharePoint hard-delete controls roll out as classic DSPM nears retirement",
-      "overview": "The period’s clearest administrator signal is a controlled purge path in Purview Data Lifecycle Management: specific OneDrive and SharePoint content can be hard-deleted despite retention policies, with required eDiscovery approval. It is paired with an end-of-January 2027 retirement deadline for DSPM classic and DSPM for AI classic. Other substantive notices set the path for last-accessed retention and unified classification management, while updated guidance adds legacy Office-file handling for auto-labeling.",
-      "adminImpact": "Organizations still using either classic DSPM experience need to transition workflows to the current DSPM experience before the end of January 2027. Lifecycle administrators considering priority cleanup must use the required eDiscovery approval and admin-controlled review. Retention policies based on last-accessed date require no action before rollout. For SharePoint and OneDrive auto-labeling, edit and save affected policies if previously skipped legacy files need labels.",
+      "headline": "Purview brings approved hard deletes as DSPM classic nears retirement",
+      "overview": "The week’s consequential changes are a controlled data-deletion path and a fixed DSPM migration deadline. Data Lifecycle Management can hard-delete selected OneDrive and SharePoint files even when retention policies apply, subject to required eDiscovery approval, while DSPM classic and DSPM for AI classic retire by the end of January 2027. Other roadmap items extend eDiscovery into user-owned SharePoint Embedded containers, add last-accessed retention for Office files, and consolidate classifier administration. Most Learn edits supplied implementation guidance, including legacy Office auto-labeling, DLP policy-tip URLs, scanner prerequisites, collection-policy licensing, and hidden Posture Agent-created investigations or cases.",
+      "adminImpact": "Treat the end of January 2027 as the migration deadline for DSPM classic workflows. If adopting priority cleanup, account for the required eDiscovery approval before hard-deleting content. Microsoft says no extra permissions or pre-rollout action are needed for the SharePoint Embedded eDiscovery rollout, and no action is needed before the last-accessed retention rollout. Administrators should also note that existing legacy Office files previously skipped by auto-labeling require the policy to be edited and saved, while agent-created Data Security Investigations and eDiscovery cases may be hidden from view.",
       "keyChanges": [
         {
-          "title": "Priority cleanup workflow can hard-delete selected OneDrive and SharePoint content",
-          "detail": "Purview Data Lifecycle Management is rolling out a priority cleanup workflow from mid-August 2026 through February 2027. The workflow enables admins to hard-delete specific OneDrive and SharePoint content, overriding retention policies with required eDiscovery approval and admin-controlled review.",
+          "title": "Priority cleanup can hard-delete selected OneDrive and SharePoint content",
+          "detail": "Data Lifecycle Management is rolling out a priority cleanup workflow from mid-August 2026 through February 2027. It can hard-delete specific OneDrive and SharePoint content while overriding retention policies, with required eDiscovery approval.",
           "product": "Purview Data Lifecycle Management",
           "sourceId": "MC1261587"
         },
         {
-          "title": "Classic DSPM and DSPM for AI experiences retire by end of January",
-          "detail": "Microsoft is retiring DSPM classic and DSPM for AI classic by the end of January 2027, consolidating their capabilities into the single current DSPM experience. The current experience provides centralized posture management, reporting, and investigation features, and organizations using the classic versions must transition workflows.",
+          "title": "DSPM classic and DSPM for AI classic retire by January 2027",
+          "detail": "Microsoft is retiring both classic experiences by the end of January 2027 and unifying their capabilities in the current DSPM experience. Organizations using the classic versions must transition workflows to centralized posture management, reporting, and investigation features.",
           "product": "Purview DSPM",
           "sourceId": "MC1481315"
         },
         {
-          "title": "Last-accessed retention for Office files is scheduled for preview and general availability",
-          "detail": "Purview will support retention policies in OneDrive and SharePoint based on the last-accessed date of Office files. Preview starts in late January 2027 and general availability is planned for early March 2027; Microsoft says no admin action is needed before rollout.",
+          "title": "eDiscovery adds user-owned SharePoint Embedded containers as data sources",
+          "detail": "Starting in mid-December 2026, user-owned SharePoint Embedded containers can be selected for eDiscovery cases, searches, and holds. The scope includes content from Microsoft Loop, Copilot Pages, and Notebooks, without extra permissions or required action before rollout.",
+          "product": "Purview eDiscovery",
+          "sourceId": "MC1470884"
+        },
+        {
+          "title": "Retention policies will use last-accessed dates for Office files",
+          "detail": "OneDrive and SharePoint retention policies will support the last-accessed date for Office files, with preview beginning in late January 2027 and general availability in early March 2027. Microsoft says no administrator action is needed before rollout.",
           "product": "Purview Data Lifecycle Management",
           "sourceId": "MC999442"
         },
         {
-          "title": "Unified Classification Management brings classification tools into one portal",
-          "detail": "The unified experience consolidates sensitive info types, Exact Data Match, trainable classifiers, and document fingerprinting in one portal, with group-based controls through Entra ID. The announced timing is public preview from October 2026 and general availability beginning March 2027.",
+          "title": "Unified Classification Management centralizes classifier administration",
+          "detail": "The experience brings sensitive info types, Exact Data Match, trainable classifiers, and document fingerprinting into one portal, with group-based controls through Microsoft Entra ID. The roadmap places public preview in October 2026 and general availability in March 2027.",
           "product": "Purview Classification Management",
           "sourceId": "MC1486289"
-        },
-        {
-          "title": "Auto-labeling guidance now includes legacy .doc, .xls, and .ppt files",
-          "detail": "Updated SharePoint and OneDrive sensitivity-label guidance lists .doc, .xls, and .ppt as supported by auto-labeling policies. Existing policies process new and modified matching legacy files automatically; to label legacy files that were previously skipped, administrators must edit and save the policy.",
-          "product": "Information Protection",
-          "sourceId": "doc-2026-12-03-sensitivity-labels-sharepoint-onedrive-files-09"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-04T08:40:02.882Z",
+      "generatedAt": "2026-12-05T10:57:25.456Z",
       "usage": {
-        "inputTokens": 3156,
-        "outputTokens": 7400,
-        "costUsd": 0.009511
+        "inputTokens": 3285,
+        "outputTokens": 8968,
+        "costUsd": 0.011419
       }
     }
   },
@@ -945,37 +967,37 @@
       }
     },
     "2026-12": {
-      "headline": "Approval-gated hard deletion rolls out as classic DSPM nears retirement",
-      "overview": "December’s strongest administrator signals are in Purview Data Lifecycle Management and DSPM. A priority cleanup workflow can hard-delete specific OneDrive and SharePoint content by overriding retention policies with required eDiscovery approval, while DSPM classic and DSPM for AI classic are scheduled to retire by the end of January 2027. Additional notices set up last-accessed retention and Power Automate workflows for later 2027, while updated guidance adds concrete legacy Office-file handling for auto-labeling.",
-      "adminImpact": "Lifecycle administrators should account for the required eDiscovery approval when using priority cleanup and plan migration from classic DSPM experiences before the January 2027 retirement. No action is needed before last-accessed retention rolls out. Power Automate actions occur only when flows are explicitly configured. For SharePoint and OneDrive auto-labeling, edit and save existing policies if previously skipped legacy Office files need labels.",
+      "headline": "Purview’s eDiscovery-approved hard deletes roll out as DSPM classic nears January 2027 retirement",
+      "overview": "December’s strongest Purview changes are a controlled deletion path and a hard migration deadline. Data Lifecycle Management is rolling out a priority cleanup workflow that can hard-delete selected OneDrive and SharePoint files despite retention policies after required eDiscovery approval. DSPM classic and DSPM for AI classic retire by the end of January 2027, while eDiscovery expands to user-owned SharePoint Embedded containers. Microsoft also dated a last-accessed retention rollout, and updated Information Protection guidance covers legacy Office formats for SharePoint and OneDrive auto-labeling.",
+      "adminImpact": "Plan the DSPM migration before the end-of-January 2027 retirement and route priority cleanup through the required eDiscovery approval process. eDiscovery teams can use user-owned SharePoint Embedded containers as the rollout reaches their tenants; the notice requires no extra permissions or pre-rollout action. The last-accessed retention announcement sets a late-January 2027 preview and early-March 2027 general availability, with no action required before rollout. For existing auto-label policies, edit and save the policy if previously skipped legacy files must be labeled.",
       "keyChanges": [
         {
-          "title": "Priority cleanup can hard-delete retained OneDrive and SharePoint content",
-          "detail": "Purview Data Lifecycle Management is rolling out a priority cleanup workflow through February 2027. It allows admins to hard-delete specific OneDrive and SharePoint content by overriding retention policies, but requires eDiscovery approval.",
-          "product": "Purview Data Lifecycle Management",
+          "title": "Priority cleanup can hard-delete selected OneDrive and SharePoint files",
+          "detail": "Data Lifecycle Management is rolling out the workflow from mid-August 2026 through February 2027. It permits hard deletion of specified content even when retention policies apply, subject to admin-controlled review and required eDiscovery approval.",
+          "product": "Data Lifecycle Management",
           "sourceId": "MC1261587"
         },
         {
-          "title": "Classic DSPM experiences retire at the end of January 2027",
-          "detail": "DSPM classic and DSPM for AI classic are retiring by the end of January 2027. Organizations using them must transition workflows to the current DSPM experience, which provides centralized posture management, reporting, and investigation features.",
-          "product": "Purview DSPM",
+          "title": "DSPM classic and DSPM for AI classic retire by January 2027",
+          "detail": "Microsoft is retiring both classic experiences by the end of January 2027 and consolidating their capabilities into the current DSPM experience. Organizations using the classic versions need to transition their workflows before the deadline.",
+          "product": "DSPM",
           "sourceId": "MC1481315"
         },
         {
-          "title": "Last-accessed retention is planned for OneDrive and SharePoint Office files",
-          "detail": "Retention policies based on the “last accessed” date for Office files are scheduled to enter preview in late January 2027 and reach general availability in early March 2027. No administrator action is needed before rollout.",
-          "product": "Purview Data Lifecycle Management",
+          "title": "eDiscovery adds user-owned SharePoint Embedded containers as data sources",
+          "detail": "Starting in mid-December 2026, cases, searches, and holds can select user-owned SharePoint Embedded containers, including content from Microsoft Loop, Copilot Pages, and Notebooks. The rollout does not require extra permissions or advance administrator action.",
+          "product": "Purview eDiscovery",
+          "sourceId": "MC1470884"
+        },
+        {
+          "title": "Last-accessed retention gets a late-January preview and early-March GA target",
+          "detail": "Data Lifecycle Management will support retention policies based on the last accessed date for Office files in OneDrive and SharePoint. Preview is scheduled for late January 2027 and general availability for early March 2027.",
+          "product": "Data Lifecycle Management",
           "sourceId": "MC999442"
         },
         {
-          "title": "Records Management will trigger Power Automate flows when items expire",
-          "detail": "The integration, rolling out from late February through mid-May 2027, will let custom Power Automate flows act when retention-labeled items expire, including relabeling or deletion. Flows must be explicitly configured, with no user impact unless enabled.",
-          "product": "Purview Records Management",
-          "sourceId": "MC1385583"
-        },
-        {
-          "title": "Auto-labeling guidance now lists legacy Office formats and a save requirement",
-          "detail": "Updated guidance lists .doc, .xls, and .ppt files as supported by sensitivity-label auto-labeling policies for SharePoint and OneDrive. Existing policies process new and modified matching legacy files; to label previously skipped files, administrators must edit and save the policy.",
+          "title": "Updated guidance lists legacy Office formats for auto-labeling",
+          "detail": "The SharePoint and OneDrive sensitivity-label guidance now lists .doc, .xls, and .ppt as supported formats. Existing policies automatically process new and modified matching legacy files; to label existing files that were previously skipped, administrators must edit and save the policy.",
           "product": "Information Protection",
           "sourceId": "doc-2026-12-03-sensitivity-labels-sharepoint-onedrive-files-09"
         }
@@ -983,16 +1005,16 @@
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-04T08:40:02.882Z",
+      "generatedAt": "2026-12-05T10:57:25.456Z",
       "usage": {
-        "inputTokens": 3244,
-        "outputTokens": 3649,
-        "costUsd": 0.005028
+        "inputTokens": 3435,
+        "outputTokens": 7061,
+        "costUsd": 0.00916
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-04T08:40:02.882Z",
+  "generatedAt": "2026-12-05T10:57:25.456Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
@@ -1105,18 +1127,24 @@
       "outputTokens": 11377,
       "requests": 3,
       "costUsd": 0.015134
+    },
+    "2026-12-05": {
+      "inputTokens": 7750,
+      "outputTokens": 16579,
+      "requests": 3,
+      "costUsd": 0.021445
     }
   },
   "lastRun": {
-    "inputTokens": 7406,
-    "outputTokens": 11377,
+    "inputTokens": 7750,
+    "outputTokens": 16579,
     "requests": 3,
-    "costUsd": 0.015134
+    "costUsd": 0.021445
   },
   "totalUsage": {
-    "inputTokens": 279788,
-    "outputTokens": 368951,
-    "requests": 81,
-    "costUsd": 0.498701
+    "inputTokens": 287538,
+    "outputTokens": 385530,
+    "requests": 84,
+    "costUsd": 0.520146
   }
 }
