@@ -685,6 +685,28 @@
         "outputTokens": 550,
         "costUsd": 0.000866
       }
+    },
+    "2026-12-08": {
+      "headline": "Purview will extend DLP and auto-labeling to connected non-Microsoft apps",
+      "overview": "Microsoft Purview will support Data Loss Prevention and auto-labeling for applications including Google Workspace, Box, and Salesforce through Microsoft Defender for Cloud Apps connectors. Administrators can create and manage the related policies in public preview from mid-March 2027, with general availability planned for early April 2027.",
+      "adminImpact": "Administrators should plan the connector-based policy workflow for the affected non-Microsoft applications. Policy creation and management are scheduled to become available in public preview in mid-March 2027 and generally available in early April 2027.",
+      "keyChanges": [
+        {
+          "title": "DLP and auto-labeling gain non-Microsoft application coverage",
+          "detail": "Purview will apply Data Loss Prevention and auto-labeling support to non-Microsoft applications such as Google Workspace, Box, and Salesforce through Microsoft Defender for Cloud Apps connectors. Related policy creation and management are slated for public preview in mid-March 2027 and general availability by early April 2027.",
+          "product": "Purview",
+          "sourceId": "MC1449180"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-08T20:39:09.309Z",
+      "usage": {
+        "inputTokens": 1025,
+        "outputTokens": 711,
+        "costUsd": 0.001058
+      }
     }
   },
   "weeks": {
@@ -917,6 +939,28 @@
         "outputTokens": 8968,
         "costUsd": 0.011419
       }
+    },
+    "2026-12-07": {
+      "headline": "Purview will bring DLP and auto-labeling to connected non-Microsoft apps",
+      "overview": "Microsoft says Purview will support Data Loss Prevention and auto-labeling in applications such as Google Workspace, Box, and Salesforce through Microsoft Defender for Cloud Apps connectors. Administrators will be able to create and manage the related policies in public preview from mid-March 2027, with general availability expected by early April 2027.",
+      "adminImpact": "The administration path will use Defender for Cloud Apps connectors. Teams planning coverage for non-Microsoft applications should track the mid-March 2027 preview and early-April 2027 general availability milestones.",
+      "keyChanges": [
+        {
+          "title": "Connector-based cross-application DLP and auto-labeling",
+          "detail": "Purview will extend Data Loss Prevention and auto-labeling support to non-Microsoft applications, including Google Workspace, Box, and Salesforce. Related policy creation and management will begin in public preview in mid-March 2027 and reach general availability by early April 2027.",
+          "product": "Purview Data Loss Prevention and auto-labeling",
+          "sourceId": "MC1449180"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-08T20:39:09.309Z",
+      "usage": {
+        "inputTokens": 846,
+        "outputTokens": 1273,
+        "costUsd": 0.001697
+      }
     }
   },
   "months": {
@@ -967,37 +1011,37 @@
       }
     },
     "2026-12": {
-      "headline": "Purview’s eDiscovery-approved hard deletes roll out as DSPM classic nears January 2027 retirement",
-      "overview": "December’s strongest Purview changes are a controlled deletion path and a hard migration deadline. Data Lifecycle Management is rolling out a priority cleanup workflow that can hard-delete selected OneDrive and SharePoint files despite retention policies after required eDiscovery approval. DSPM classic and DSPM for AI classic retire by the end of January 2027, while eDiscovery expands to user-owned SharePoint Embedded containers. Microsoft also dated a last-accessed retention rollout, and updated Information Protection guidance covers legacy Office formats for SharePoint and OneDrive auto-labeling.",
-      "adminImpact": "Plan the DSPM migration before the end-of-January 2027 retirement and route priority cleanup through the required eDiscovery approval process. eDiscovery teams can use user-owned SharePoint Embedded containers as the rollout reaches their tenants; the notice requires no extra permissions or pre-rollout action. The last-accessed retention announcement sets a late-January 2027 preview and early-March 2027 general availability, with no action required before rollout. For existing auto-label policies, edit and save the policy if previously skipped legacy files must be labeled.",
+      "headline": "Approved hard deletes and DSPM retirement reshape Purview’s year-end agenda",
+      "overview": "December’s clearest operational changes are a controlled Data Lifecycle Management workflow for hard-deleting selected OneDrive and SharePoint content even when retention policies apply, subject to eDiscovery approval, and the retirement of DSPM classic and DSPM for AI classic by the end of January 2027. The forward roadmap adds connector-based DLP and auto-labeling for Google Workspace, Box, and Salesforce, plus eDiscovery sources for user-owned SharePoint Embedded containers. Learn updates were mainly implementation guidance, including legacy Office auto-labeling formats, DLP policy-tip URL settings, scanner prerequisites, and collection-policy licensing.",
+      "adminImpact": "Prioritize migration from DSPM classic before the end-of-January 2027 deadline. Any priority cleanup must pass through the required eDiscovery approval process. Teams planning non-Microsoft application coverage should prepare for Defender for Cloud Apps connector-based administration and track the mid-March 2027 preview and early-April general availability milestones. The SharePoint Embedded eDiscovery rollout requires no extra permissions or pre-rollout action. For previously skipped legacy Office files, edit and save the relevant auto-labeling policy. The revised DLP guidance also specifies that rule-specific links require NotifyPolicyTipUrl with NotifyPolicyTipDisplayOption set to Dialog; otherwise, users see the organization-wide URL configured with Set-PolicyConfig -ComplianceUrl. For",
       "keyChanges": [
         {
-          "title": "Priority cleanup can hard-delete selected OneDrive and SharePoint files",
-          "detail": "Data Lifecycle Management is rolling out the workflow from mid-August 2026 through February 2027. It permits hard deletion of specified content even when retention policies apply, subject to admin-controlled review and required eDiscovery approval.",
-          "product": "Data Lifecycle Management",
+          "title": "Data Lifecycle Management adds approval-gated priority cleanup",
+          "detail": "The new priority cleanup workflow can hard-delete selected OneDrive and SharePoint content even when retention policies apply. The rollout runs through February 2027, and hard deletion requires eDiscovery approval.",
+          "product": "Purview",
           "sourceId": "MC1261587"
         },
         {
-          "title": "DSPM classic and DSPM for AI classic retire by January 2027",
-          "detail": "Microsoft is retiring both classic experiences by the end of January 2027 and consolidating their capabilities into the current DSPM experience. Organizations using the classic versions need to transition their workflows before the deadline.",
-          "product": "DSPM",
+          "title": "DSPM classic and DSPM for AI classic retire by January’s end",
+          "detail": "Microsoft is retiring both classic experiences by the end of January 2027 and consolidating posture management, reporting, and investigation capabilities in the current DSPM experience. Existing classic workflows must transition before the deadline.",
+          "product": "Purview",
           "sourceId": "MC1481315"
         },
         {
-          "title": "eDiscovery adds user-owned SharePoint Embedded containers as data sources",
-          "detail": "Starting in mid-December 2026, cases, searches, and holds can select user-owned SharePoint Embedded containers, including content from Microsoft Loop, Copilot Pages, and Notebooks. The rollout does not require extra permissions or advance administrator action.",
-          "product": "Purview eDiscovery",
+          "title": "Connector-based DLP and auto-labeling target Google Workspace, Box, and Salesforce",
+          "detail": "Purview will use Microsoft Defender for Cloud Apps connectors to bring DLP and auto-labeling to non-Microsoft applications. Policy creation and management are planned for public preview in mid-March 2027, with general availability by early April 2027.",
+          "product": "Purview",
+          "sourceId": "MC1449180"
+        },
+        {
+          "title": "eDiscovery gains user-owned SharePoint Embedded data sources",
+          "detail": "Starting in mid-December 2026, cases, searches, and holds can select user-owned SharePoint Embedded containers, bringing Microsoft Loop, Copilot Pages, and Notebooks into discovery workflows. The rollout does not require extra permissions.",
+          "product": "Purview",
           "sourceId": "MC1470884"
         },
         {
-          "title": "Last-accessed retention gets a late-January preview and early-March GA target",
-          "detail": "Data Lifecycle Management will support retention policies based on the last accessed date for Office files in OneDrive and SharePoint. Preview is scheduled for late January 2027 and general availability for early March 2027.",
-          "product": "Data Lifecycle Management",
-          "sourceId": "MC999442"
-        },
-        {
-          "title": "Updated guidance lists legacy Office formats for auto-labeling",
-          "detail": "The SharePoint and OneDrive sensitivity-label guidance now lists .doc, .xls, and .ppt as supported formats. Existing policies automatically process new and modified matching legacy files; to label existing files that were previously skipped, administrators must edit and save the policy.",
+          "title": "Auto-labeling guidance now covers legacy .doc, .xls, and .ppt files",
+          "detail": "Updated SharePoint and OneDrive sensitivity-label guidance lists .doc, .xls, and .ppt as supported formats. It says existing policies process new and modified matching legacy files automatically; to label previously skipped files, administrators must edit and save the policy.",
           "product": "Information Protection",
           "sourceId": "doc-2026-12-03-sensitivity-labels-sharepoint-onedrive-files-09"
         }
@@ -1005,16 +1049,16 @@
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-05T10:57:25.456Z",
+      "generatedAt": "2026-12-08T20:39:09.309Z",
       "usage": {
-        "inputTokens": 3435,
-        "outputTokens": 7061,
-        "costUsd": 0.00916
+        "inputTokens": 3704,
+        "outputTokens": 7439,
+        "costUsd": 0.009668
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-05T10:57:25.456Z",
+  "generatedAt": "2026-12-08T20:39:09.309Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
@@ -1133,18 +1177,24 @@
       "outputTokens": 16579,
       "requests": 3,
       "costUsd": 0.021445
+    },
+    "2026-12-08": {
+      "inputTokens": 5575,
+      "outputTokens": 9423,
+      "requests": 3,
+      "costUsd": 0.012423
     }
   },
   "lastRun": {
-    "inputTokens": 7750,
-    "outputTokens": 16579,
+    "inputTokens": 5575,
+    "outputTokens": 9423,
     "requests": 3,
-    "costUsd": 0.021445
+    "costUsd": 0.012423
   },
   "totalUsage": {
-    "inputTokens": 287538,
-    "outputTokens": 385530,
-    "requests": 84,
-    "costUsd": 0.520146
+    "inputTokens": 293113,
+    "outputTokens": 394953,
+    "requests": 87,
+    "costUsd": 0.532569
   }
 }
