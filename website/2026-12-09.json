@@ -1,0 +1,98 @@
+{
+  "newFiles": [],
+  "modifiedFiles": [],
+  "deletedFiles": [],
+  "messageCenterItems": [
+    {
+      "id": "MC1438568",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-08",
+      "title": "Microsoft Purview | Insider Risk Management triage agent summaries available in Microsoft Defender",
+      "summary": "Microsoft is introducing Insider Risk Management (IRM) triage agent summaries in Microsoft Defender, providing AI-generated alert insights to streamline investigations. Public preview starts mid-August 2026; general availability is late January 2027. The feature enables easier alert review without changing existing workflows and requires no action if prerequisites are met.",
+      "product": {
+        "slug": "purview",
+        "name": "Microsoft Purview",
+        "short": "Purview",
+        "learn": "https://learn.microsoft.com/en-us/purview/",
+        "icon": "purview.svg"
+      },
+      "topic": {
+        "slug": "ai",
+        "name": "AI and Copilot",
+        "icon": "/assets/topics/ai.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1438568/",
+      "originalUrl": "https://mc.merill.net/message/MC1438568",
+      "body": "<p>Updated December 8, 2026: We have updated the timeline. Thank you for your patience.&nbsp;</p><p><b><b>What and why</b></b></p><p>We're introducing <b>Insider Risk Management (IRM) triage agent summaries</b> in <i>Microsoft Defender</i>. This enhancement helps investigators review key risk insights directly from the Defender alert queue, reducing the need to switch between security tools during alert triage.</p><p>When the IRM triage agent is enabled and Insider Risk Management alerts are shared with Microsoft Defender, supported alerts will include AI-generated summaries such as alert categorization, investigation findings, observed risk patterns, and relevant user context. Investigators can continue to access the complete investigation experience in Microsoft Purview for deeper analysis.</p><p>This message is associated with Microsoft 365 Roadmap ID <a href=\"https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=567472\" rel=\"noopener noreferrer\">567472</a>.</p><p><b><b>Rollout schedule</b></b></p><ul><li><b>Public Preview:</b> Beginning in <b>mid-August 2026 </b>and expected to complete in <b>early September 2026</b></li><li><b>General Availability (Worldwide):</b> Beginning in <b>late January 2027</b> (previously early December 2026) and expected to complete in <b>February 2027</b> (previously late December 2026)<b>&nbsp;</b></li></ul><p><b><b>Impact on your organization</b></b></p><p><i>Who is affected</i></p><ul><li>Organizations that share Microsoft Purview Insider Risk Management alerts with Microsoft Defender</li><li>Organizations that have the IRM triage agent enabled and active</li><li>Security analysts and investigators who review Insider Risk Management alerts in Microsoft Defender</li></ul><p><i>Platforms and services</i></p><ul><li>Microsoft Defender</li><li>Microsoft Purview Insider Risk Management</li><li>Web</li></ul><p><i>What will happen</i></p><ul><li>Supported Insider Risk Management alerts in <i>Microsoft Defender</i> will display IRM triage agent summaries:&nbsp;</li><li></li><li>Summaries may include alert categorization, investigation findings, identified risk patterns, and relevant user context.</li><li>The feature will be <b>enabled automatically</b> for organizations that meet the prerequisites.</li><li>Existing alert-sharing configurations between Insider Risk Management and Microsoft Defender will be preserved.</li><li>There is <b>no impact to existing configurations or workflows</b>.</li><li>After rollout, investigators can:<ul><li>Review Insider Risk Management alerts in <a href=\"https://sip.security.microsoft.com/alerts\" rel=\"noopener noreferrer\">Microsoft Defender</a>.</li><li>Access the full investigation experience in <a href=\"https://sip.purview.microsoft.com/insiderriskmgmt/unifiedalertspage\" rel=\"noopener noreferrer\">Microsoft Purview</a> when needed.</li></ul></li></ul><p><b><b>Action required and recommendations:</b></b></p><p>No action is required if your organization already meets the prerequisites.</p><p>Review the following to ensure readiness:</p><ul><li>Confirm that <a href=\"https://sip.purview.microsoft.com/insiderriskmgmt/unifiedalertspage\" rel=\"noopener noreferrer\">Insider Risk Management alerts</a> are being shared with Microsoft Defender.</li><li>Confirm that the IRM triage agent is deployed and active.</li><li>Inform security operations and investigation teams about the new triage experience.</li><li>Update any internal documentation that references Insider Risk Management alert investigations.</li></ul><p><b><b>Compliance considerations</b></b></p><table><tbody><tr><td>Question</td><td>Answer</td></tr><tr><td>Does the change introduce or significantly modify AI/ML or agent capabilities that interact with or provide access to customer data?</td><td>Yes. IRM triage agent summaries are surfaced within Microsoft Defender and provide AI-generated investigation context derived from Insider Risk Management alert data.</td></tr></tbody></table>",
+      "category": "stayInformed",
+      "services": [
+        "Microsoft Purview"
+      ],
+      "tags": [
+        "Updated message",
+        "New feature",
+        "User impact",
+        "Admin impact"
+      ],
+      "startDate": "2026-07-24T21:54:34Z",
+      "endDate": "2027-03-29T08:00:00Z",
+      "lastModifiedDateTime": "2026-12-08T18:31:33.57Z",
+      "version": "2026-12-08T18:31:33.57Z",
+      "eventId": "message-center:MC1438568:2026-12-08T18:31:33.57Z",
+      "firstSeenAt": "2026-12-09T15:09:12.740Z"
+    },
+    {
+      "id": "MC1449180",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-08",
+      "title": "Microsoft Purview: Data Loss Prevention and auto-labeling support for non-Microsoft applications",
+      "summary": "Microsoft Purview will support Data Loss Prevention and auto-labeling for non-Microsoft applications like Google Workspace, Box, and Salesforce via Microsoft Defender for Cloud Apps connectors. Administrators can create and manage related policies starting public preview in mid-March 2027, with general availability by early April 2027.",
+      "product": {
+        "slug": "purview",
+        "name": "Microsoft Purview",
+        "short": "Purview",
+        "learn": "https://learn.microsoft.com/en-us/purview/",
+        "icon": "purview.svg"
+      },
+      "topic": {
+        "slug": "classification",
+        "name": "Labels and classification",
+        "icon": "/assets/topics/classification.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1449180/",
+      "originalUrl": "https://mc.merill.net/message/MC1449180",
+      "body": "<p>Updated December 8, 2026: We're pausing the current Public Preview of Microsoft Purview for third-party (3P) apps. The updated timeline is:&nbsp;</p><ul><li>New Public Preview: Begins March 15, 2027&nbsp;</li><li>General Availability (GA): Begins March 31, 2027&nbsp;</li></ul><p>During the pause, you can't create new policies for third-party apps. Thank you for your patience.&nbsp;</p><p><b><b>What and why</b></b></p><p>Microsoft Purview is expanding Data Loss Prevention (DLP) and Information Protection auto-labeling support for non-Microsoft applications. Administrators will be able to create and manage DLP and auto-labeling policies directly in <i>Microsoft Purview</i> for supported non-Microsoft applications.&nbsp;</p><p>These capabilities use Microsoft Defender for Cloud Apps connectors to connect supported non-Microsoft applications to Microsoft Purview.</p><p>This message is associated with Microsoft 365 Roadmap ID <a href=\"https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=568075\" rel=\"noopener noreferrer\">568075</a>.</p><p><b><b>Rollout schedule</b></b></p><ul><li><b>Public Preview:</b> Beginning in mid-March 2027 and expected to complete by late March 2027.</li><li><b>General Availability (Worldwide):</b> Beginning in late March 2027 (previously mid-March) and expected to complete by early April 2027 (previously late March)</li></ul><p><b><b>Impact on your organization</b></b></p><p><i>Who is affected</i></p><ul><li>Microsoft Purview administrators</li><li>Organizations using supported non-Microsoft applications</li></ul><p><i>Platforms and services</i></p><ul><li>Microsoft Purview</li><li>Microsoft Defender for Cloud Apps</li></ul><p><i>What will happen</i></p><p>After rollout, dedicated application locations will be available in Microsoft Purview for supported non-Microsoft applications.</p><p>These capabilities use Microsoft Defender for Cloud Apps connectors to connect supported non-Microsoft applications to Microsoft Purview.</p><p>Administrators will be able to:</p><ul><li>Create and manage DLP policies for supported applications.</li><li>Create and manage auto-labeling policies for supported applications.</li></ul><p>Supported DLP application locations:</p><ul><li>Google Workspace</li><li>Box</li><li>Dropbox</li><li>Salesforce</li><li>ServiceNow</li><li>AWS</li><li>Cisco Webex</li></ul><p>Supported auto-labeling application locations:</p><ul><li>Google Workspace</li><li>Box</li></ul><p>Available policy conditions and actions vary by application and may include content inspection, sensitivity labeling, notifications, quarantine actions, and access controls.</p><p>Before you create Microsoft Purview policy for any of these non-Microsoft applications, turn off or delete any Microsoft Defender for Cloud Apps file policies for the same non-Microsoft locations. Running both at once can cause unexpected policy enforcement.</p><p><b><b>Action required and recommendations</b></b></p><p>No action is required before rollout.</p><p>To use these capabilities:</p><ul><li>Connect the applicable application through Microsoft Defender for Cloud Apps.</li><li>Ensure your organization has the required Enterprise tier Microsoft Purview licensing.</li><li>Review Microsoft Purview At Rest Protection pricing and billing implications before enabling these capabilities. Usage is billed through the Microsoft Purview At Rest Protection pay-as-you-go meter. The unit of measure for at-rest files in non-Microsoft applications is calculated at a rate of 1,000 files = 1 data asset.</li></ul><p><b>Learn more</b></p><ul><li><a href=\"https://learn.microsoft.com/defender-cloud-apps/enable-instant-visibility-protection-and-governance-actions-for-your-apps\" rel=\"noopener noreferrer\">Connect apps to get visibility and control with Microsoft Defender for Cloud Apps | Microsoft Defender for Cloud Apps | Microsoft Learn</a></li></ul><p><b><b>Compliance considerations</b></b></p><table><tbody><tr><td>Question</td><td>Answer</td></tr><tr><td>Does this change alter how customer data is processed, stored, or accessed?</td><td>Yes. Microsoft Purview will extend Data Loss Prevention (DLP) and auto-labeling capabilities to supported non-Microsoft applications, enabling Microsoft Purview to scan, evaluate, and apply policy actions to data stored in those connected services.</td></tr><tr><td>Does this change modify Purview-related compliance capabilities?</td><td>Yes. This update introduces new DLP and auto-labeling policy locations for supported non-Microsoft applications, expanding the scope of Microsoft Purview compliance controls.</td></tr><tr><td>Does this change add an integration with third-party software or services?</td><td>Yes. The feature supports integration with non-Microsoft applications, including Google Workspace, Box, Dropbox, Salesforce, ServiceNow, AWS, and Cisco Webex through Microsoft Defender for Cloud Apps connectors.</td></tr><tr><td>Is there an administrative control associated with this feature?</td><td>Yes. Administrators can configure, manage, and enforce DLP and auto-labeling policies for supported non-Microsoft applications in Microsoft Purview.</td></tr></tbody></table>",
+      "category": "stayInformed",
+      "services": [
+        "Microsoft Purview"
+      ],
+      "tags": [
+        "Updated message",
+        "New feature",
+        "User impact",
+        "Admin impact"
+      ],
+      "startDate": "2026-08-06T22:51:38Z",
+      "endDate": "2027-05-17T08:00:00Z",
+      "lastModifiedDateTime": "2026-12-08T17:36:07.13Z",
+      "version": "2026-12-08T17:36:07.13Z",
+      "eventId": "message-center:MC1449180:2026-12-08T17:36:07.13Z",
+      "firstSeenAt": "2026-12-09T15:09:12.740Z"
+    }
+  ],
+  "summary": {
+    "totalCommits": 0,
+    "totalFiles": 0,
+    "authors": []
+  },
+  "englishSummary": {
+    "overview": "No substantive Microsoft Purview documentation changes were detected for this report.",
+    "groups": [],
+    "highlights": [],
+    "generatedBy": "fallback"
+  }
+}
