@@ -713,6 +713,34 @@
         "outputTokens": 1396,
         "costUsd": 0.001906
       }
+    },
+    "2026-12-09": {
+      "headline": "Purview will trim retained OneDrive and SharePoint versions in 2027",
+      "overview": "Microsoft announced two Purview changes: Data Lifecycle Management will add version trimming for retained OneDrive and SharePoint data, while adaptive scopes will change how recipient and site-owner lifecycle status is evaluated.",
+      "adminImpact": "Administrators should review the version trimming guide ahead of the January 2027 public preview; general availability is expected by March 2027. For adaptive scopes, Microsoft says no immediate action is required, but the rollout will make active recipients and site owners the default evaluation set.",
+      "keyChanges": [
+        {
+          "title": "Version trimming is coming for retained OneDrive and SharePoint data",
+          "detail": "Data Lifecycle Management will support trimming versions of retained data to reduce storage bloat while maintaining compliance. Public preview is scheduled to start in January 2027, with general availability targeted for March 2027.",
+          "product": "Purview Data Lifecycle Management",
+          "sourceId": "MC1574655"
+        },
+        {
+          "title": "Adaptive scopes will evaluate active entities by default",
+          "detail": "Adaptive scopes will evaluate only active recipients and site owners by default, with options to include inactive or soft-deleted recipients and site owners. The update also adds ISO 8601 duration support in queries, with rollout beginning in December 2026.",
+          "product": "Purview Adaptive scopes",
+          "sourceId": "MC1450128"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-10T08:55:39.495Z",
+      "usage": {
+        "inputTokens": 1143,
+        "outputTokens": 1215,
+        "costUsd": 0.001687
+      }
     }
   },
   "weeks": {
@@ -947,31 +975,43 @@
       }
     },
     "2026-12-07": {
-      "headline": "Purview sets AI alert summaries and cross-app DLP milestones",
-      "overview": "This period’s two Purview messages focus on expanding investigation and protection across Microsoft and non-Microsoft environments. Insider Risk Management triage agent summaries are being introduced in Microsoft Defender, while DLP and auto-labeling support is planned for connected applications such as Google Workspace, Box, and Salesforce.",
-      "adminImpact": "IRM triage agent summaries are designed to streamline alert review without changing existing workflows; Microsoft says no action is required when prerequisites are met. For cross-application protection, administrators will be able to create and manage DLP and auto-labeling policies through Microsoft Defender for Cloud Apps connectors beginning in public preview in mid-March 2027.",
+      "headline": "Purview broadens DLP beyond Microsoft apps as retention and IRM updates near",
+      "overview": "This period brings four substantive Purview capability announcements: DLP and auto-labeling are expanding to connected non-Microsoft applications, OneDrive and SharePoint retention will gain version trimming, adaptive scopes are changing their default population, and Insider Risk Management is adding AI-generated triage summaries in Defender. The announced rollouts largely land from January through April 2027.",
+      "adminImpact": "Administrators should assess connector and policy requirements for non-Microsoft applications, plan for version-trimming configuration in retained OneDrive and SharePoint data, and review adaptive-scope queries whose results depend on inactive or soft-deleted recipients or site owners. No immediate action is required for the adaptive-scope update; the IRM summaries are described as requiring no action when prerequisites are already met.",
       "keyChanges": [
         {
-          "title": "AI-generated summaries target Insider Risk Management alert triage",
-          "detail": "Microsoft is introducing Insider Risk Management triage agent summaries in Microsoft Defender. The summaries provide AI-generated alert insights for investigations; public preview is scheduled to start in mid-August 2026, with general availability planned for late January 2027. Existing workflows remain unchanged, and Microsoft says no action is required when prerequisites are met.",
-          "product": "Microsoft Purview Insider Risk Management in Microsoft Defender",
-          "sourceId": "MC1438568"
+          "title": "DLP and auto-labeling will cover connected non-Microsoft applications",
+          "detail": "Purview will support Data Loss Prevention and auto-labeling for applications such as Google Workspace, Box, and Salesforce through Microsoft Defender for Cloud Apps connectors. Administrators will be able to create and manage the related policies in public preview from mid-March 2027, with general availability targeted for early April 2027.",
+          "product": "Microsoft Purview Data Loss Prevention and auto-labeling",
+          "sourceId": "MC1449180"
         },
         {
-          "title": "DLP and auto-labeling extend to connected non-Microsoft applications",
-          "detail": "Microsoft Purview will support Data Loss Prevention and auto-labeling for non-Microsoft applications including Google Workspace, Box, and Salesforce through Microsoft Defender for Cloud Apps connectors. Administrators can create and manage the related policies beginning in public preview in mid-March 2027, with general availability planned by early April 2027.",
-          "product": "Microsoft Purview DLP and auto-labeling with Microsoft Defender for Cloud Apps",
-          "sourceId": "MC1449180"
+          "title": "Version trimming is coming for retained OneDrive and SharePoint data",
+          "detail": "Data Lifecycle Management will support trimming retained file versions in OneDrive and SharePoint, allowing administrators to reduce storage bloat while maintaining compliance. Public preview is scheduled for January 2027 and general availability for March 2027; Microsoft directs administrators to the version-trimming guide for implementation.",
+          "product": "Microsoft Purview Data Lifecycle Management",
+          "sourceId": "MC1574655"
+        },
+        {
+          "title": "Adaptive scopes now default to active recipients and site owners",
+          "detail": "Adaptive scopes will evaluate only active recipients and site owners by default, while adding options to include inactive or soft-deleted objects. Queries also gain support for ISO 8601 durations. Rollout begins in December 2026, so administrators should verify scope logic where inactive identities or owners must remain included.",
+          "product": "Microsoft Purview adaptive scopes",
+          "sourceId": "MC1450128"
+        },
+        {
+          "title": "Insider Risk Management adds AI-generated triage summaries in Defender",
+          "detail": "Insider Risk Management triage agent summaries will provide AI-generated alert insights in Microsoft Defender to streamline investigations without changing existing workflows. The message schedules public preview from mid-August 2026 and general availability for late January 2027; it says no action is required when prerequisites are met.",
+          "product": "Microsoft Purview Insider Risk Management",
+          "sourceId": "MC1438568"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-09T15:09:12.957Z",
+      "generatedAt": "2026-12-10T08:55:39.495Z",
       "usage": {
-        "inputTokens": 976,
-        "outputTokens": 889,
-        "costUsd": 0.001262
+        "inputTokens": 1220,
+        "outputTokens": 1084,
+        "costUsd": 0.001545
       }
     }
   },
@@ -1023,54 +1063,54 @@
       }
     },
     "2026-12": {
-      "headline": "Priority hard deletes roll out while DSPM classic faces January retirement",
-      "overview": "December brings one major governance change and one hard deadline: Data Lifecycle Management’s priority cleanup workflow can hard-delete specified OneDrive and SharePoint content while retention policies apply, subject to eDiscovery approval, and DSPM classic and DSPM for AI classic retire by the end of January 2027. The period also sets out Insider Risk Management triage summaries in Defender, future DLP and auto-labeling coverage for connected non-Microsoft applications, and eDiscovery support for user-owned SharePoint Embedded containers. Learn updates were mostly implementation guidance, with actionable details for legacy Office auto-labeling, DLP policy-tip URLs, scanner prerequisites, and collection-policy licensing.",
-      "adminImpact": "Prioritize migration of DSPM classic and DSPM for AI classic workflows before the end of January 2027. Priority cleanup workflows must account for the required eDiscovery approval before hard deletion. Non-Microsoft DLP and auto-labeling policy management is slated for public preview in mid-March 2027 and general availability in early April 2027. Microsoft says IRM triage summaries require prerequisites but no action when those prerequisites are met. For existing legacy .doc, .xls, and .ppt files previously skipped by auto-labeling, edit and save the policy. User-owned SharePoint Embedded containers require no extra permissions or pre-rollout action, according to the message.",
+      "headline": "Purview adds approved hard-delete workflow as DSPM classic nears January retirement",
+      "overview": "December’s consequential Purview developments are an approval-controlled deletion path, a firm DSPM classic retirement deadline, and changed adaptive-scope evaluation. Microsoft also announced DLP and auto-labeling support for connected non-Microsoft applications through Defender for Cloud Apps, while eDiscovery is adding user-owned SharePoint Embedded containers for Loop, Copilot Pages, and Notebooks. Learn updates were mostly tactical, but added concrete guidance on hidden Posture Agent-created investigations, legacy Office auto-labeling, and DLP policy-tip URLs.",
+      "adminImpact": "Move DSPM classic workflows before the end-of-January 2027 retirement and build required eDiscovery approval into any priority-cleanup process. Review adaptive-scope queries that depend on inactive or soft-deleted recipients or site owners; Microsoft says no immediate action is otherwise required. Plan external-application coverage around Defender for Cloud Apps connectors and the announced mid-March 2027 public preview and early-April general availability. For existing skipped .doc, .ppt, or .xls files, edit and save the auto-labeling policy to trigger processing. For rule-specific DLP links, set NotifyPolicyTipUrl and NotifyPolicyTipDisplayOption to Dialog; otherwise users see the organization-wide Set-PolicyConfig -ComplianceUrl link. Agent-created investigations or eDiscovery cases may",
       "keyChanges": [
         {
-          "title": "Priority cleanup creates a controlled hard-delete path",
-          "detail": "Data Lifecycle Management is rolling out a workflow from mid-August 2026 through February 2027 that lets administrators hard-delete specified OneDrive and SharePoint content even when retention policies apply. The workflow requires eDiscovery approval.",
-          "product": "Purview | Data Lifecycle Management",
+          "title": "Priority cleanup can hard-delete selected OneDrive and SharePoint content",
+          "detail": "Data Lifecycle Management is rolling out a workflow that can hard-delete specified OneDrive and SharePoint content even when retention policies apply. The exception requires eDiscovery approval, with rollout scheduled from mid-August 2026 through February 2027.",
+          "product": "Purview",
           "sourceId": "MC1261587"
         },
         {
           "title": "DSPM classic and DSPM for AI classic retire by January 2027",
-          "detail": "Microsoft says both classic experiences will retire by the end of January 2027. Organizations using them must transition workflows to the current unified DSPM experience for centralized posture management, reporting, and investigation capabilities.",
-          "product": "Purview | DSPM",
+          "detail": "Microsoft is consolidating the classic experiences into the current DSPM experience, which provides centralized posture management, reporting, and investigation capabilities. Organizations using the classic versions must transition their workflows before the end of January 2027.",
+          "product": "Purview",
           "sourceId": "MC1481315"
         },
         {
-          "title": "IRM triage agent summaries bring AI-generated insights to Defender",
-          "detail": "Insider Risk Management triage agent summaries provide AI-generated alert insights in Microsoft Defender. Public preview began in mid-August 2026, with general availability planned for late January 2027; existing investigation workflows do not change.",
-          "product": "Purview | Insider Risk Management",
-          "sourceId": "MC1438568"
-        },
-        {
-          "title": "Connected non-Microsoft applications get planned DLP and auto-labeling coverage",
-          "detail": "Through Microsoft Defender for Cloud Apps connectors, administrators will be able to create and manage DLP and auto-labeling policies for applications such as Google Workspace, Box, and Salesforce. Public preview is planned for mid-March 2027, followed by general availability in early April 2027.",
-          "product": "Purview | Data Loss Prevention and auto-labeling",
+          "title": "DLP and auto-labeling are headed to connected non-Microsoft applications",
+          "detail": "Through Microsoft Defender for Cloud Apps connectors, Purview will support DLP and auto-labeling policies for applications such as Google Workspace, Box, and Salesforce. Public preview is scheduled for mid-March 2027, with general availability by early April 2027.",
+          "product": "Purview",
           "sourceId": "MC1449180"
         },
         {
-          "title": "Auto-labeling guidance adds legacy Office formats and a reprocessing step",
-          "detail": "Updated Information Protection guidance lists .doc, .xls, and .ppt as supported formats for SharePoint and OneDrive sensitivity-label auto-labeling policies. It says policies process new and modified matching legacy files automatically; to label existing files previously skipped, administrators must edit and save the policy.",
-          "product": "Information Protection | Sensitivity-label auto-labeling",
-          "sourceId": "doc-2026-12-03-sensitivity-labels-sharepoint-onedrive-files-09"
+          "title": "Adaptive scopes default to active recipients and site owners",
+          "detail": "Adaptive scopes will evaluate only active recipients and site owners by default, with options to include inactive or soft-deleted ones. The update also adds ISO 8601 durations to queries, with rollout beginning in December 2026.",
+          "product": "Purview",
+          "sourceId": "MC1450128"
+        },
+        {
+          "title": "eDiscovery adds user-owned SharePoint Embedded containers as data sources",
+          "detail": "Starting in mid-December 2026, cases, searches, and holds can select user-owned SharePoint Embedded containers, bringing content from Microsoft Loop, Copilot Pages, and Notebooks into discovery workflows without requiring extra permissions.",
+          "product": "Purview",
+          "sourceId": "MC1470884"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-09T15:09:12.957Z",
+      "generatedAt": "2026-12-10T08:55:39.495Z",
       "usage": {
-        "inputTokens": 3849,
-        "outputTokens": 6032,
-        "costUsd": 0.008008
+        "inputTokens": 3996,
+        "outputTokens": 10666,
+        "costUsd": 0.013598
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-09T15:09:12.957Z",
+  "generatedAt": "2026-12-10T08:55:39.495Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
@@ -1201,18 +1241,24 @@
       "outputTokens": 8317,
       "requests": 3,
       "costUsd": 0.011176
+    },
+    "2026-12-10": {
+      "inputTokens": 6359,
+      "outputTokens": 12965,
+      "requests": 3,
+      "costUsd": 0.01683
     }
   },
   "lastRun": {
-    "inputTokens": 5980,
-    "outputTokens": 8317,
+    "inputTokens": 6359,
+    "outputTokens": 12965,
     "requests": 3,
-    "costUsd": 0.011176
+    "costUsd": 0.01683
   },
   "totalUsage": {
-    "inputTokens": 299093,
-    "outputTokens": 403270,
-    "requests": 90,
-    "costUsd": 0.543745
+    "inputTokens": 305452,
+    "outputTokens": 416235,
+    "requests": 93,
+    "costUsd": 0.560575
   }
 }

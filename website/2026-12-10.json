@@ -1,0 +1,96 @@
+{
+  "newFiles": [],
+  "modifiedFiles": [],
+  "deletedFiles": [],
+  "messageCenterItems": [
+    {
+      "id": "MC1450128",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-09",
+      "title": "Microsoft Purview: Adaptive scopes add lifecycle status evaluation controls for recipients and site owners",
+      "summary": "Microsoft Purview is updating adaptive scopes to evaluate only active recipients and site owners by default, with options to include inactive or soft-deleted ones. This includes support for ISO 8601 durations in queries. Rollout begins December 2026; no immediate action is required.",
+      "product": {
+        "slug": "purview",
+        "name": "Microsoft Purview",
+        "short": "Purview",
+        "learn": "https://learn.microsoft.com/en-us/purview/",
+        "icon": "purview.svg"
+      },
+      "topic": {
+        "slug": "general",
+        "name": "General",
+        "icon": "/assets/topics/general.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1450128/",
+      "originalUrl": "https://mc.merill.net/message/MC1450128",
+      "body": "<p>Updated December 9, 2026: We have updated the timeline. Thank you for your patience.&nbsp;</p><p><b><b>What and why</b></b></p><p>Microsoft Purview is introducing lifecycle status evaluation controls for adaptive scopes. This update gives administrators explicit control over whether active, inactive, and soft-deleted recipients and site owners are included in adaptive scope membership.</p><p>With this change, newly created adaptive scopes will evaluate only active recipients and site owners by default. Administrators can configure adaptive scopes to include inactive and/or soft-deleted recipients and site owners when needed.</p><p>This update also adds support for ISO 8601 duration values for selected date attributes in the adaptive scope advanced query builder.</p><p>This message is associated with Microsoft 365 Roadmap ID <a href=\"https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=568785\" rel=\"noopener noreferrer\">568785</a>.</p><p><b><b>Rollout schedule</b></b></p><ul><li><b>Public Preview: </b>Beginning in <b>December 2026</b> (previously mid-September) and expected to complete in <b>December 2026</b> (previously early October)</li><li><b>General Availability (Worldwide):</b> Beginning in <b>early January 2027</b> (previously April) and expected to complete in <b>late January 2027</b> (previously April)</li></ul><p><b><b>Impact on your organization</b></b></p><p><i>Who is affected</i></p><ul><li>Microsoft Purview administrators who create or manage adaptive scopes.</li><li>Organizations that use adaptive scopes for Microsoft Purview policy targeting.</li></ul><p><i>Platforms and services</i></p><ul><li>Microsoft Purview</li><li>Adaptive Scopes</li></ul><p><i>What will happen</i></p><p>Existing adaptive scopes will continue to function as they do today and will not be automatically modified as part of this rollout.</p><p>For newly created adaptive scopes:</p><ul><li>Active recipients and site owners will be evaluated by default.</li><li>Inactive and soft-deleted recipients or site owners will not be included unless explicitly configured by an administrator.</li></ul><p></p><p>Administrators will also have the option to update existing adaptive scopes to use explicit lifecycle status evaluation criteria for recipients and site owners.</p><p>Additionally, adaptive scopes will support ISO 8601 duration values for certain date-based attributes in the advanced query builder.</p><p><b><b>Action required and recommendations</b></b></p><p>No action is required before rollout.</p><p>We recommend that administrators:</p><ul><li>Review current adaptive scope configurations and governance requirements.</li><li>Determine whether inactive or soft-deleted recipients and site owners should be included in future adaptive scope definitions.</li><li>Update adaptive scope creation processes and documentation, if applicable, to account for the new lifecycle status settings.</li></ul><p><b>Learn more</b></p><ul><li>(to be updated closer to general availability): <a href=\"https://learn.microsoft.com/purview/purview-adaptive-scopes\" rel=\"noopener noreferrer\">Adaptive scopes | Microsoft Purview | Microsoft Learn</a></li></ul><p><b><b>Compliance considerations</b></b></p><p>No compliance considerations have been identified.</p>",
+      "category": "stayInformed",
+      "services": [
+        "Microsoft Purview"
+      ],
+      "tags": [
+        "Updated message",
+        "New feature",
+        "User impact",
+        "Admin impact"
+      ],
+      "startDate": "2026-08-07T21:53:11Z",
+      "endDate": "2027-03-01T08:00:00Z",
+      "lastModifiedDateTime": "2026-12-09T22:26:42.823Z",
+      "version": "2026-12-09T22:26:42.823Z",
+      "eventId": "message-center:MC1450128:2026-12-09T22:26:42.823Z",
+      "firstSeenAt": "2026-12-10T08:55:39.309Z"
+    },
+    {
+      "id": "MC1574655",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-09",
+      "title": "Microsoft Purview | Data Lifecycle Management - Support version trimming for retained data in OneDrive and SharePoint",
+      "summary": "Microsoft Purview will support version trimming for retained data in OneDrive and SharePoint, allowing admins to reduce storage bloat while maintaining compliance. Public preview starts January 2027, general availability by March 2027. Admins should review the version trimming guide to implement this feature.",
+      "product": {
+        "slug": "purview",
+        "name": "Microsoft Purview",
+        "short": "Purview",
+        "learn": "https://learn.microsoft.com/en-us/purview/",
+        "icon": "purview.svg"
+      },
+      "topic": {
+        "slug": "general",
+        "name": "General",
+        "icon": "/assets/topics/general.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1574655/",
+      "originalUrl": "https://mc.merill.net/message/MC1574655",
+      "body": "<p><b><b>What and Why:</b></b></p><p>Let tenants trim file-version bloat created by retention, without breaking compliance promises. SharePoint/compliance admins at large, regulated enterprises must cap and reclaim storage consumed by retained file versions, while keeping legal-hold and records promises intact. Admins with appropriate Purview RBAC can enable version cleanup for ODB/SPO content even when retention policies are in effect. This would be a policy scoped setting that essentially overrides the default behavior where all versions are retained. When turned on, SharePoint's version management will be permitted to trim file versions per the defined limits except for specific protected cases.</p><p><b><b>Rollout Schedule:</b></b></p><p>Public Preview: We will begin rolling out early January 2027 and expect to complete by mid-February 2027.</p><p>General Availability (Global): We will begin rolling out mid-February 2027 and expect to complete by mid-March 2027.</p><p><b><b>Impact on Your Organization:</b></b></p><p>Save cost and clear space by deleting unwanted versions of files while compliant.</p><p><b><b>Action Required/Recommendations:</b></b></p><p>Admins may read the <a href=\"https://learn.microsoft.com/en-us/sharepoint/trim-versions#version-trim-modes\" rel=\"noopener noreferrer\">Trim existing versions - SharePoint in Microsoft 365 | Microsoft Learn</a> guide around Version Trimming in ODSP.</p><p><b><b>Compliance considerations:</b></b></p><p>No compliance considerations identified, review as appropriate for your organization.</p>",
+      "category": "planForChange",
+      "services": [
+        "Microsoft Purview"
+      ],
+      "tags": [
+        "New feature",
+        "Admin impact"
+      ],
+      "startDate": "2026-12-01T01:02:28Z",
+      "endDate": "2027-05-17T07:00:00Z",
+      "lastModifiedDateTime": "2026-12-09T18:53:40.2Z",
+      "version": "2026-12-09T18:53:40.2Z",
+      "eventId": "message-center:MC1574655:2026-12-09T18:53:40.2Z",
+      "firstSeenAt": "2026-12-10T08:55:39.309Z"
+    }
+  ],
+  "summary": {
+    "totalCommits": 0,
+    "totalFiles": 0,
+    "authors": []
+  },
+  "englishSummary": {
+    "overview": "No substantive Microsoft Purview documentation changes were detected for this report.",
+    "groups": [],
+    "highlights": [],
+    "generatedBy": "fallback"
+  }
+}
