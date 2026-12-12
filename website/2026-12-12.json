@@ -1,0 +1,96 @@
+{
+  "newFiles": [],
+  "modifiedFiles": [],
+  "deletedFiles": [],
+  "messageCenterItems": [
+    {
+      "id": "MC1588801",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-12",
+      "title": "Microsoft Purview: Introducing a new role and role group to support long-running operations",
+      "summary": "Microsoft Purview introduces the Data Classification Contributor role and role group for long-running operations, assigned only to a Purview-managed agent after Global Administrator consent. Rollout starts January 2027. Administrators should not assign this role manually but update documentation and monitor related notifications. Existing permissions remain unchanged.",
+      "product": {
+        "slug": "purview",
+        "name": "Microsoft Purview",
+        "short": "Purview",
+        "learn": "https://learn.microsoft.com/en-us/purview/",
+        "icon": "purview.svg"
+      },
+      "topic": {
+        "slug": "general",
+        "name": "General",
+        "icon": "/assets/topics/general.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1588801/",
+      "originalUrl": "https://mc.merill.net/message/MC1588801",
+      "body": "<p><b><b>What and why</b></b></p><p>We are introducing a new Microsoft Purview role, <b>Data Classification Contributor</b>, and role group, <b>Data Classification Contributors</b>, to support long-running operations such as recurring content scans and classification. The new role is intended exclusively for a Purview-managed agent created after a tenant's Global Administrator grants consent in Microsoft Purview. <b>Administrators should not assign this role manually.</b></p><p>The Purview service will map this role to the Microsoft Entra <b>Purview Workload Content Writer</b> role. Microsoft 365 services check these roles before allowing long-running Purview operations to scan and classify content. These roles authorize Purview operations only. They do not expand existing Purview permissions or grant access to operations outside Purview.</p><p><b><b>Rollout schedule</b></b></p><ul><li><b>Worldwide:</b> Rollout will begin in early January 2027 and is expected to complete by mid-January 2027.</li></ul><p><b><b>Impact on your organization</b></b></p><p><i>Who is affected</i></p><ul><li>Global Administrators in the tenant.</li><li>Administrators managing roles and permissions in the Microsoft Purview portal.</li><li>Administrators managing roles and permissions in the Microsoft Entra portal.</li><li>Administrators managing Privileged Identity Management (PIM) notifications or audit logs in Microsoft Entra.</li></ul><p><i>Platforms and services</i></p><ul><li>Microsoft Purview</li><li>Microsoft Entra</li><li>Microsoft 365 services</li></ul><p><i>What will happen</i></p><ul><li>In tenants where the Global Administrator grants the required consent, Purview will create an agent user named <b>Purview Data Classification Agent User</b> and assign the new <b>Data Classification Contributor</b> role to this agent.</li><li>When the agent's role assignment syncs to Microsoft Entra, administrators may receive PIM notification emails indicating that a new principal was added to the <b>Purview Workload Content Writer</b> role. Administrators may also see related entries in Microsoft Entra audit logs.</li><li>To confirm that these notifications and audit log entries reflect expected Microsoft service activity, verify the following assignment details:<ul><li><b>Initiator:</b> <code>PurviewRoleAssignmentMigrator</code> (application ID: <code>7fe3d988-4f3b-4f33-83bd-1fb921a35ed2</code>)</li><li><b>Assignee:</b> Purview Data Classification Agent User</li><li><b>Assigned role:</b> Purview Workload Content Writer</li></ul></li><li>If any of these details do not match, follow your organization's standard security investigation process.</li><li>The agent is provisioned through a Microsoft-managed agent blueprint and cannot create other agent identities.</li><li>Existing role assignments and permissions will remain unchanged.</li><li>Because recurring scans and similar operations are long-running, the agent's role assignment will remain active rather than being granted just-in-time.</li></ul><p><b><b>Action required and recommendations</b></b></p><p>No manual role reassignment or editing is required. The <b>Data Classification Contributors</b> role group is intended exclusively for the Purview-managed agent. <b>Do not assign users to this role group.</b></p><p>We recommend that you:</p><ul><li>Review and update your organization's internal access management documentation to reflect the new role and role group.</li><li>Inform your Microsoft Entra and security operations teams about the expected role-assignment notifications for the Purview Data Classification Agent User.</li><li>Review your PIM policies for the <b>Purview Workload Content Writer</b> role.</li></ul><p><b><b>Learn more</b></b></p><ul><li><a href=\"https://learn.microsoft.com/entra/agent-id/authorization-agent-id\" rel=\"noopener noreferrer\">Authorization in Microsoft Entra Agent ID | Microsoft Learn</a></li><li><a href=\"https://learn.microsoft.com/purview/purview-role-assignment-migrator\" rel=\"noopener noreferrer\">Microsoft Purview Role Assignment Migrator | Microsoft Learn</a></li><li><a href=\"https://learn.microsoft.com/defender-office-365/scc-permissions\" rel=\"noopener noreferrer\">Roles and role groups in Microsoft Defender for Office 365 and Microsoft Purview - Microsoft Defender for Office 365 | Microsoft Learn</a></li></ul><p><b><b>Compliance considerations</b></b></p><p>No compliance considerations identified. Review as appropriate for your organization.</p>",
+      "category": "stayInformed",
+      "services": [
+        "Microsoft Purview"
+      ],
+      "tags": [
+        "Feature update",
+        "Admin impact"
+      ],
+      "startDate": "2026-12-12T00:43:16Z",
+      "endDate": "2027-02-19T08:00:00Z",
+      "lastModifiedDateTime": "2026-12-12T00:43:22.383Z",
+      "version": "2026-12-12T00:43:22.383Z",
+      "eventId": "message-center:MC1588801:2026-12-12T00:43:22.383Z",
+      "firstSeenAt": "2026-12-12T17:04:35.234Z"
+    },
+    {
+      "id": "MC1221453",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-11",
+      "title": "Microsoft Purview | eDiscovery – Advanced review set explorer",
+      "summary": "Microsoft Purview eDiscovery (Premium) introduces the Advanced Review Set Explorer with Kusto Query Language (KQL) for advanced data analysis alongside existing KeyQL. Public preview starts February 2026; general availability in July 2027. The feature is enabled by default without affecting current workflows or permissions.",
+      "product": {
+        "slug": "purview",
+        "name": "Microsoft Purview",
+        "short": "Purview",
+        "learn": "https://learn.microsoft.com/en-us/purview/",
+        "icon": "purview.svg"
+      },
+      "topic": {
+        "slug": "general",
+        "name": "General",
+        "icon": "/assets/topics/general.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1221453/",
+      "originalUrl": "https://mc.merill.net/message/MC1221453",
+      "body": "<p>Updated December 11, 2026: We have updated the timeline. Thank you for your patience.&nbsp;</p><p><b><b>Introduction</b></b></p><p>We’re introducing the <b>Advanced Review Set Explorer </b>(public preview) for review sets in <i>Microsoft Purview eDiscovery (Premium)</i>.</p><p>eDiscovery has long supported Keyword Query Language (KeyQL) because it provides a familiar, approachable, and powerful way to search and filter content—while working consistently across both search and review experiences. For many users and workflows, KeyQL remains the recommended and most efficient way to build queries.</p><p>At the same time, we understand that power users and advanced reviewers often need greater flexibility to slice, aggregate, and analyze review set data in more sophisticated ways. To meet this need, we’re adding a Kusto Query Language (KQL)–based experience to review sets through the Advanced Review Set Explorer.</p><p>With this update, reviewers will have two query options:</p><ul><li>KeyQL, for familiar, streamlined search and filtering experiences</li><li>KQL, for advanced data exploration, aggregation, transformation, and visualization within a review set</li></ul><p>The new Advanced review set explorer's key capabilities include:</p><ul><li>Run advanced review set explorer using Kusto Query Language (KQL)</li><li>Apply complex filters, aggregations, and transformations</li><li>Visualize results with bar, column, and pie charts</li><li>Query across more than 100 metadata properties</li><li>Identify trends, detect patterns, and analyze data distribution</li></ul><p>This message is associated with Microsoft 365 Roadmap ID <a href=\"https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=484086\" rel=\"noopener noreferrer\">484086</a>.</p><p><b><b>When this will happen</b></b></p><ul><li><b>Public Preview (Worldwide, excluding government clouds):</b> We will start rolling out in <b>February 2026</b> and expect to complete in <b>February 2026</b>.</li><li><b>General Availability (Worldwide, GCC, GCCH, and DoD):</b> We will start rolling out in <b>early July 2027</b> (previously<b> </b>late December 2026)<b> </b>and expect to complete in<b> late July 2027</b> (previously late December 2026).</li></ul><p><b><b>How this affects your organization</b></b></p><p><i>Who is affected:</i> Organizations using Microsoft Purview eDiscovery (Premium).</p><p><i>What will happen:</i></p><ul><li>A new Advanced Review Set Explorer will be available in review sets.</li><li>The feature is <b>enabled by default</b>.</li><li>Users with eDiscovery review permissions can run KQL queries.</li><li>Users can continue using existing KeyQL‑based searching within review set without change.</li><li>No existing queries or workflows are modified.</li><li>Existing admin policies and permissions are unchanged.</li></ul><p><b><b>What you can do to prepare</b></b></p><ul><li>Inform eDiscovery teams that both KeyQL and KQL are supported, and users can choose the option that best fits their needs.</li><li>Consider providing KQL training or reference materials.</li><li>Update internal documentation or workflows as needed.</li><li>Inform eDiscovery teams about this new capability.</li><li>Review Microsoft Learn content on eDiscovery solutions.</li></ul><p><b>Learn more:&nbsp;</b></p><ul><li><a href=\"https://learn.microsoft.com/kusto/query/?view=microsoft-fabric&amp;toc=%2Fazure%2Fsentinel%2FTOC.json&amp;bc=%2Fazure%2Fsentinel%2Fbreadcrumb%2Ftoc.json\" rel=\"noopener noreferrer\">Kusto Query Language overview | Microsoft Learn</a></li><li><a href=\"https://learn.microsoft.com/purview/edisc\" rel=\"noopener noreferrer\">Learn about eDiscovery | Microsoft Purview | Microsoft Learn</a></li></ul><p><b><b>Compliance considerations</b></b></p><p>No compliance considerations identified. Review as appropriate for your organization.</p>",
+      "category": "stayInformed",
+      "services": [
+        "Microsoft Purview"
+      ],
+      "tags": [
+        "Updated message",
+        "New feature",
+        "User impact",
+        "Admin impact"
+      ],
+      "startDate": "2026-01-23T00:55:35Z",
+      "endDate": "2027-08-30T07:00:00Z",
+      "lastModifiedDateTime": "2026-12-11T19:15:47.817Z",
+      "version": "2026-12-11T19:15:47.817Z",
+      "eventId": "message-center:MC1221453:2026-12-11T19:15:47.817Z",
+      "firstSeenAt": "2026-12-12T17:04:35.234Z"
+    }
+  ],
+  "summary": {
+    "totalCommits": 0,
+    "totalFiles": 0,
+    "authors": []
+  },
+  "englishSummary": {
+    "overview": "No substantive Microsoft Purview documentation changes were detected for this report.",
+    "groups": [],
+    "highlights": [],
+    "generatedBy": "fallback"
+  }
+}
