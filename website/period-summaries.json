@@ -763,6 +763,46 @@
         "outputTokens": 647,
         "costUsd": 0.000981
       }
+    },
+    "2026-12-15": {
+      "headline": "Purview DSPM drops four integrations as Insider Risk retires Alert Spotlight",
+      "overview": "15 December was overwhelmingly a documentation-maintenance day: all 1,075 recorded changes were updates, with no new or removed entries. The meaningful exceptions concern four unsupported DSPM integrations, Insider Risk alert triage and policy-selection guidance, and extra system files appearing in Data Security Investigations searches. Most other sampled changes refreshed metadata, titles, taxonomy, or feedback links without changing administrator procedures.",
+      "adminImpact": "DSPM administrators should review deployments that rely on Salesforce via Varonis, Databricks via BigID, Snowflake via Cyera, or Google Cloud Platform via OneTrust. Insider Risk teams should use the Alerts tab and Needs Attention filter in place of Alert Spotlight, record the newly documented alert outcomes, and verify individual non-Microsoft 365 trigger selections when creating policies. Investigators should refine audit searches when irrelevant system files appear.",
+      "keyChanges": [
+        {
+          "title": "DSPM no longer supports four third-party integrations",
+          "detail": "The DSPM overview now states that Salesforce via Varonis, Databricks via BigID, Snowflake via Cyera, and Google Cloud Platform via OneTrust are no longer supported. Review whether existing DSPM deployments depend on any of these integrations.",
+          "product": "DSPM",
+          "sourceId": "doc-2026-12-15-learn-about-microsoft-purview-data-security-posture-management-dspm-314"
+        },
+        {
+          "title": "Insider Risk shifts alert triage from Alert Spotlight to Needs Attention",
+          "detail": "The Insider Risk activity-investigation guidance removes “preview” labels from several alert features, adds alert outcome classifications, and directs administrators to the Needs Attention filter after Alert Spotlight was removed on August 31, 2026.",
+          "product": "Insider Risk",
+          "sourceId": "doc-2026-12-15-investigate-microsoft-purview-insider-risk-management-activities-692"
+        },
+        {
+          "title": "The non-Microsoft 365 trigger checkbox can mask unselected triggers",
+          "detail": "The “Select all non-Microsoft 365 triggers” parent checkbox may appear selected even when individual unavailable triggers are not enabled. A policy created without individually selected triggers will not include those triggers, so administrators should verify each intended selection.",
+          "product": "Insider Risk",
+          "sourceId": "doc-2026-12-15-get-started-with-insider-risk-management-699"
+        },
+        {
+          "title": "Data Security Investigations searches may return system files",
+          "detail": "Audit search can collect relevant system files, including .bin files, alongside data associated with user activity. When those files are not relevant, the guidance recommends using the query builder to refine the search scope.",
+          "product": "Security Investigations",
+          "sourceId": "doc-2026-12-15-search-review-and-refine-results-in-data-security-investigations-305"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-15T03:05:33.106Z",
+      "usage": {
+        "inputTokens": 5978,
+        "outputTokens": 2648,
+        "costUsd": 0.004373
+      }
     }
   },
   "weeks": {
@@ -1041,6 +1081,52 @@
         "outputTokens": 4315,
         "costUsd": 0.005471
       }
+    },
+    "2026-12-14": {
+      "headline": "Endpoint DLP targets April 2027 for scoped auditing and pre-curated extensions",
+      "overview": "Two Endpoint DLP notices set concrete April 2027 preparation work: Just-in-time protection auditing will be scoped explicitly to users or groups, while file-extension policies will use a pre-curated supported list. DSPM guidance also names four integrations as no longer supported. The other substantive documentation changes center on Insider Risk investigation and policy setup; many remaining updates refresh metadata, ownership, or title formatting.",
+      "adminImpact": "For the late-April 2027 Endpoint DLP rollout, explicitly configure Just-in-time audit users or groups and deploy anti-malware client 4.18.26060 or later. Review file-extension policies before editing them, because unsupported extensions must be removed when policies are modified. Also check DSPM deployments against the four unsupported integrations and update Insider Risk triage and trigger-selection procedures where applicable.",
+      "keyChanges": [
+        {
+          "title": "Just-in-time Endpoint DLP auditing will require explicit user or group scope",
+          "detail": "The Message Center notice says administrators must explicitly configure which users or groups have their activities audited under Just-in-time protection. Rollout begins in late April 2027, and preparation includes updating configurations and deploying anti-malware client 4.18.26060 or later.",
+          "product": "Endpoint Data Loss Prevention",
+          "sourceId": "MC1387575"
+        },
+        {
+          "title": "Endpoint DLP file-extension policies will use a pre-curated supported list",
+          "detail": "Endpoint DLP will roll out a pre-curated list of supported file extensions in April 2027, removing free-form entry to reduce misconfigurations. Existing policies remain unchanged unless edited; unsupported extensions must be removed when a policy is modified.",
+          "product": "Endpoint Data Loss Prevention",
+          "sourceId": "MC1384415"
+        },
+        {
+          "title": "DSPM guidance names four integrations as no longer supported",
+          "detail": "The updated DSPM guidance says Salesforce via Varonis, Databricks via BigID, Snowflake via Cyera, and Google Cloud Platform via OneTrust are no longer supported in Microsoft Purview DSPM.",
+          "product": "Data Security Posture Management (DSPM)",
+          "sourceId": "doc-2026-12-15-learn-about-microsoft-purview-data-security-posture-management-dspm-314"
+        },
+        {
+          "title": "Insider Risk investigation guidance adds outcomes and a Needs Attention path",
+          "detail": "The updated page removes preview labels from several alert features, adds alert outcome classifications, and directs users to the Needs Attention filter in connection with Alert Spotlight's removal on August 31, 2026. It also points administrators toward the Alerts tab and outcome-based triage.",
+          "product": "Insider Risk Management",
+          "sourceId": "doc-2026-12-15-investigate-microsoft-purview-insider-risk-management-activities-692"
+        },
+        {
+          "title": "Insider Risk setup guidance clarifies the parent trigger checkbox behavior",
+          "detail": "The article explains that the Select all non-Microsoft 365 triggers checkbox may appear selected even when individual unavailable triggers are not enabled. A policy created without individually selected triggers will not include those triggers.",
+          "product": "Insider Risk Management",
+          "sourceId": "doc-2026-12-15-get-started-with-insider-risk-management-699"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-15T03:05:33.106Z",
+      "usage": {
+        "inputTokens": 10053,
+        "outputTokens": 5190,
+        "costUsd": 0.008239
+      }
     }
   },
   "months": {
@@ -1091,71 +1177,59 @@
       }
     },
     "2026-12": {
-      "headline": "Purview pairs approved SharePoint hard deletes with a DSPM retirement deadline",
-      "overview": "December’s most consequential changes center on controlled data disposition and platform consolidation. Data Lifecycle Management is rolling out an approval-gated hard-delete workflow for selected OneDrive and SharePoint files, while DSPM classic and DSPM for AI classic retire by the end of January 2027. Purview is also changing adaptive-scope defaults and planning DLP and auto-labeling coverage for connected non-Microsoft applications. Updated guidance adds concrete handling for legacy Office files in SharePoint and OneDrive auto-labeling policies.",
-      "adminImpact": "Prioritize migration from DSPM classic before the end-of-January 2027 retirement. For priority cleanup, account for the required eDiscovery approval before hard deletion. Review adaptive-scope queries that depend on inactive or soft-deleted recipients or site owners. If planning non-Microsoft application coverage, prepare for Defender for Cloud Apps connectors and the stated 2027 preview timeline. For existing SharePoint and OneDrive auto-labeling policies, edit and save the policy if previously skipped .doc, .xls, or .ppt files must be labeled.",
+      "headline": "Purview’s hard-delete workflow and DSPM retirement set January priorities",
+      "overview": "December was dominated by low-impact page maintenance: 1,088 items were updated, with no new or removed items recorded. The consequential changes introduce a controlled hard-delete path for retained content, set a January 2027 DSPM migration deadline, change Endpoint DLP audit scoping, and expand eDiscovery into user-owned SharePoint Embedded containers. An updated DSPM article also identifies four integration paths as unsupported.",
+      "adminImpact": "Prioritize migration from DSPM classic and DSPM for AI classic before the end of January 2027. If adopting priority cleanup, account for the required eDiscovery approval before hard-deleting content. Before the late-April 2027 Endpoint DLP rollout, explicitly configure audited users or groups and deploy anti-malware client 4.18.26060 or later. Review DSPM deployments using the four integrations listed below; eDiscovery requires no additional permissions for the SharePoint Embedded expansion.",
       "keyChanges": [
         {
-          "title": "Priority cleanup adds approval-gated hard deletes for OneDrive and SharePoint",
-          "detail": "Purview Data Lifecycle Management is rolling out a workflow to hard-delete specific OneDrive and SharePoint content even when retention policies apply. The operation requires eDiscovery approval and is scheduled to roll out from mid-August 2026 through February 2027.",
+          "title": "Classic DSPM experiences retire at the end of January 2027",
+          "detail": "Microsoft Purview will retire DSPM classic and DSPM for AI classic by the end of January 2027, consolidating their capabilities into the current DSPM experience. Organizations using either classic workflow should transition their procedures and references before the deadline.",
+          "product": "Microsoft Purview DSPM",
+          "sourceId": "MC1481315"
+        },
+        {
+          "title": "Priority cleanup enables approved hard deletes across OneDrive and SharePoint",
+          "detail": "Data Lifecycle Management is continuing to roll out a priority cleanup workflow through February 2027. It can hard-delete selected OneDrive and SharePoint files even when retention policies apply, but the operation requires eDiscovery approval through an administrator-controlled review process.",
           "product": "Data Lifecycle Management",
           "sourceId": "MC1261587"
         },
         {
-          "title": "DSPM classic experiences retire at the end of January 2027",
-          "detail": "DSPM classic and DSPM for AI classic are being retired in favor of a single current DSPM experience with centralized posture management, reporting, and investigation capabilities. Organizations using the classic experiences must transition their workflows before the deadline.",
+          "title": "Endpoint DLP will require explicit Just-in-time audit scope",
+          "detail": "Beginning in late April 2027, Endpoint DLP Just-in-time protection auditing will require administrators to specify the users or groups whose activities are audited. The rollout also requires anti-malware client version 4.18.26060 or later.",
+          "product": "Endpoint Data Loss Prevention",
+          "sourceId": "MC1387575"
+        },
+        {
+          "title": "eDiscovery adds user-owned SharePoint Embedded containers as sources",
+          "detail": "Starting in mid-December 2026, eDiscovery cases, searches, and holds can use user-owned SharePoint Embedded containers as data sources. This brings content from Microsoft Loop, Copilot Pages, and Notebooks into discovery without requiring extra permissions.",
+          "product": "eDiscovery",
+          "sourceId": "MC1470884"
+        },
+        {
+          "title": "DSPM guidance lists four integration paths as unsupported",
+          "detail": "The updated DSPM guidance states that Salesforce via Varonis, Databricks via BigID, Snowflake via Cyera, and Google Cloud Platform via OneTrust are no longer supported in Microsoft Purview DSPM. Administrators should check whether existing deployments depend on any of these connections.",
           "product": "DSPM",
-          "sourceId": "MC1481315"
-        },
-        {
-          "title": "Adaptive scopes now evaluate active recipients and site owners by default",
-          "detail": "The updated adaptive-scope behavior evaluates only active recipients and site owners by default, with controls to include inactive or soft-deleted identities. Queries also gain support for ISO 8601 durations as the rollout begins in December 2026.",
-          "product": "Purview Adaptive Scopes",
-          "sourceId": "MC1450128"
-        },
-        {
-          "title": "DLP and auto-labeling are planned for connected non-Microsoft applications",
-          "detail": "Purview will extend DLP and auto-labeling to applications such as Google Workspace, Box, and Salesforce through Microsoft Defender for Cloud Apps connectors. Policy creation and management are planned for public preview in mid-March 2027, with general availability by early April 2027.",
-          "product": "Data Loss Prevention and Information Protection",
-          "sourceId": "MC1449180"
-        },
-        {
-          "title": "Auto-labeling guidance now covers legacy .doc, .xls, and .ppt files",
-          "detail": "The SharePoint and OneDrive sensitivity-label guidance now lists these legacy Office formats as supported by auto-labeling policies. Existing policies process new and modified matching files automatically; administrators must edit and save a policy to label previously skipped existing files.",
-          "product": "Information Protection",
-          "sourceId": "doc-2026-12-03-sensitivity-labels-sharepoint-onedrive-files-09"
+          "sourceId": "doc-2026-12-15-learn-about-microsoft-purview-data-security-posture-management-dspm-314"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-12T17:04:35.380Z",
+      "generatedAt": "2026-12-15T03:05:33.106Z",
       "usage": {
-        "inputTokens": 4279,
-        "outputTokens": 2231,
-        "costUsd": 0.003533
+        "inputTokens": 6555,
+        "outputTokens": 7381,
+        "costUsd": 0.010168
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-12T17:04:35.380Z",
+  "generatedAt": "2026-12-15T03:05:33.106Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
   },
   "usageByDay": {
-    "2026-11-07": {
-      "inputTokens": 16076,
-      "outputTokens": 19327,
-      "requests": 8,
-      "costUsd": 0.026408
-    },
-    "2026-11-09": {
-      "inputTokens": 4436,
-      "outputTokens": 5454,
-      "requests": 3,
-      "costUsd": 0.007432
-    },
     "2026-11-10": {
       "inputTokens": 11360,
       "outputTokens": 15795,
@@ -1281,18 +1355,24 @@
       "outputTokens": 7193,
       "requests": 3,
       "costUsd": 0.009985
+    },
+    "2026-12-15": {
+      "inputTokens": 22586,
+      "outputTokens": 15219,
+      "requests": 3,
+      "costUsd": 0.02278
     }
   },
   "lastRun": {
-    "inputTokens": 6766,
-    "outputTokens": 7193,
+    "inputTokens": 22586,
+    "outputTokens": 15219,
     "requests": 3,
-    "costUsd": 0.009985
+    "costUsd": 0.02278
   },
   "totalUsage": {
-    "inputTokens": 312218,
-    "outputTokens": 423428,
-    "requests": 96,
-    "costUsd": 0.57056
+    "inputTokens": 334804,
+    "outputTokens": 438647,
+    "requests": 99,
+    "costUsd": 0.59334
   }
 }
