@@ -765,37 +765,37 @@
       }
     },
     "2026-12-15": {
-      "headline": "Communication Compliance turns off Copilot summaries; DSPM drops four integrations",
-      "overview": "The day was dominated by metadata, title, and front-matter normalization across Purview guidance, with a small number of administrator-relevant changes. Communication Compliance lost Security Copilot contextual summarization, DSPM documentation lists four unsupported integrations, and Insider Risk and Data Security Investigations guidance adds operationally important alert, search, and policy-selection details.",
-      "adminImpact": "Inform Communication Compliance reviewers that contextual summaries are unavailable and update related guidance. Review DSPM deployments using the named third-party integrations. In Insider Risk, use Needs Attention in place of Alert Spotlight according to the documented removal timeline and verify individual non-Microsoft 365 trigger selections. Investigators should refine searches when irrelevant system files appear.",
+      "headline": "Communication Compliance turns off Security Copilot summaries as DSPM loses four integrations",
+      "overview": "This was largely a documentation-maintenance day: 1,076 of 1,077 updates involved existing pages, with metadata and title normalization dominating. The consequential changes were more specific: Communication Compliance reviewers can no longer generate Security Copilot contextual summaries; DSPM guidance lists four unsupported integration paths; Insider Risk guidance changes alert triage and clarifies policy-trigger selection; and Data Security Investigations now warns that audit searches can return system files.",
+      "adminImpact": "Inform Communication Compliance reviewers that contextual summaries are unavailable and update related guidance. Check DSPM deployments for the listed integrations, revise Insider Risk runbooks around alert triage and individual trigger selection, and refine Data Security Investigations queries when system files are irrelevant. Metadata-only page updates require no administrator action.",
       "keyChanges": [
         {
-          "title": "Communication Compliance contextual summarization is turned off",
-          "detail": "Security Copilot contextual summarization in Microsoft Purview Communication Compliance was turned off to address content provenance requirements. Reviewers can no longer generate these summaries but can continue using existing review workflows; Microsoft says no administrative action is needed beyond informing reviewers and updating related guidance.",
-          "product": "Purview",
+          "title": "Security Copilot contextual summarization is off in Communication Compliance",
+          "detail": "The Message Center says contextual summarization was turned off to address content provenance requirements, with the change completed by early December 2026. Reviewers cannot generate these summaries but can continue using existing review workflows; Microsoft says no administrator action is needed, while recommending that reviewers be informed and related guidance updated.",
+          "product": "Communication Compliance",
           "sourceId": "MC1593030"
         },
         {
-          "title": "DSPM no longer supports four named third-party integrations",
-          "detail": "Microsoft Purview Data Security Posture Management documentation says Salesforce via Varonis, Databricks via BigID, Snowflake via Cyera, and Google Cloud Platform via OneTrust are no longer supported.",
+          "title": "DSPM no longer supports four third-party integration paths",
+          "detail": "The DSPM fundamentals guidance states that Salesforce via Varonis, Databricks via BigID, Snowflake via Cyera, and Google Cloud Platform via OneTrust are no longer supported. Administrators should check whether existing DSPM deployments rely on any of these combinations.",
           "product": "DSPM",
           "sourceId": "doc-2026-12-15-learn-about-microsoft-purview-data-security-posture-management-dspm-314"
         },
         {
-          "title": "Insider Risk alert guidance adds outcomes and replaces Alert Spotlight",
-          "detail": "The investigation guidance removes “preview” labels from several alert features and adds alert outcome classifications. It directs users to the Needs Attention filter when Alert Spotlight is removed on August 31, 2026.",
+          "title": "Insider Risk guidance replaces Alert Spotlight with Needs Attention",
+          "detail": "The investigation article removes “preview” labels from several alert features, adds alert outcome classifications, and directs users to the Alerts tab and the Needs Attention filter when Alert Spotlight is removed. The page lists August 31, 2026 as the Alert Spotlight removal date.",
           "product": "Insider Risk",
           "sourceId": "doc-2026-12-15-investigate-microsoft-purview-insider-risk-management-activities-692"
         },
         {
-          "title": "Data Security Investigations search results may include system files",
-          "detail": "Audit search can return relevant system files, including .bin files, alongside data associated with user activity. The guidance recommends using the query builder to narrow the scope when those files are not relevant.",
+          "title": "Data Security Investigations search can surface system files",
+          "detail": "Audit search may return relevant system files, including .bin files, alongside data associated with user activity. The guidance recommends using the query builder to narrow results when those files are not relevant.",
           "product": "Security Investigations",
           "sourceId": "doc-2026-12-15-search-review-and-refine-results-in-data-security-investigations-305"
         },
         {
-          "title": "Insider Risk requires checking individual non-Microsoft 365 triggers",
-          "detail": "The parent “Select all non-Microsoft 365 triggers” checkbox may appear selected even when unavailable individual triggers are not enabled. A policy created without individually selected triggers will not include those triggers.",
+          "title": "The non-Microsoft 365 trigger checkbox does not guarantee every trigger",
+          "detail": "The Insider Risk setup guidance explains that “Select all non-Microsoft 365 triggers” can appear selected even when individual unavailable triggers are not enabled. A policy created without individually selected triggers will not include those triggers, so administrators should verify each intended trigger.",
           "product": "Insider Risk",
           "sourceId": "doc-2026-12-15-get-started-with-insider-risk-management-699"
         }
@@ -803,11 +803,11 @@
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-15T08:36:51.613Z",
+      "generatedAt": "2026-12-15T14:34:12.980Z",
       "usage": {
         "inputTokens": 5991,
-        "outputTokens": 1633,
-        "costUsd": 0.003158
+        "outputTokens": 3008,
+        "costUsd": 0.004808
       }
     }
   },
@@ -1089,37 +1089,37 @@
       }
     },
     "2026-12-14": {
-      "headline": "Endpoint DLP will scope just-in-time audits and curate file extensions in 2027",
-      "overview": "Endpoint Data Loss Prevention has two planned April 2027 configuration changes: explicit user or group scoping for Just-in-time audit and a pre-curated supported-file-extension list. Other consequential updates include the shutdown of Security Copilot contextual summarization in Communication Compliance, four unsupported DSPM integrations, and revised Insider Risk alert-triage guidance. The period was otherwise dominated by documentation maintenance, with most representative edits covering metadata, ownership, and page formatting.",
-      "adminImpact": "Prepare Endpoint DLP configuration and client updates for the late-April 2027 rollout, and review custom file extensions before editing policies. Check DSPM deployments for the four affected integration paths. Inform Communication Compliance reviewers that contextual summaries are unavailable, and update Insider Risk procedures to use the Alerts tab, capture alert outcomes, and use Needs Attention instead of Alert Spotlight.",
+      "headline": "Endpoint DLP will scope Just-in-time audit and restrict extensions in April 2027",
+      "overview": "Two Endpoint DLP notices announce material changes for April 2027: administrators will explicitly scope Just-in-time auditing to users or groups, and policy configuration will move to a pre-curated supported file-extension list. Communication Compliance has already lost Security Copilot contextual summarization, while updated DSPM and Insider Risk guidance identifies support boundaries and workflow changes. Most other supplied page updates are metadata, title, schema, or feedback-link normalization with no stated administrator action.",
+      "adminImpact": "Prepare Endpoint DLP configurations and deploy anti-malware client 4.18.26060 or later. When editing policies after the extension-list change, remove unsupported extensions. Inform Communication Compliance reviewers that contextual summaries are unavailable, review DSPM deployments for affected integrations, and update Insider Risk procedures to use Needs Attention and record alert outcomes.",
       "keyChanges": [
         {
           "title": "Endpoint DLP will require explicit Just-in-time audit scope",
-          "detail": "Microsoft says Endpoint DLP will require administrators to configure which users or groups have their activities audited under Just-in-time protection. Rollout begins in late April 2027, and administrators must update configurations and deploy anti-malware client version 4.18.26060 or later.",
-          "product": "Microsoft Purview Endpoint Data Loss Prevention",
+          "detail": "Endpoint DLP will require administrators to configure which users or groups have their activities audited under Just-in-time protection. Rollout begins in late April 2027, and the notice requires configuration updates plus anti-malware client version 4.18.26060 or later.",
+          "product": "Endpoint Data Loss Prevention",
           "sourceId": "MC1387575"
         },
         {
-          "title": "Endpoint DLP will replace free-form extensions with curated choices",
-          "detail": "In April 2027, Endpoint DLP will introduce a pre-curated list of supported file extensions for policy configuration, removing free-form entry. Existing policies remain unchanged unless edited; unsupported extensions must be removed when a policy is modified.",
-          "product": "Microsoft Purview Endpoint Data Loss Prevention",
+          "title": "Endpoint DLP will replace free-form extension entry with a curated list",
+          "detail": "Starting in April 2027, policy configuration will use a pre-curated list of supported file extensions instead of free-form entry. Existing policies remain unchanged unless edited; unsupported extensions must be removed when a policy is modified.",
+          "product": "Endpoint Data Loss Prevention",
           "sourceId": "MC1384415"
         },
         {
-          "title": "Communication Compliance loses Security Copilot contextual summarization",
-          "detail": "Security Copilot contextual summarization in Purview Communication Compliance was turned off to address content provenance requirements. Reviewers can no longer generate these summaries, although existing review workflows continue; the change completed by early December 2026.",
+          "title": "Communication Compliance loses Security Copilot contextual summaries",
+          "detail": "Security Copilot contextual summarization in Purview Communication Compliance was turned off to address content provenance requirements. The change completed by early December 2026: reviewers can no longer generate these summaries, but existing review workflows continue.",
           "product": "Communication Compliance",
           "sourceId": "MC1593030"
         },
         {
-          "title": "Purview DSPM lists four third-party integrations as unsupported",
-          "detail": "The DSPM guidance states that Salesforce via Varonis, Databricks via BigID, Snowflake via Cyera, and Google Cloud Platform via OneTrust are no longer supported. Administrators should check whether their deployments rely on any of these integrations.",
-          "product": "Microsoft Purview Data Security Posture Management",
+          "title": "DSPM guidance names four integrations as no longer supported",
+          "detail": "The updated DSPM overview states that Salesforce via Varonis, Databricks via BigID, Snowflake via Cyera, and Google Cloud Platform via OneTrust are no longer supported in Microsoft Purview DSPM. Administrators should check whether their deployments rely on any of these integrations.",
+          "product": "Data Security Posture Management",
           "sourceId": "doc-2026-12-15-learn-about-microsoft-purview-data-security-posture-management-dspm-314"
         },
         {
-          "title": "Insider Risk shifts alert triage from Alert Spotlight to Needs Attention",
-          "detail": "Insider Risk activity guidance removes preview labels from several alert features, adds alert outcome classifications, and directs users to the Needs Attention filter when Alert Spotlight is removed on August 31, 2026. Procedures should use the Alerts tab and record triage outcomes.",
+          "title": "Insider Risk guidance adds alert outcomes and replaces Alert Spotlight",
+          "detail": "The investigation guidance removes preview labels from several alert features, adds alert outcome classifications, and directs users to the Needs Attention filter following Alert Spotlight’s stated removal on August 31, 2026. Procedures should use the Alerts tab, record triage outcomes, and rely on Needs Attention.",
           "product": "Insider Risk Management",
           "sourceId": "doc-2026-12-15-investigate-microsoft-purview-insider-risk-management-activities-692"
         }
@@ -1127,11 +1127,11 @@
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-15T08:36:51.613Z",
+      "generatedAt": "2026-12-15T14:34:12.980Z",
       "usage": {
         "inputTokens": 10025,
-        "outputTokens": 3631,
-        "costUsd": 0.006362
+        "outputTokens": 4274,
+        "costUsd": 0.007134
       }
     }
   },
@@ -1183,54 +1183,54 @@
       }
     },
     "2026-12": {
-      "headline": "Purview pairs priority hard deletes with DSPM classic’s January 2027 retirement",
-      "overview": "December’s consequential Purview changes centered on control and lifecycle decisions: Data Lifecycle Management is rolling out priority cleanup for approved hard deletion of selected OneDrive and SharePoint content, while DSPM classic and DSPM for AI classic face retirement by the end of January 2027. Endpoint DLP is slated for tighter Just-in-time audit scoping, and Communication Compliance has already lost Security Copilot contextual summaries. A substantive DSPM Learn update also lists four unsupported integration paths; most other supplied documentation edits were metadata, title, or feedback-link maintenance.",
-      "adminImpact": "Plan migration from both classic DSPM experiences before the end of January 2027. Use priority cleanup only with its required eDiscovery approval. For Endpoint DLP, prepare explicit user or group scoping and deploy anti-malware client version 4.18.26060 or later ahead of the late-April 2027 rollout. Inform Communication Compliance reviewers that contextual summaries are unavailable and update related guidance. Review DSPM deployments for dependencies on Salesforce via Varonis, Databricks via BigID, Snowflake via Cyera, or Google Cloud Platform via OneTrust.",
+      "headline": "Purview’s hard-delete approvals and DSPM retirement set December’s agenda",
+      "overview": "Purview’s consequential December moves are a controlled deletion workflow and a fixed DSPM migration deadline. Data Lifecycle Management is rolling out priority cleanup that can hard-delete selected OneDrive and SharePoint content despite retention policies, with required eDiscovery approval; DSPM classic and DSPM for AI classic retire by the end of January 2027. The period also changes adaptive-scope defaults, extends DLP and auto-labeling toward connected non-Microsoft apps, and prepares a new Endpoint DLP Just-in-time audit requirement. Most supplied Learn edits were metadata or title normalization; substantive guidance updates covered DSPM integration support boundaries and Insider Risk trigger-selection behavior.",
+      "adminImpact": "Prioritize moving classic DSPM workflows before the end of January 2027, and build required eDiscovery approval into any priority-cleanup deletion process. Review adaptive-scope queries for inactive or soft-deleted recipients and site owners. For cross-application DLP, the announced delivery path is through Microsoft Defender for Cloud Apps connectors, with public preview scheduled for mid-March 2027. Before the Endpoint DLP Just-in-time rollout, prepare explicit user or group scopes and deploy anti-malware client 4.18.26060 or later. Separately, review DSPM deployments for Salesforce via Varonis, Databricks via BigID, Snowflake via Cyera, and Google Cloud Platform via OneTrust, which updated guidance says are no longer supported; verify individual non-Microsoft Insider Risk triggers when‍",
       "keyChanges": [
         {
-          "title": "Priority cleanup can hard-delete selected OneDrive and SharePoint content",
-          "detail": "Data Lifecycle Management is rolling out a priority cleanup workflow that lets administrators hard-delete specific OneDrive and SharePoint content even when retention policies apply, subject to required eDiscovery approval. Rollout runs from mid-August 2026 through February 2027.",
+          "title": "Priority cleanup can hard-delete retained OneDrive and SharePoint content",
+          "detail": "Data Lifecycle Management is rolling out an admin-controlled workflow from mid-August 2026 through February 2027 for hard-deleting specific OneDrive and SharePoint content even when retention policies apply. Each deletion requires eDiscovery approval.",
           "product": "Data Lifecycle Management",
           "sourceId": "MC1261587"
         },
         {
-          "title": "Classic DSPM experiences retire by the end of January 2027",
-          "detail": "Microsoft is retiring DSPM classic and DSPM for AI classic and consolidating their capabilities into the current DSPM experience. Organizations using either classic experience must transition workflows to the current experience, which provides centralized posture management, reporting, and investigation features.",
-          "product": "DSPM",
+          "title": "Classic DSPM experiences retire at the end of January 2027",
+          "detail": "DSPM classic and DSPM for AI classic will be retired by the end of January 2027 and consolidated into the current DSPM experience for centralized posture management, reporting, and investigation. Organizations using classic workflows must transition them.",
+          "product": "Data Security Posture Management (DSPM)",
           "sourceId": "MC1481315"
         },
         {
-          "title": "Endpoint DLP will require explicit Just-in-time audit scoping",
-          "detail": "Beginning in late April 2027, administrators must specify which users or groups have their activity audited under Just-in-time protection. The rollout also requires anti-malware client version 4.18.26060 or later and is intended to reduce audit noise.",
+          "title": "Adaptive scopes will exclude inactive principals by default",
+          "detail": "The rollout beginning in December 2026 changes adaptive scopes to evaluate only active recipients and site owners by default. Administrators can explicitly include inactive or soft-deleted objects, and queries support ISO 8601 durations.",
+          "product": "Purview adaptive scopes",
+          "sourceId": "MC1450128"
+        },
+        {
+          "title": "Purview extends DLP and auto-labeling to connected non-Microsoft apps",
+          "detail": "Purview will support DLP and auto-labeling for applications such as Google Workspace, Box, and Salesforce through Microsoft Defender for Cloud Apps connectors. Policy creation and management are scheduled for public preview in mid-March 2027 and general availability by early April 2027.",
+          "product": "Data Loss Prevention and auto-labeling",
+          "sourceId": "MC1449180"
+        },
+        {
+          "title": "Endpoint DLP will require explicit Just-in-time audit scope",
+          "detail": "Beginning in late April 2027, administrators must configure which users or groups have activities audited under Just-in-time protection. The rollout also requires anti-malware client 4.18.26060 or later.",
           "product": "Endpoint Data Loss Prevention",
           "sourceId": "MC1387575"
-        },
-        {
-          "title": "Communication Compliance contextual summaries are now unavailable",
-          "detail": "Security Copilot contextual summarization in Communication Compliance was turned off by early December 2026 to address content-provenance requirements. Reviewers can no longer generate these summaries, although existing review workflows continue.",
-          "product": "Communication Compliance",
-          "sourceId": "MC1593030"
-        },
-        {
-          "title": "DSPM guidance now lists four integration paths as unsupported",
-          "detail": "The updated Learn article states that Salesforce via Varonis, Databricks via BigID, Snowflake via Cyera, and Google Cloud Platform via OneTrust are no longer supported in Microsoft Purview DSPM. Administrators should check whether current deployments rely on any of these integrations.",
-          "product": "DSPM",
-          "sourceId": "doc-2026-12-15-learn-about-microsoft-purview-data-security-posture-management-dspm-314"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-15T08:36:51.613Z",
+      "generatedAt": "2026-12-15T14:34:12.980Z",
       "usage": {
-        "inputTokens": 6559,
-        "outputTokens": 6777,
-        "costUsd": 0.009444
+        "inputTokens": 6554,
+        "outputTokens": 10979,
+        "costUsd": 0.014486
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-15T08:36:51.613Z",
+  "generatedAt": "2026-12-15T14:34:12.980Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
@@ -1363,22 +1363,22 @@
       "costUsd": 0.009985
     },
     "2026-12-15": {
-      "inputTokens": 45161,
-      "outputTokens": 27260,
-      "requests": 6,
-      "costUsd": 0.041744
+      "inputTokens": 67731,
+      "outputTokens": 45521,
+      "requests": 9,
+      "costUsd": 0.068171
     }
   },
   "lastRun": {
-    "inputTokens": 22575,
-    "outputTokens": 12041,
+    "inputTokens": 22570,
+    "outputTokens": 18261,
     "requests": 3,
-    "costUsd": 0.018964
+    "costUsd": 0.026427
   },
   "totalUsage": {
-    "inputTokens": 357379,
-    "outputTokens": 450688,
-    "requests": 102,
-    "costUsd": 0.612304
+    "inputTokens": 379949,
+    "outputTokens": 468949,
+    "requests": 105,
+    "costUsd": 0.638731
   }
 }

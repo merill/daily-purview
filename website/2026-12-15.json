@@ -27950,6 +27950,32 @@
         "generatedBy": "openai",
         "model": "gpt-5.6-luna"
       }
+    },
+    {
+      "filename": "Purview/data-classification-overview.md",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 2,
+      "changes": 2,
+      "patch": "diff --git a/Purview/data-classification-overview.md b/Purview/data-classification-overview.md\nindex 5d82a24..27ebffd 100644\n--- a/Purview/data-classification-overview.md\n+++ b/Purview/data-classification-overview.md\n@@ -61,8 +61,6 @@ Important\n \r\n The new Classifiers experience in Microsoft Purview is in preview and is available alongside the existing classification experiences. Classifiers you create, edit, or delete in either experience are reflected in the other. Features and functionality in the new experience might change before general availability.\r\n \r\n-**Known issue:** When training fails, the new Classifiers experience continues to show the trainable classifier as training. To see the failed status, open the classic Trainable classifiers page.\r\n-\r\n Explore the following classification types and related capabilities.\r\n \r\n ### Sensitive information types\r\n",
+      "baseCommitSha": "1d0a8b7a9d558d9767c4f4176f1dce16a59329db",
+      "commitSha": "9f2b6cbb18e482901565183650f0108678168246",
+      "commitMessage": "Mirror Learn: 1 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-15 10:31:45 +0000",
+      "githubUrl": "https://github.com/merill/purview-docs-mirror/blob/main/Purview/data-classification-overview.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/purview/data-classification-overview",
+      "eventId": "purview-docs:9f2b6cbb18e482901565183650f0108678168246:modified:Purview/data-classification-overview.md",
+      "firstSeenAt": "2026-12-15T14:34:05.621Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "Known issue documented for classifier training status",
+        "summary": "The documentation now notes that after training fails, the new Classifiers experience may continue to show the trainable classifier as training. The failed status appears on the classic Trainable classifiers page.",
+        "adminImpact": "If training status appears stuck, check the classic Trainable classifiers page to confirm whether training failed.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
     }
   ],
   "deletedFiles": [],
@@ -28071,14 +28097,14 @@
     }
   ],
   "summary": {
-    "totalCommits": 1,
-    "totalFiles": 1075,
+    "totalCommits": 2,
+    "totalFiles": 1076,
     "authors": [
       "github-actions[bot]"
     ]
   },
   "englishSummary": {
-    "overview": "Today's report includes 0 new, 1075 updated, and 0 removed Microsoft Purview documentation files across 3 documentation areas.",
+    "overview": "Today's report includes 0 new, 1076 updated, and 0 removed Microsoft Purview documentation files across 3 documentation areas.",
     "groups": [
       {
         "category": "Doc update",
@@ -29057,7 +29083,8 @@
           "Purview/use-content-search-to-search-third-party-data-that-was-imported.md",
           "Purview/whats-new.md",
           "Purview/zero-trust-microsoft-purview.md",
-          "Purview/zero-trust-purview-protect-data.md"
+          "Purview/zero-trust-purview-protect-data.md",
+          "Purview/data-classification-overview.md"
         ]
       },
       {
