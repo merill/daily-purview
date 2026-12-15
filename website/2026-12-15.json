@@ -28031,6 +28031,43 @@
       "version": "2026-12-14T22:09:59.923Z",
       "eventId": "message-center:MC1384415:2026-12-14T22:09:59.923Z",
       "firstSeenAt": "2026-12-15T03:05:32.772Z"
+    },
+    {
+      "id": "MC1593030",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-15",
+      "title": "Microsoft Purview | Security Copilot contextual summarization turned off in Communication Compliance",
+      "summary": "Security Copilot contextual summarization in Microsoft Purview Communication Compliance is turned off to address content provenance requirements. Reviewers cannot generate these summaries but can continue using existing review workflows. No admin action is needed; inform reviewers and update related guidance. The change completed by early December 2026.",
+      "product": {
+        "slug": "purview",
+        "name": "Microsoft Purview",
+        "short": "Purview",
+        "learn": "https://learn.microsoft.com/en-us/purview/",
+        "icon": "purview.svg"
+      },
+      "topic": {
+        "slug": "ai",
+        "name": "AI and Copilot",
+        "icon": "/assets/topics/ai.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1593030/",
+      "originalUrl": "https://mc.merill.net/message/MC1593030",
+      "body": "<p><b>What and Why</b></p><p>Security Copilot contextual summarization in Microsoft Purview Communication Compliance is being turned off while Microsoft addresses content provenance requirements for AI-generated summaries.</p><p>All other Communication Compliance capabilities remain available. We will provide a Message Center update when this capability is restored.</p><p><b>Rollout Schedule</b></p><p>Rollout began in late November 2026 and completed in early December 2026.</p><p><b>Impact on Your Organization</b></p><p>Reviewers in Communication Compliance can no longer generate Security Copilot contextual summaries for flagged communications.</p><p>Reviewers can continue to investigate flagged communications using existing Communication Compliance review workflows and controls.</p><p><b>Action Required/Recommendations</b></p><p>No admin action is required.</p><p>We recommend informing Communication Compliance reviewers of this change and updating any internal guidance or training that references Security Copilot contextual summaries.</p><p><b>Compliance considerations</b></p><p>This change is intended to align summary behavior with content provenance requirements for AI-generated output.</p><p>Learn more:</p><ul><li><a href=\"https://learn.microsoft.com/en-us/purview/communication-compliance\" rel=\"noopener noreferrer\">Learn about Communication Compliance</a></li><li><a href=\"https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-page#security-and-compliance\" rel=\"noopener noreferrer\">Configure Microsoft Copilot settings in the Microsoft 365 admin center</a></li><li><a href=\"https://learn.microsoft.com/en-us/purview/communication-compliance-investigate-remediate\" rel=\"noopener noreferrer\">Investigate and remediate Communication Compliance alerts</a></li></ul>",
+      "category": "preventOrFixIssue",
+      "services": [
+        "Microsoft Purview"
+      ],
+      "tags": [
+        "User impact"
+      ],
+      "startDate": "2026-12-15T04:18:34Z",
+      "endDate": "2027-01-15T06:00:00Z",
+      "lastModifiedDateTime": "2026-12-15T04:19:26.437Z",
+      "version": "2026-12-15T04:19:26.437Z",
+      "eventId": "message-center:MC1593030:2026-12-15T04:19:26.437Z",
+      "firstSeenAt": "2026-12-15T08:36:51.192Z"
     }
   ],
   "summary": {
