@@ -1,0 +1,61 @@
+{
+  "newFiles": [],
+  "modifiedFiles": [
+    {
+      "filename": "Purview/retention-policies-sharepoint.md",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 1,
+      "changes": 6,
+      "patch": "diff --git a/Purview/retention-policies-sharepoint.md b/Purview/retention-policies-sharepoint.md\nindex a1620eb..3e926f4 100644\n--- a/Purview/retention-policies-sharepoint.md\n+++ b/Purview/retention-policies-sharepoint.md\n@@ -14,6 +14,8 @@ f1.keywords: NOCSH\n ms.date: 2025-09-22T00:00:00Z\n audience: Admin\n ms.topic: concept-article\n+ai-usage: ai-assisted\n+ms.custom: msecd-doc-authoring-1033\n ms.service: purview\n ms.subservice: purview-data-lifecycle-management\n ms.collection:\n@@ -64,6 +66,8 @@ All files stored in SharePoint (and SharePoint Embedded) or OneDrive sites can b\n The following files can be deleted:\r\n \r\n - When you use a retention policy: All files in document libraries, which include any automatically created SharePoint document libraries, such as **Site Assets**.\r\n+\r\n+    Retention policies don't delete files in the following library types: web page libraries and XML form libraries.\r\n - When you use retention labels: All files in all document libraries, and all files at the root level that aren't in a folder.\r\n \r\n Tip\r\n@@ -83,7 +87,7 @@ When you apply a retention label to a supported list item that has a document at\n \r\n Retention settings from both retention policies and retention labels don't apply to organizing structures that include libraries, lists, folders, and Loop workspaces.\r\n \r\n-For retention policies and label policies: SharePoint sites must be indexed for the retention settings to be applied. However, if items in SharePoint document libraries are configured to not appear in search results, this configuration doesn't exclude files from the retention settings.\r\n+For retention policies and label policies: SharePoint sites must be indexed for retention settings to be applied. If a document library is set so its items don't appear in search results, files in that library are still retained, but they aren't deleted at the end of the retention period.\r\n \r\n If a site is configured with the [Set-SPOSite](/en-us/powershell/module/sharepoint-online/set-sposite) parameter *LockState* that's set to NoAccess or ReadOnly, items in that site can't be deleted with this site configuration.\r\n \r\n",
+      "baseCommitSha": "d44c6996f90458c56582ad06063b2e5e6ee67d2c",
+      "commitSha": "32c9f5d15e298a8fa18a81dcdc050e7b963e7552",
+      "commitMessage": "Mirror Learn: 1 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-18 10:26:06 +0000",
+      "githubUrl": "https://github.com/merill/purview-docs-mirror/blob/main/Purview/retention-policies-sharepoint.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/purview/retention-policies-sharepoint",
+      "eventId": "purview-docs:32c9f5d15e298a8fa18a81dcdc050e7b963e7552:modified:Purview/retention-policies-sharepoint.md",
+      "firstSeenAt": "2026-12-18T14:28:34.765Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "SharePoint retention behavior is clarified",
+        "summary": "The documentation now states that retention policies don't delete files in web page or XML form libraries. It also clarifies that items hidden from search remain retained but aren't deleted when the retention period ends.",
+        "adminImpact": "Review retention expectations for these SharePoint library and search settings; no administrator action is required by the update.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    }
+  ],
+  "deletedFiles": [],
+  "messageCenterItems": [],
+  "summary": {
+    "totalCommits": 1,
+    "totalFiles": 1,
+    "authors": [
+      "github-actions[bot]"
+    ]
+  },
+  "englishSummary": {
+    "overview": "Today's report includes 0 new, 1 updated, and 0 removed Microsoft Purview documentation files across 1 documentation area.",
+    "groups": [
+      {
+        "category": "Doc update",
+        "title": "Microsoft Purview",
+        "summary": "The documentation now states that retention policies don't delete files in web page or XML form libraries. It also clarifies that items hidden from search remain retained but aren't deleted when the retention period ends.",
+        "sourceFiles": [
+          "Purview/retention-policies-sharepoint.md"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "category": "Doc update",
+        "headline": "Microsoft Purview",
+        "detail": "The documentation now states that retention policies don't delete files in web page or XML form libraries. It also clarifies that items hidden from search remain retained but aren't deleted when the retention period ends."
+      }
+    ],
+    "generatedBy": "fallback"
+  }
+}

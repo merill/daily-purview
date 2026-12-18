@@ -809,6 +809,28 @@
         "outputTokens": 9657,
         "costUsd": 0.012533
       }
+    },
+    "2026-12-18": {
+      "headline": "SharePoint retention guidance now covers web page, XML libraries and hidden items",
+      "overview": "Updated Data Lifecycle guidance says retention policies do not delete files in SharePoint web page or XML form libraries. It also clarifies that items hidden from search remain retained but are not deleted when the retention period ends.",
+      "adminImpact": "Review retention expectations for these SharePoint library and search settings; the update itself requires no administrator action.",
+      "keyChanges": [
+        {
+          "title": "Retention guidance clarifies library and search-setting behavior",
+          "detail": "The updated guidance states that retention policies do not delete files in web page or XML form libraries. Items hidden from search remain retained, but are not deleted when the retention period ends.",
+          "product": "Data Lifecycle",
+          "sourceId": "doc-2026-12-18-retention-policies-sharepoint-01"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-18T14:28:44.365Z",
+      "usage": {
+        "inputTokens": 1029,
+        "outputTokens": 483,
+        "costUsd": 0.000785
+      }
     }
   },
   "weeks": {
@@ -1089,49 +1111,49 @@
       }
     },
     "2026-12-14": {
-      "headline": "Endpoint DLP plans scoped auditing and curated file extensions for April 2027",
-      "overview": "Endpoint DLP is slated for two April 2027 changes: Just-in-time protection will require explicit user or group audit scope, while policy editing will use a pre-curated file-extension list. Communication Compliance’s Security Copilot contextual summarization is already turned off for content-provenance reasons. Other meaningful updates include four unsupported DSPM integrations and disabled-by-default MP4 labeling support guidance, alongside routine documentation maintenance.",
-      "adminImpact": "Prepare for the Endpoint DLP rollout by reviewing audited users and groups, deploying anti-malware client 4.18.26060 or later, and checking file-extension policies before editing them. Inform Communication Compliance reviewers that contextual summaries are unavailable; no configuration change is required. Review DSPM deployments using the affected partner integrations, and enable MP4 support where needed while checking automatic recording-labeling policies before disabling it.",
+      "headline": "Communication Compliance loses Security Copilot summaries to meet content-provenance requirements",
+      "overview": "The week's meaningful changes center on active behavior and rollout guidance. Communication Compliance contextual summaries from Security Copilot are now turned off; Endpoint Data Loss Prevention has two changes scheduled for April 2027; updated Information Protection guidance makes MP4 support opt-in; and DSPM now lists four integration paths as unsupported. Many other supplied updates are metadata, formatting, or ordinary documentation maintenance.",
+      "adminImpact": "Update Communication Compliance reviewer guidance, prepare Endpoint DLP user and group audit scopes and client versions for the 2027 rollout, review extension policies before editing them, verify MP4 support where labeled recordings are in scope, and check DSPM deployments for the affected integration paths.",
       "keyChanges": [
         {
+          "title": "Communication Compliance turns off Security Copilot contextual summaries",
+          "detail": "Microsoft says Security Copilot contextual summarization was turned off to address content-provenance requirements. Reviewers can no longer generate these summaries, but existing review workflows continue; the change completed by early December 2026. Update reviewer guidance rather than changing configuration.",
+          "product": "Communication Compliance",
+          "sourceId": "MC1593030"
+        },
+        {
           "title": "Endpoint DLP will require explicit Just-in-time audit scope",
-          "detail": "Microsoft says the change rolls out in late April 2027. Administrators must explicitly select which users or groups have their activities audited under Just-in-time protection, and must deploy anti-malware client version 4.18.26060 or later.",
-          "product": "Data Loss Prevention",
+          "detail": "The late-April 2027 rollout will require administrators to identify the users or groups whose activity is audited under Just-in-time protection. Microsoft also requires anti-malware client version 4.18.26060 or later, so configurations and client deployments should be prepared before rollout.",
+          "product": "Endpoint Data Loss Prevention",
           "sourceId": "MC1387575"
         },
         {
           "title": "Endpoint DLP will replace free-form extensions with a curated list",
-          "detail": "The April 2027 rollout will provide a pre-curated list of supported file extensions for policy configuration. Existing policies remain unchanged unless edited; unsupported extensions must be removed when an affected policy is modified.",
-          "product": "Data Loss Prevention",
+          "detail": "Microsoft plans to introduce a pre-curated list of supported file extensions for policy configuration in April 2027. Existing policies remain unchanged unless edited, but unsupported extensions must be removed when a policy is modified. The message identifies no compliance impact.",
+          "product": "Endpoint Data Loss Prevention",
           "sourceId": "MC1384415"
         },
         {
-          "title": "Communication Compliance loses Security Copilot contextual summaries",
-          "detail": "Security Copilot contextual summarization in Microsoft Purview Communication Compliance was turned off by early December 2026 to address content-provenance requirements. Reviewers can no longer generate these summaries, but existing review workflows continue.",
-          "product": "Purview",
-          "sourceId": "MC1593030"
-        },
-        {
-          "title": "DSPM guidance now marks four partner integrations unsupported",
-          "detail": "The updated DSPM guidance says Salesforce through Varonis, Databricks through BigID, Snowflake through Cyera, and Google Cloud Platform through OneTrust are no longer supported. Administrators should check deployments that rely on these integrations.",
-          "product": "DSPM",
-          "sourceId": "doc-2026-12-15-learn-about-microsoft-purview-data-security-posture-management-dspm-09"
-        },
-        {
-          "title": "MP4 labeling guidance identifies a disabled-by-default tenant setting",
-          "detail": "For SharePoint and OneDrive files, MP4 support is disabled by default and can be enabled through Purview Settings or SharePoint Online PowerShell. Disabling remains PowerShell-only and may stop automatic recording labeling unless related publishing policies are updated first.",
+          "title": "MP4 sensitivity-label support is documented as disabled by default",
+          "detail": "The updated guidance says MP4 support can be enabled from Purview Settings or SharePoint Online PowerShell. Disabling remains PowerShell-only and may stop automatic labeling of recordings unless related policies are updated first; administrators should turn off automatic meeting-label application in affected publishing policies before disabling support.",
           "product": "Information Protection",
           "sourceId": "doc-2026-12-15-enable-sensitivity-labels-for-files-in-sharepoint-and-onedrive-25"
+        },
+        {
+          "title": "DSPM guidance now lists four integration paths as unsupported",
+          "detail": "The updated DSPM overview says Salesforce via Varonis, Databricks via BigID, Snowflake via Cyera, and Google Cloud Platform via OneTrust are no longer supported. Administrators should review deployments that rely on any of these integration paths.",
+          "product": "Data Security Posture Management",
+          "sourceId": "doc-2026-12-15-learn-about-microsoft-purview-data-security-posture-management-dspm-09"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-16T04:50:29.096Z",
+      "generatedAt": "2026-12-18T14:28:44.365Z",
       "usage": {
-        "inputTokens": 4791,
-        "outputTokens": 6079,
-        "costUsd": 0.008253
+        "inputTokens": 4913,
+        "outputTokens": 5510,
+        "costUsd": 0.007595
       }
     }
   },
@@ -1183,71 +1205,59 @@
       }
     },
     "2026-12": {
-      "headline": "DSPM classic retires in January as Purview expands approval-gated hard-deletes and endpoint controls",
-      "overview": "December’s consequential items combine a fixed migration deadline with tighter control over data deletion and audit scope. Microsoft will retire DSPM classic and DSPM for AI classic by the end of January 2027; Data Lifecycle Management is rolling out an approval-gated path to hard-delete selected OneDrive and SharePoint content despite retention policies. Adaptive scopes are shifting to active recipients and site owners by default, and Endpoint DLP will require explicit user or group scope for Just-in-time auditing. Communication Compliance’s Security Copilot contextual summaries were turned off by early December. The 41 documentation updates were otherwise largely metadata, formatting, or wording maintenance, with actionable exceptions including Copilot DLP’s E5 requirement, MP4 labeling setup, and SensitiveType search limitations.",
-      "adminImpact": "Move any classic DSPM workflows to the single current experience before the end-January deadline. If using priority cleanup, preserve the required eDiscovery review and approval. Review adaptive-scope queries that depend on inactive or soft-deleted recipients or site owners, and explicitly include them where needed. Before the Endpoint DLP rollout, define the audited users and groups and plan for anti-malware client 4.18.26060 or later. Tell Communication Compliance reviewers that summaries cannot be generated; Microsoft says no configuration change is required. For the specified Copilot DLP controls, verify E5 licensing. For MP4 labeling, use Purview Settings or SharePoint Online PowerShell to enable support, and update automatic recording-labeling policies before disabling it.",
+      "headline": "DSPM classic retires by January’s end as Communication Compliance loses Copilot summaries",
+      "overview": "December’s consequential changes were a fixed DSPM migration deadline, a completed Communication Compliance behavior change, and sharper controls around retained data, adaptive scopes, and MP4 labeling. Microsoft will retire DSPM classic and DSPM for AI classic by the end of January 2027, while Security Copilot contextual summaries were turned off by early December for content-provenance reasons. Data Lifecycle Management is rolling out an approval-gated hard-delete workflow for selected OneDrive and SharePoint content, and adaptive scopes are changing their default identity evaluation. Most other Learn edits were metadata, formatting, or narrower implementation guidance.",
+      "adminImpact": "Move classic DSPM workflows to the current experience before the end of January. Tell Communication Compliance reviewers that contextual summaries cannot be generated. If adopting priority cleanup, account for the required eDiscovery approval before hard deletion. Review adaptive-scope queries that depend on inactive or soft-deleted recipients or site owners. For MP4 labeling, enable support before applying labels; before disabling it, turn off automatic meeting-label application for recordings in affected publishing policies.",
       "keyChanges": [
         {
-          "title": "DSPM classic and DSPM for AI classic will retire by end of January 2027",
-          "detail": "Microsoft is unifying the classic experiences into a single current DSPM experience with centralized posture management, reporting, and investigation features. Organizations using either classic workflow need to transition before the stated deadline.",
-          "product": "DSPM",
+          "title": "Classic DSPM experiences have a fixed end-of-January 2027 retirement date",
+          "detail": "Microsoft is retiring DSPM classic and DSPM for AI classic by the end of January 2027 and consolidating their capabilities into a single current DSPM experience. Organizations using classic workflows need to transition posture-management, reporting, and investigation workflows.",
+          "product": "Purview DSPM",
           "sourceId": "MC1481315"
         },
         {
-          "title": "Data Lifecycle Management adds an approval-gated hard-delete path",
-          "detail": "The priority cleanup workflow is rolling out from mid-August 2026 through February 2027. It can hard-delete selected OneDrive and SharePoint content while overriding retention policies, subject to required eDiscovery approval and administrator-controlled review.",
+          "title": "Communication Compliance Security Copilot contextual summaries are turned off",
+          "detail": "The change completed by early December to address content-provenance requirements. Reviewers cannot generate these summaries, while existing Communication Compliance review workflows continue.",
+          "product": "Communication Compliance",
+          "sourceId": "MC1593030"
+        },
+        {
+          "title": "Priority cleanup adds an approval-gated hard-delete path for selected cloud content",
+          "detail": "Data Lifecycle Management is rolling out a workflow that can hard-delete specific OneDrive and SharePoint content even when retention policies apply. The workflow requires eDiscovery approval and is rolling out from mid-August 2026 through February 2027.",
           "product": "Data Lifecycle Management",
           "sourceId": "MC1261587"
         },
         {
-          "title": "Adaptive scopes default to active recipients and site owners",
-          "detail": "The change rolling out in December 2026 evaluates only active recipients and site owners by default, with options to include inactive or soft-deleted objects. Queries also support ISO 8601 durations; Microsoft says no immediate action is required.",
-          "product": "Adaptive Scopes",
+          "title": "Adaptive scopes default to evaluating active recipients and site owners",
+          "detail": "The December 2026 rollout changes adaptive scopes to evaluate only active recipients and site owners by default. Administrators can explicitly include inactive or soft-deleted identities, and queries support ISO 8601 durations; no immediate action is required unless existing scope logic depends on those identities.",
+          "product": "Purview Adaptive Scopes",
           "sourceId": "MC1450128"
         },
         {
-          "title": "Endpoint DLP will make Just-in-time auditing explicitly user- or group-scoped",
-          "detail": "Beginning in late April 2027, admins must configure which users or groups have activities audited under Just-in-time protection. The rollout also requires anti-malware client 4.18.26060 or later.",
-          "product": "Endpoint Data Loss Prevention",
-          "sourceId": "MC1387575"
-        },
-        {
-          "title": "Communication Compliance’s Security Copilot contextual summaries are turned off",
-          "detail": "The change completed by early December 2026 to address content provenance requirements. Reviewers cannot generate these summaries, but existing Communication Compliance review workflows continue.",
-          "product": "Communication Compliance",
-          "sourceId": "MC1593030"
+          "title": "SharePoint and OneDrive guidance specifies MP4 support is disabled by default",
+          "detail": "The updated guidance states that MP4 support can be enabled from Purview Settings or SharePoint Online PowerShell. Disabling remains PowerShell-only and may stop automatic labeling of recordings unless related policies are updated first.",
+          "product": "Information Protection",
+          "sourceId": "doc-2026-12-15-enable-sensitivity-labels-for-files-in-sharepoint-and-onedrive-25"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-16T04:50:29.096Z",
+      "generatedAt": "2026-12-18T14:28:44.365Z",
       "usage": {
-        "inputTokens": 6739,
-        "outputTokens": 9457,
-        "costUsd": 0.012696
+        "inputTokens": 6710,
+        "outputTokens": 11011,
+        "costUsd": 0.014555
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-16T04:50:29.096Z",
+  "generatedAt": "2026-12-18T14:28:44.365Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
   },
   "usageByDay": {
-    "2026-11-11": {
-      "inputTokens": 6692,
-      "outputTokens": 19170,
-      "requests": 3,
-      "costUsd": 0.024342
-    },
-    "2026-11-12": {
-      "inputTokens": 6309,
-      "outputTokens": 10170,
-      "requests": 3,
-      "costUsd": 0.013466
-    },
     "2026-11-13": {
       "inputTokens": 32747,
       "outputTokens": 27076,
@@ -1367,18 +1377,24 @@
       "outputTokens": 25193,
       "requests": 3,
       "costUsd": 0.033483
+    },
+    "2026-12-18": {
+      "inputTokens": 12652,
+      "outputTokens": 17004,
+      "requests": 3,
+      "costUsd": 0.022935
     }
   },
   "lastRun": {
-    "inputTokens": 16255,
-    "outputTokens": 25193,
+    "inputTokens": 12652,
+    "outputTokens": 17004,
     "requests": 3,
-    "costUsd": 0.033483
+    "costUsd": 0.022935
   },
   "totalUsage": {
-    "inputTokens": 396204,
-    "outputTokens": 494142,
-    "requests": 108,
-    "costUsd": 0.672214
+    "inputTokens": 408856,
+    "outputTokens": 511146,
+    "requests": 111,
+    "costUsd": 0.695149
   }
 }
