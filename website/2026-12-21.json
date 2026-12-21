@@ -1,0 +1,55 @@
+{
+  "newFiles": [],
+  "modifiedFiles": [],
+  "deletedFiles": [],
+  "messageCenterItems": [
+    {
+      "id": "MC1601732",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-21",
+      "title": "Microsoft Purview eDiscovery: Clarification of direct export expiration scope (MC1217141)",
+      "summary": "This message clarifies the scope of the direct export expiration described in MC1217141 (\"Microsoft Purview eDiscovery | Direct export expiration change\", published January 13, 2026).",
+      "product": {
+        "slug": "purview",
+        "name": "Microsoft Purview",
+        "short": "Purview",
+        "learn": "https://learn.microsoft.com/en-us/purview/",
+        "icon": "purview.svg"
+      },
+      "topic": {
+        "slug": "general",
+        "name": "General",
+        "icon": "/assets/topics/general.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1601732/",
+      "originalUrl": "https://mc.merill.net/message/MC1601732",
+      "body": "<p><span>This message clarifies the scope of the\ndirect export expiration described in MC1217141 (\"Microsoft Purview\neDiscovery | Direct export expiration change\", published January 13,\n2026).<o:p></o:p></span></p><p><span>The 14-day expiration applies to all direct\nexports, including those created before February 16, 2026, as described in the\nMicrosoft Purview eDiscovery documentation. This supersedes the statement in\nMC1217141 that exports created before that date would not be affected.<o:p></o:p></span></p><h3><span>How this affects your organization<o:p></o:p></span></h3><p><span>·<span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\n</span></span><span>Direct exports are kept for 14\ndays after they are created. After that, they expire and are removed from\nMicrosoft-managed storage.<o:p></o:p></span></p><p><span>·<span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\n</span></span><span>This includes direct exports\ncreated before February 16, 2026. Those exports are no longer available for\ndownload.<o:p></o:p></span></p><p><span>·<span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\n</span></span><span>Review set exports are not\nsubject to this expiration.<o:p></o:p></span></p><p><span>·<span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\n</span></span><span>Export expiration does not\ndelete content from its original location in Microsoft 365, and does not change\nyour eDiscovery cases, searches or holds. Only the generated export packages\nexpire.<o:p></o:p></span></p><h3><span>What you need to do<o:p></o:p></span></h3><p><span>·<span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\n</span></span><span>Download exports within 14 days\nof creating them and keep them in storage your organization controls, in line\nwith your legal and retention needs.<o:p></o:p></span></p><p><span>·<span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\n</span></span><span>If you need an export that has\nexpired, run the export again from the original case. You can re-create it as\nlong as the source content is still available and remains unchanged (for\nexample, preserved by a hold or still in its original location).<o:p></o:p></span></p><p><span>·<span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\n</span></span><span>Review your internal processes\nand documentation that refer to MC1217141 to make sure they reflect the 14-day\nexpiration for all direct exports.<o:p></o:p></span></p><p><span>·<span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\n</span></span><span>For more information, see\nMicrosoft documentation for Export search results in eDiscovery (<a href=\"https://learn.microsoft.com/en-us/purview/edisc-search-export?view=o365-worldwide#export-considerations\" rel=\"noopener noreferrer\">Export\nsearch results in eDiscovery | Microsoft Learn</a>).<o:p></o:p></span></p><p><span>If you need help re-creating exports,\ncontact Microsoft Support.<o:p></o:p></span></p><h3><span>Compliance considerations<o:p></o:p></span></h3><p>\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n</p><table>\n <tbody><tr>\n  <td>\n  <h3><span>Question<o:p></o:p></span></h3>\n  </td>\n  <td>\n  <h3><span>Explanation</span><span><o:p></o:p></span></h3>\n  </td>\n </tr>\n <tr>\n  <td>\n  <p><b><span>Does the change alter how existing customer data is\n  processed, stored, or accessed (e.g., documents, emails, chats, etc.)?<o:p></o:p></span></b></p>\n  </td>\n  <td>\n  <p><span>Direct export download containers will expire after 14\n  days, but underlying source data in Microsoft 365 remains unchanged.<o:p></o:p></span></p>\n  </td>\n </tr>\n</tbody></table>",
+      "category": "stayInformed",
+      "services": [
+        "Microsoft Purview"
+      ],
+      "tags": [
+        "Admin impact"
+      ],
+      "startDate": "2026-12-21T15:11:23Z",
+      "endDate": "2027-01-21T00:00:00Z",
+      "lastModifiedDateTime": "2026-12-21T15:17:50.47Z",
+      "version": "2026-12-21T15:17:50.47Z",
+      "eventId": "message-center:MC1601732:2026-12-21T15:17:50.47Z",
+      "firstSeenAt": "2026-12-21T20:28:25.303Z"
+    }
+  ],
+  "summary": {
+    "totalCommits": 0,
+    "totalFiles": 0,
+    "authors": []
+  },
+  "englishSummary": {
+    "overview": "No substantive Microsoft Purview documentation changes were detected for this report.",
+    "groups": [],
+    "highlights": [],
+    "generatedBy": "fallback"
+  }
+}
