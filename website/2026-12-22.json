@@ -1,0 +1,61 @@
+{
+  "newFiles": [],
+  "modifiedFiles": [
+    {
+      "filename": "Purview/dlp-policy-reference.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "patch": "diff --git a/Purview/dlp-policy-reference.md b/Purview/dlp-policy-reference.md\nindex 2c9ccd1..a9c1dbb 100644\n--- a/Purview/dlp-policy-reference.md\n+++ b/Purview/dlp-policy-reference.md\n@@ -384,7 +384,7 @@ When you select multiple locations for a policy, a \"no\" value for a content defi\n | On-premises repositories | Yes | Yes | No |\r\n | Fabric and Power BI | Yes | Yes | No |\r\n | Microsoft 365 Copilot (preview) | No | Yes | No |\r\n-| Managed cloud apps | Yes | No | No |\r\n+| Managed cloud apps | Yes | Yes | No |\r\n | Unmanaged cloud apps | Yes | Yes | No |\r\n \r\n DLP supports using trainable classifiers as a condition to detect sensitive information. Content can be defined by trainable classifiers in Exchange, SharePoint sites, OneDrive accounts, Teams Chat and Channels, Devices, and unmanaged cloud apps. For more information, see [Trainable Classifiers](trainable-classifiers-learn-about).\r\n",
+      "baseCommitSha": "a689ce6e56a78d39d1d638eae96539adf5824b49",
+      "commitSha": "9076031b378761426dd05307daffaeaee2b93d67",
+      "commitMessage": "Mirror Learn: 1 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-21 22:25:58 +0000",
+      "githubUrl": "https://github.com/merill/purview-docs-mirror/blob/main/Purview/dlp-policy-reference.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/purview/dlp-policy-reference",
+      "eventId": "purview-docs:9076031b378761426dd05307daffaeaee2b93d67:modified:Purview/dlp-policy-reference.md",
+      "firstSeenAt": "2026-12-22T02:31:06.228Z",
+      "englishSummary": {
+        "category": "Feature update",
+        "headline": "Managed cloud apps support matrix updated",
+        "summary": "The Managed cloud apps row now shows Yes, Yes, No instead of Yes, No, No.",
+        "adminImpact": "Review the updated support status when evaluating managed cloud apps for DLP policies.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    }
+  ],
+  "deletedFiles": [],
+  "messageCenterItems": [],
+  "summary": {
+    "totalCommits": 1,
+    "totalFiles": 1,
+    "authors": [
+      "github-actions[bot]"
+    ]
+  },
+  "englishSummary": {
+    "overview": "Today's report includes 0 new, 1 updated, and 0 removed Microsoft Purview documentation files across 1 documentation area.",
+    "groups": [
+      {
+        "category": "Feature update",
+        "title": "Microsoft Purview",
+        "summary": "The Managed cloud apps row now shows Yes, Yes, No instead of Yes, No, No.",
+        "sourceFiles": [
+          "Purview/dlp-policy-reference.md"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "category": "Feature update",
+        "headline": "Microsoft Purview",
+        "detail": "The Managed cloud apps row now shows Yes, Yes, No instead of Yes, No, No."
+      }
+    ],
+    "generatedBy": "fallback"
+  }
+}

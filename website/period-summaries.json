@@ -853,6 +853,28 @@
         "outputTokens": 610,
         "costUsd": 0.000935
       }
+    },
+    "2026-12-22": {
+      "headline": "DLP policy reference changes managed cloud apps support indicators to Yes, Yes, No",
+      "overview": "Microsoft updated the Data Loss Prevention policy reference: the Managed cloud apps row changed from Yes, No, No to Yes, Yes, No.",
+      "adminImpact": "Review the revised support status when evaluating managed cloud apps for DLP policies.",
+      "keyChanges": [
+        {
+          "title": "Managed cloud apps support row updated",
+          "detail": "The Managed cloud apps row in the DLP Policy Reference now shows Yes, Yes, No instead of Yes, No, No.",
+          "product": "Data Loss Prevention",
+          "sourceId": "doc-2026-12-22-dlp-policy-reference-01"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-22T02:31:13.485Z",
+      "usage": {
+        "inputTokens": 1004,
+        "outputTokens": 590,
+        "costUsd": 0.000909
+      }
     }
   },
   "weeks": {
@@ -1179,25 +1201,31 @@
       }
     },
     "2026-12-21": {
-      "headline": "Purview eDiscovery message clarifies scope of direct export expiration",
-      "overview": "Microsoft issued a targeted Message Center clarification for the direct export expiration announced in MC1217141 on January 13, 2026. The supplied notice identifies a scope clarification but does not provide further operational details.",
-      "adminImpact": "Administrators tracking eDiscovery direct exports should review MC1601732 alongside MC1217141. The supplied evidence does not identify the affected export scenarios, a revised date, or a required configuration change.",
+      "headline": "DLP managed cloud app support values change as eDiscovery export scope is clarified",
+      "overview": "The DLP policy reference now reports different support values for Managed cloud apps. Separately, Microsoft issued a Purview eDiscovery clarification about the scope of direct export expiration described in an earlier Message Center notice.",
+      "adminImpact": "DLP administrators should reassess managed cloud apps using the revised row: Yes, Yes, No replaces Yes, No, No. eDiscovery administrators should review the scope clarification alongside MC1217141 before interpreting the direct export expiration change.",
       "keyChanges": [
         {
-          "title": "Direct export expiration scope clarified",
-          "detail": "MC1601732 clarifies the scope of the direct export expiration described in MC1217141. The supplied message does not specify which exports are covered or introduce a separate administrator procedure.",
-          "product": "Purview eDiscovery",
+          "title": "Managed cloud apps row changes in the DLP policy reference",
+          "detail": "The Managed cloud apps row now shows Yes, Yes, No instead of Yes, No, No. This changes the documented support status used when evaluating managed cloud apps for DLP policies.",
+          "product": "Data Loss Prevention",
+          "sourceId": "doc-2026-12-22-dlp-policy-reference-01"
+        },
+        {
+          "title": "Purview clarifies direct export expiration scope",
+          "detail": "Message Center notice MC1601732 clarifies the scope of the direct export expiration described in MC1217141, “Microsoft Purview eDiscovery | Direct export expiration change,” published January 13, 2026.",
+          "product": "Purview",
           "sourceId": "MC1601732"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-21T20:28:25.523Z",
+      "generatedAt": "2026-12-22T02:31:13.485Z",
       "usage": {
-        "inputTokens": 824,
-        "outputTokens": 842,
-        "costUsd": 0.001175
+        "inputTokens": 931,
+        "outputTokens": 976,
+        "costUsd": 0.001357
       }
     }
   },
@@ -1249,54 +1277,54 @@
       }
     },
     "2026-12": {
-      "headline": "Purview’s priority cleanup hard-deletes retained content as DSPM classic nears retirement",
-      "overview": "December’s biggest operational changes were a controlled deletion path and a firm migration deadline. Data Lifecycle Management is rolling out priority cleanup for selected OneDrive and SharePoint content that can override retention policies, but only with required eDiscovery approval; DSPM classic and DSPM for AI classic retire at the end of January 2027. Communication Compliance’s Security Copilot contextual summaries were turned off by early December for content-provenance requirements, and adaptive scopes are moving to active-only defaults. Much of the Learn activity was metadata or routine wording maintenance; the material exception was updated DSPM guidance listing four integration paths as unsupported.",
-      "adminImpact": "Make the end-of-January DSPM migration the near-term priority and check deployments against the four integration paths now listed as unsupported. For priority cleanup, preserve the required eDiscovery approval step. Tell Communication Compliance reviewers they can no longer generate contextual summaries, and review adaptive scopes where inactive or soft-deleted recipients or site owners must remain included; the update provides explicit inclusion options.",
+      "headline": "Purview pairs eDiscovery-approved hard deletes with January DSPM classic retirement",
+      "overview": "December’s most consequential Purview changes are a controlled deletion workflow and a firm DSPM migration deadline. Data Lifecycle Management is rolling out Priority Cleanup for hard-deleting selected OneDrive and SharePoint content despite retention policies, subject to eDiscovery approval, while DSPM classic and DSPM for AI classic retire by the end of January 2027. Communication Compliance also lost Security Copilot contextual summaries, and Microsoft announced further 2027 changes for non-Microsoft app protection and Endpoint DLP.",
+      "adminImpact": "Treat the end of January 2027 as the DSPM migration cutoff and move classic workflows to the current experience. Incorporate required eDiscovery approval into any Priority Cleanup process. Update Communication Compliance reviewer guidance because contextual summaries are unavailable, although existing review workflows continue. For 2027 planning, assess Defender for Cloud Apps connector coverage for non-Microsoft applications and prepare Endpoint DLP user or group scopes alongside the required anti-malware client version.",
       "keyChanges": [
         {
-          "title": "Priority cleanup enables approved hard deletes across OneDrive and SharePoint",
-          "detail": "Data Lifecycle Management is rolling out a priority cleanup workflow that can hard-delete selected OneDrive and SharePoint content even when retention policies apply, subject to required eDiscovery approval. The stated rollout window runs from mid-August 2026 through February 2027.",
+          "title": "Priority Cleanup adds an eDiscovery-approved hard-delete workflow",
+          "detail": "Data Lifecycle Management is rolling out Priority Cleanup from mid-August 2026 through February 2027. It enables administrators to hard-delete specific OneDrive and SharePoint content even when retention policies apply, with required eDiscovery approval.",
           "product": "Data Lifecycle Management",
           "sourceId": "MC1261587"
         },
         {
-          "title": "DSPM classic experiences retire at the end of January 2027",
-          "detail": "Microsoft is retiring DSPM classic and DSPM for AI classic by the end of January 2027 and consolidating their capabilities into the current DSPM experience. Organizations using the classic versions need to move workflows to the current experience, which provides centralized posture management, reporting, and investigation.",
-          "product": "DSPM",
+          "title": "DSPM classic experiences retire at the end of January",
+          "detail": "DSPM classic and DSPM for AI classic will retire by the end of January 2027. Organizations using them must transition workflows to the current DSPM experience, which centralizes posture management, reporting, and investigations.",
+          "product": "Data Security Posture Management",
           "sourceId": "MC1481315"
         },
         {
           "title": "Communication Compliance loses Security Copilot contextual summaries",
-          "detail": "Security Copilot contextual summarization in Purview Communication Compliance was turned off by early December 2026 to address content-provenance requirements. Reviewers can continue existing review workflows, but they cannot generate those summaries.",
+          "detail": "Security Copilot contextual summarization in Purview Communication Compliance was turned off by early December 2026 to address content provenance requirements. Reviewers can no longer generate these summaries, but existing review workflows continue.",
           "product": "Communication Compliance",
           "sourceId": "MC1593030"
         },
         {
-          "title": "Adaptive scopes default to active recipients and site owners",
-          "detail": "Adaptive scopes are being updated to evaluate only active recipients and site owners by default. Administrators can explicitly include inactive or soft-deleted recipients and site owners, and the update also supports ISO 8601 durations in scope queries; rollout begins in December 2026.",
-          "product": "Adaptive scopes",
-          "sourceId": "MC1450128"
+          "title": "Purview plans DLP and auto-labeling for connected non-Microsoft apps",
+          "detail": "Purview will support DLP and auto-labeling for applications such as Google Workspace, Box, and Salesforce through Microsoft Defender for Cloud Apps connectors. Policy creation and management are scheduled for public preview in mid-March 2027 and general availability by early April 2027.",
+          "product": "Data Loss Prevention and auto-labeling",
+          "sourceId": "MC1449180"
         },
         {
-          "title": "DSPM guidance lists four integration paths as unsupported",
-          "detail": "The updated DSPM fundamentals guidance says Salesforce via Varonis, Databricks via BigID, Snowflake via Cyera, and Google Cloud Platform via OneTrust are no longer supported in Microsoft Purview DSPM. Administrators should check whether current deployments depend on any of these paths.",
-          "product": "DSPM",
-          "sourceId": "doc-2026-12-15-learn-about-microsoft-purview-data-security-posture-management-dspm-09"
+          "title": "Endpoint DLP will require explicit Just-in-time audit scopes",
+          "detail": "A rollout beginning in late April 2027 will require administrators to specify which users or groups are audited under Just-in-time protection. The change also requires anti-malware client version 4.18.26060 or later.",
+          "product": "Endpoint Data Loss Prevention",
+          "sourceId": "MC1387575"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-21T20:28:25.523Z",
+      "generatedAt": "2026-12-22T02:31:13.485Z",
       "usage": {
-        "inputTokens": 6798,
-        "outputTokens": 11026,
-        "costUsd": 0.014591
+        "inputTokens": 6807,
+        "outputTokens": 4754,
+        "costUsd": 0.007066
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-21T20:28:25.523Z",
+  "generatedAt": "2026-12-22T02:31:13.485Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
@@ -1421,18 +1449,24 @@
       "outputTokens": 12478,
       "requests": 3,
       "costUsd": 0.016701
+    },
+    "2026-12-22": {
+      "inputTokens": 8742,
+      "outputTokens": 6320,
+      "requests": 3,
+      "costUsd": 0.009332
     }
   },
   "lastRun": {
-    "inputTokens": 8635,
-    "outputTokens": 12478,
+    "inputTokens": 8742,
+    "outputTokens": 6320,
     "requests": 3,
-    "costUsd": 0.016701
+    "costUsd": 0.009332
   },
   "totalUsage": {
-    "inputTokens": 417491,
-    "outputTokens": 523624,
-    "requests": 114,
-    "costUsd": 0.71185
+    "inputTokens": 426233,
+    "outputTokens": 529944,
+    "requests": 117,
+    "costUsd": 0.721182
   }
 }
