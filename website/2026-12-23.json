@@ -1,0 +1,115 @@
+{
+  "newFiles": [],
+  "modifiedFiles": [
+    {
+      "filename": "Purview/dlp-policy-reference.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "patch": "diff --git a/Purview/dlp-policy-reference.md b/Purview/dlp-policy-reference.md\nindex a9c1dbb..e6c9010 100644\n--- a/Purview/dlp-policy-reference.md\n+++ b/Purview/dlp-policy-reference.md\n@@ -260,7 +260,7 @@ If you choose to include specific distribution groups in Exchange, the DLP polic\n \r\n | Group Type | Membership Type | Supported during Policy Creation | Supported during Rule Evaluation | Notes |\r\n | --- | --- | --- | --- | --- |\r\n-| Non-Mail Enabled Security Groups | Assigned | Yes | No | Enabled for specific customers only |\r\n+| Non-Mail Enabled Security Groups | Assigned | Yes | No |  |\r\n | Non-Mail Enabled Security Groups | Dynamic | Yes | No |  |\r\n | Mail-Enabled Security Groups | Assigned | Yes | Yes |  |\r\n | Distribution Groups | Assigned | Yes | Yes |  |\r\n",
+      "baseCommitSha": "9076031b378761426dd05307daffaeaee2b93d67",
+      "commitSha": "e849ee6501a3d22b5f4dd644308ead8bdf647d2f",
+      "commitMessage": "Mirror Learn: 3 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-23 10:27:24 +0000",
+      "githubUrl": "https://github.com/merill/purview-docs-mirror/blob/main/Purview/dlp-policy-reference.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/purview/dlp-policy-reference",
+      "eventId": "purview-docs:e849ee6501a3d22b5f4dd644308ead8bdf647d2f:modified:Purview/dlp-policy-reference.md",
+      "firstSeenAt": "2026-12-23T14:29:17.077Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "DLP policy reference updates security group guidance",
+        "summary": "The Non-Mail Enabled Security Groups row no longer includes the note “Enabled for specific customers only.” Its other listed values are unchanged.",
+        "adminImpact": "Administrators reviewing DLP policy support details will see updated guidance for this group type.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "Purview/encryption-sensitivity-labels.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "patch": "diff --git a/Purview/encryption-sensitivity-labels.md b/Purview/encryption-sensitivity-labels.md\nindex aa5f66a..02a5ce0 100644\n--- a/Purview/encryption-sensitivity-labels.md\n+++ b/Purview/encryption-sensitivity-labels.md\n@@ -238,7 +238,7 @@ When you assign permissions, you can choose:\n \r\n - Everyone in your organization (all tenant members). This setting excludes guest accounts.\r\n - Any authenticated users. Make sure you understand the requirements and limitations of this setting before selecting it.\r\n-- Any users or security groups (email-enabled or non-email-enabled), distribution groups, or Microsoft 365 groups. The Microsoft 365 group can have static or [dynamic membership](/en-us/azure/active-directory/users-groups-roles/groups-create-rule). **User and group scoping for label publishing supports additional scenarios that aren't supported by Azure Rights Management protection, including non-email-enabled security groups and exclusions. If the label applies protection, these publishing settings don't change who is granted access to the protected content.** You also can't use a [dynamic distribution group](/en-us/Exchange/recipients/dynamic-distribution-groups/dynamic-distribution-groups) because this group type isn't synchronized to Microsoft Entra ID.\r\n+- Any users or security groups (email-enabled), distribution groups, or Microsoft 365 groups. The Microsoft 365 group can have static or [dynamic membership](/en-us/azure/active-directory/users-groups-roles/groups-create-rule). **User and group scoping for label publishing supports additional scenarios that aren't supported by Azure Rights Management protection, including non-email-enabled security groups and exclusions. If the label applies protection, these publishing settings don't change who is granted access to the protected content.** You also can't use a [dynamic distribution group](/en-us/Exchange/recipients/dynamic-distribution-groups/dynamic-distribution-groups) because this group type isn't synchronized to Microsoft Entra ID.\r\n \r\n     Although you can specify groups that contain mail contacts as a convenient method to grant access to multiple people outside your organization, there's currently a known issue with this configuration. For more information, see [Mail contacts in groups have intermittent access to encrypted content](/en-us/office365/troubleshoot/sensitivity-labels/mail-contacts-lose-access-encrypted-content).\r\n - Any email address or domain. Use this option to specify all users in another organization who uses Microsoft Entra ID, by entering any domain name from that organization. You can also use this option for social providers, by entering their domain name such as **gmail.com**, **hotmail.com**, or **outlook.com**.\r\n",
+      "baseCommitSha": "9076031b378761426dd05307daffaeaee2b93d67",
+      "commitSha": "e849ee6501a3d22b5f4dd644308ead8bdf647d2f",
+      "commitMessage": "Mirror Learn: 3 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-23 10:27:24 +0000",
+      "githubUrl": "https://github.com/merill/purview-docs-mirror/blob/main/Purview/encryption-sensitivity-labels.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/purview/encryption-sensitivity-labels",
+      "eventId": "purview-docs:e849ee6501a3d22b5f4dd644308ead8bdf647d2f:modified:Purview/encryption-sensitivity-labels.md",
+      "firstSeenAt": "2026-12-23T14:29:17.092Z",
+      "englishSummary": {
+        "category": "Feature update",
+        "headline": "Label publishing scoping now lists only email-enabled users and security groups",
+        "summary": "The documentation no longer includes non-email-enabled users or security groups among the supported targets for user and group scoping.",
+        "adminImpact": "Administrators should verify that label publishing scopes use email-enabled users or security groups.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "Purview/insider-risk-management-audit-log.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "patch": "diff --git a/Purview/insider-risk-management-audit-log.md b/Purview/insider-risk-management-audit-log.md\nindex db310cc..5c78dcb 100644\n--- a/Purview/insider-risk-management-audit-log.md\n+++ b/Purview/insider-risk-management-audit-log.md\n@@ -72,7 +72,7 @@ Get started with Microsoft Security Copilot to explore new ways to work smarter\n \r\n ## View activity in the insider risk audit log\r\n \r\n-To view feature activity detected for Insider Risk Management, go to the **Insider risk audit log** link in the top-right area of any Insider Risk Management tab. By default, you see the following information displayed for Insider Risk Management activities:\r\n+To view feature activity detected for Insider Risk Management, go to the **Insider risk audit log** link in the left area of any Insider Risk Management tab. By default, you see the following information displayed for Insider Risk Management activities:\r\n \r\n - **Activity:** A description of the identified risk activity taken within the Insider Risk Management solution by a user.\r\n - **Category:** The area or item where the identified risk activity was performed. For example, you see *Policies* as the category when policy change activities were performed.\r\n",
+      "baseCommitSha": "9076031b378761426dd05307daffaeaee2b93d67",
+      "commitSha": "e849ee6501a3d22b5f4dd644308ead8bdf647d2f",
+      "commitMessage": "Mirror Learn: 3 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-23 10:27:24 +0000",
+      "githubUrl": "https://github.com/merill/purview-docs-mirror/blob/main/Purview/insider-risk-management-audit-log.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/purview/insider-risk-management-audit-log",
+      "eventId": "purview-docs:e849ee6501a3d22b5f4dd644308ead8bdf647d2f:modified:Purview/insider-risk-management-audit-log.md",
+      "firstSeenAt": "2026-12-23T14:29:17.101Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "Insider Risk audit log link location updated",
+        "summary": "The documentation now says the Insider risk audit log link is in the left area, rather than the top-right area, of Insider Risk Management tabs.",
+        "adminImpact": "Administrators should look for the audit log link on the left side of Insider Risk Management tabs.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    }
+  ],
+  "deletedFiles": [],
+  "messageCenterItems": [],
+  "summary": {
+    "totalCommits": 1,
+    "totalFiles": 3,
+    "authors": [
+      "github-actions[bot]"
+    ]
+  },
+  "englishSummary": {
+    "overview": "Today's report includes 0 new, 3 updated, and 0 removed Microsoft Purview documentation files across 1 documentation area.",
+    "groups": [
+      {
+        "category": "Doc update",
+        "title": "Microsoft Purview",
+        "summary": "The Non-Mail Enabled Security Groups row no longer includes the note “Enabled for specific customers only.” Its other listed values are unchanged. The documentation no longer includes non-email-enabled users or security groups among the supported targets for user and group scoping. The documentation now says the Insider risk audit log link is in the left area, rather than the top-right area, of Insider Risk Management tabs.",
+        "sourceFiles": [
+          "Purview/dlp-policy-reference.md",
+          "Purview/encryption-sensitivity-labels.md",
+          "Purview/insider-risk-management-audit-log.md"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "category": "Doc update",
+        "headline": "Microsoft Purview",
+        "detail": "The Non-Mail Enabled Security Groups row no longer includes the note “Enabled for specific customers only.” Its other listed values are unchanged. The documentation no longer includes non-email-enabled users or security groups among the supported targets for user and group scoping. The documentation now says the Insider risk audit log link is in the left area, rather than the top-right area, of Insider Risk Management tabs."
+      }
+    ],
+    "generatedBy": "fallback"
+  }
+}
