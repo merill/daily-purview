@@ -909,6 +909,28 @@
         "outputTokens": 1422,
         "costUsd": 0.001956
       }
+    },
+    "2026-12-25": {
+      "headline": "Purview DLP will protect files in Copilot Cowork prompts and web search",
+      "overview": "Microsoft Purview Data Loss Prevention is rolling out protection for files uploaded or referenced in Microsoft Copilot Cowork prompts. DLP policies will block sensitive information types and unlabeled files from processing or web search, with rollout scheduled from January through March 2027.",
+      "adminImpact": "Review and update applicable DLP policies ahead of the rollout, and use simulation mode before enforcing the changes.",
+      "keyChanges": [
+        {
+          "title": "DLP coverage expands to Copilot Cowork file inputs",
+          "detail": "During the January–March 2027 rollout, DLP policies will evaluate files uploaded or referenced in Copilot Cowork prompts and block sensitive information types and unlabeled files from processing or web search.",
+          "product": "Microsoft Purview Data Loss Prevention",
+          "sourceId": "MC1606436"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-25T20:28:41.455Z",
+      "usage": {
+        "inputTokens": 1036,
+        "outputTokens": 668,
+        "costUsd": 0.001009
+      }
     }
   },
   "weeks": {
@@ -1235,49 +1257,49 @@
       }
     },
     "2026-12-21": {
-      "headline": "Sensitivity-label guidance drops non-email-enabled users and groups from scope",
-      "overview": "Information Protection’s encryption sensitivity-label guidance now omits non-email-enabled users and security groups from supported user and group targets. DLP reference tables also changed: managed cloud apps now show Yes, Yes, No rather than Yes, No, No, while a customer-specific note was removed for non-mail-enabled security groups. The remaining updates correct an Insider Risk navigation location and clarify the scope of an eDiscovery direct-export expiration notice.",
-      "adminImpact": "Verify that encryption sensitivity-label publishing scopes use email-enabled users or security groups, and review DLP decisions that rely on the updated managed-cloud-apps support row. Insider Risk administrators should look for the audit-log link on the left side of the tabs. Administrators tracking eDiscovery direct-export expiration should review MC1601732 alongside MC1217141 for the clarified scope.",
+      "headline": "DLP will extend protection to Copilot Cowork prompts and web search",
+      "overview": "The consequential change this week is a planned Microsoft Purview DLP rollout protecting files uploaded or referenced in Microsoft Copilot Cowork prompts, including blocking sensitive information types and unlabeled files from processing or web search. The rollout is scheduled for January through March 2027, while the remaining updates primarily refine policy-reference and administrator-interface guidance.",
+      "adminImpact": "Review and update DLP policies for the Cowork scenario, using simulation mode before enforcement. Also verify that sensitivity-label publishing scopes use email-enabled users or security groups, and update administrator procedures for the revised Insider Risk audit-log location.",
       "keyChanges": [
         {
-          "title": "Encryption sensitivity labels omit non-email-enabled scoping targets",
-          "detail": "The documentation no longer lists non-email-enabled users or security groups among supported targets for user and group scoping. Administrators should verify that label publishing scopes use email-enabled users or security groups.",
+          "title": "DLP protection is coming to Copilot Cowork prompts and web search",
+          "detail": "Microsoft says DLP policies will protect files uploaded or referenced in Copilot Cowork prompts, blocking sensitive information types and unlabeled files from processing or web search. Rollout is planned from January through March 2027; administrators should review policies, update them as needed, and use simulation mode before enforcement.",
+          "product": "Purview",
+          "sourceId": "MC1606436"
+        },
+        {
+          "title": "Sensitivity-label user and group scoping excludes non-email-enabled targets",
+          "detail": "The supported-target guidance no longer lists non-email-enabled users or security groups for user and group scoping. Administrators should verify that publishing scopes use email-enabled users or security groups.",
           "product": "Information Protection",
           "sourceId": "doc-2026-12-23-encryption-sensitivity-labels-02"
         },
         {
-          "title": "DLP managed cloud apps row changes to Yes, Yes, No",
-          "detail": "The Managed cloud apps row in the DLP Policy Reference now shows Yes, Yes, No instead of Yes, No, No. Use the revised support status when evaluating managed cloud apps for DLP policies.",
+          "title": "DLP policy reference changes the managed cloud apps support row",
+          "detail": "The Managed cloud apps row now shows “Yes, Yes, No,” replacing “Yes, No, No.” Review this updated support status when evaluating managed cloud apps for DLP policies.",
           "product": "Data Loss Prevention",
           "sourceId": "doc-2026-12-22-dlp-policy-reference-01"
         },
         {
-          "title": "DLP removes the customer-specific note for non-mail-enabled groups",
-          "detail": "The Non-Mail Enabled Security Groups row no longer includes the note “Enabled for specific customers only.” Its other listed values are unchanged, updating the reference guidance for this group type.",
-          "product": "Data Loss Prevention",
-          "sourceId": "doc-2026-12-23-dlp-policy-reference-01"
-        },
-        {
-          "title": "Insider Risk audit-log guidance moves the link to the left",
-          "detail": "The Insider Risk Management Audit Log documentation now places the audit-log link in the left area rather than the top-right area of Insider Risk Management tabs. Administrators following the procedure should look on the left.",
+          "title": "Insider Risk audit-log link is documented on the left side of tabs",
+          "detail": "The guidance now places the Insider risk audit log link in the left area of Insider Risk Management tabs instead of the top-right area. Administrator procedures and navigation instructions should reflect the revised location.",
           "product": "Insider Risk",
           "sourceId": "doc-2026-12-23-insider-risk-management-audit-log-03"
         },
         {
-          "title": "Message Center clarifies the scope of eDiscovery direct-export expiration",
-          "detail": "MC1601732 clarifies the scope of the direct-export expiration described in MC1217141, “Microsoft Purview eDiscovery | Direct export expiration change,” published January 13, 2026. The supplied notice does not state the detailed scope, so administrators should read it alongside the earlier message.",
-          "product": "Purview",
-          "sourceId": "MC1601732"
+          "title": "DLP guidance removes a customer-specific note for non-mail-enabled groups",
+          "detail": "The Non-Mail Enabled Security Groups row no longer carries the note “Enabled for specific customers only”; its other listed values are unchanged. This updates the policy-reference guidance for administrators reviewing that group type.",
+          "product": "Data Loss Prevention",
+          "sourceId": "doc-2026-12-23-dlp-policy-reference-01"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-23T14:29:24.507Z",
+      "generatedAt": "2026-12-25T20:28:41.455Z",
       "usage": {
-        "inputTokens": 1270,
-        "outputTokens": 2656,
-        "costUsd": 0.003441
+        "inputTokens": 1401,
+        "outputTokens": 1081,
+        "costUsd": 0.001577
       }
     }
   },
@@ -1329,71 +1351,59 @@
       }
     },
     "2026-12": {
-      "headline": "Purview pairs approval-gated hard deletes with a DSPM classic retirement deadline",
-      "overview": "December’s strongest Purview changes combine a controlled deletion path with a fixed DSPM migration cutoff. Data Lifecycle Management is rolling out priority cleanup for hard-deleting selected OneDrive and SharePoint content even when retention policies apply, subject to required eDiscovery approval. DSPM classic and DSPM for AI classic retire by the end of January 2027. Communication Compliance has lost Security Copilot contextual summaries, while Endpoint DLP and adaptive scopes are moving toward more explicit targeting.",
-      "adminImpact": "Schedule migration from DSPM classic experiences before the end-of-January 2027 deadline. If using priority cleanup, preserve the required eDiscovery approval step. Communication Compliance owners should tell reviewers that Security Copilot summaries can no longer be generated and update related guidance. Before the Endpoint DLP rollout, define audited users or groups and deploy anti-malware client 4.18.26060 or later. Review adaptive scopes that depend on inactive or soft-deleted identities, which will require explicit inclusion; the notice says no immediate action is required.",
+      "headline": "Purview advances approval-gated hard deletes and Cowork DLP as DSPM classic nears retirement",
+      "overview": "December’s consequential Purview changes span a live compliance behavior, a retirement deadline, and several scheduled rollouts. Data Lifecycle Management is rolling out an approval-gated hard-delete workflow for selected OneDrive and SharePoint content; DSPM classic retires at the end of January 2027; and DLP will extend controls to files in Copilot Cowork prompts and web search from January through March 2027. Communication Compliance’s Security Copilot summaries are already off, while adaptive scopes are moving to active recipients and site owners by default. The Learn updates were otherwise largely maintenance or implementation guidance, with notable clarifications on MP4 label support and SensitiveType search coverage.",
+      "adminImpact": "Prioritize migration off DSPM classic and DSPM for AI classic before the end-of-January 2027 retirement. Build the required eDiscovery approval into any Data Lifecycle Management priority-cleanup process. Prepare Cowork DLP policies and simulation-mode testing for the January–March 2027 rollout. Update reviewer guidance for the removed Communication Compliance summaries; Microsoft says no administrator action is required for that switch-off. Review adaptive-scope queries where inactive or soft-deleted recipients or site owners must remain included. For the documentation clarifications, verify MP4 support when label inheritance to recordings or transcripts is required, and interpret Exchange Online and Teams SensitiveType search results within the stated limitation.",
       "keyChanges": [
         {
-          "title": "Priority cleanup can hard-delete selected OneDrive and SharePoint files",
-          "detail": "The Data Lifecycle Management workflow can hard-delete specific OneDrive and SharePoint content even when retention policies apply. Rollout runs from mid-August 2026 through February 2027, and every deletion requires eDiscovery approval.",
-          "product": "Data Lifecycle Management",
+          "title": "Priority cleanup adds an approval-gated hard-delete path",
+          "detail": "Data Lifecycle Management’s priority cleanup workflow is rolling out from mid-August 2026 through February 2027. It lets administrators hard-delete selected OneDrive and SharePoint content even when retention policies apply, subject to required eDiscovery approval and controlled review.",
+          "product": "Purview Data Lifecycle Management",
           "sourceId": "MC1261587"
         },
         {
-          "title": "DSPM classic experiences retire at the end of January 2027",
-          "detail": "DSPM classic and DSPM for AI classic are being consolidated into the current DSPM experience, which provides centralized posture management, reporting, and investigation capabilities. Organizations using the classic experiences must transition their workflows before the retirement deadline.",
-          "product": "Data Security Posture Management (DSPM)",
+          "title": "DSPM classic and DSPM for AI classic retire by January 2027",
+          "detail": "Microsoft is retiring both classic experiences by the end of January 2027 and consolidating their capabilities into the current DSPM experience for centralized posture management, reporting, and investigation. Classic workflows must be transitioned before the deadline.",
+          "product": "DSPM",
           "sourceId": "MC1481315"
         },
         {
-          "title": "Communication Compliance disables Security Copilot contextual summaries",
-          "detail": "The contextual summarization capability was turned off by early December to address content-provenance requirements. Reviewers can no longer generate these summaries, but existing Communication Compliance review workflows continue.",
+          "title": "Cowork DLP will block sensitive or unlabeled files from processing",
+          "detail": "A January–March 2027 rollout will extend Purview DLP to files uploaded or referenced in Microsoft Copilot Cowork prompts. Policies will block sensitive information types and unlabeled files from processing or web search; administrators should review policies and use simulation mode before enforcement.",
+          "product": "Data Loss Prevention",
+          "sourceId": "MC1606436"
+        },
+        {
+          "title": "Communication Compliance turns off Security Copilot contextual summaries",
+          "detail": "The change completed by early December 2026 to address content-provenance requirements. Reviewers can no longer generate Security Copilot contextual summaries, but existing Communication Compliance review workflows continue.",
           "product": "Communication Compliance",
           "sourceId": "MC1593030"
         },
         {
-          "title": "Endpoint DLP will make just-in-time auditing explicitly scoped",
-          "detail": "Beginning in late April 2027, administrators will need to specify which users or groups are audited under Just-in-time protection. The rollout also requires anti-malware client version 4.18.26060 or later.",
-          "product": "Endpoint Data Loss Prevention",
-          "sourceId": "MC1387575"
-        },
-        {
-          "title": "Adaptive scopes will evaluate active identities by default",
-          "detail": "Adaptive scopes are being updated to evaluate only active recipients and site owners by default. Administrators can explicitly include inactive or soft-deleted identities, and queries will support ISO 8601 durations.",
-          "product": "Microsoft Purview adaptive scopes",
+          "title": "Adaptive scopes default to active recipients and site owners",
+          "detail": "The December 2026 update makes active recipients and site owners the default evaluation set. Administrators can explicitly include inactive or soft-deleted objects, and adaptive-scope queries now support ISO 8601 durations; Microsoft says no immediate action is required.",
+          "product": "Purview Adaptive Scopes",
           "sourceId": "MC1450128"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-23T14:29:24.507Z",
+      "generatedAt": "2026-12-25T20:28:41.455Z",
       "usage": {
-        "inputTokens": 6760,
-        "outputTokens": 5266,
-        "costUsd": 0.007671
+        "inputTokens": 6737,
+        "outputTokens": 7698,
+        "costUsd": 0.010585
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-23T14:29:24.507Z",
+  "generatedAt": "2026-12-25T20:28:41.455Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
   },
   "usageByDay": {
-    "2026-11-18": {
-      "inputTokens": 21849,
-      "outputTokens": 28049,
-      "requests": 6,
-      "costUsd": 0.038029
-    },
-    "2026-11-19": {
-      "inputTokens": 10701,
-      "outputTokens": 10493,
-      "requests": 3,
-      "costUsd": 0.014732
-    },
     "2026-11-20": {
       "inputTokens": 10820,
       "outputTokens": 17214,
@@ -1507,18 +1517,24 @@
       "outputTokens": 9344,
       "requests": 3,
       "costUsd": 0.013068
+    },
+    "2026-12-25": {
+      "inputTokens": 9174,
+      "outputTokens": 9447,
+      "requests": 3,
+      "costUsd": 0.013171
     }
   },
   "lastRun": {
-    "inputTokens": 9278,
-    "outputTokens": 9344,
+    "inputTokens": 9174,
+    "outputTokens": 9447,
     "requests": 3,
-    "costUsd": 0.013068
+    "costUsd": 0.013171
   },
   "totalUsage": {
-    "inputTokens": 435511,
-    "outputTokens": 539288,
-    "requests": 120,
-    "costUsd": 0.73425
+    "inputTokens": 444685,
+    "outputTokens": 548735,
+    "requests": 123,
+    "costUsd": 0.747421
   }
 }
