@@ -1,0 +1,61 @@
+{
+  "newFiles": [],
+  "modifiedFiles": [
+    {
+      "filename": "Purview/audit-log-activities.md",
+      "status": "modified",
+      "additions": 12,
+      "deletions": 6,
+      "changes": 18,
+      "patch": "diff --git a/Purview/audit-log-activities.md b/Purview/audit-log-activities.md\nindex 4573d7e..e5095e7 100644\n--- a/Purview/audit-log-activities.md\n+++ b/Purview/audit-log-activities.md\n@@ -11,7 +11,7 @@ ms.author: nickrob\n breadcrumb_path: /purview/breadcrumb/toc.json\n feedback_system: Standard\n f1.keywords: NOCSH\n-ms.date: 2026-11-03T00:00:00Z\n+ms.date: 2026-12-27T00:00:00Z\n audience: Admin\n ms.topic: reference\n ms.service: purview\n@@ -1193,16 +1193,22 @@ The following table lists automation activities for Microsoft Defender XDR recor\n \r\n | Friendly name | Operation | Description |\r\n | --- | --- | --- |\r\n-| Created a generated playbook | GeneratedPlaybookCreated | A user created a generated playbook. |\r\n+| Triggered an action or a playbook | ActionTriggered | Microsoft Defender XDR accepted a request to run an action, a generated playbook, or an Azure Logic Apps playbook. This event doesn't indicate successful execution. |\r\n+| Approved an action | ActionApproved | A user approved a pending request to run an action. |\r\n+| Rejected an action | ActionRejected | A user rejected a pending request to run an action. |\r\n | Created an automation rule | AutomationRuleCreated | A user created an automation rule. |\r\n-| Deactivated a generated playbook | GeneratedPlaybookInactive | A user deactivated a generated playbook. |\r\n+| Edited an automation rule | AutomationRuleEdited | A user edited an automation rule. |\r\n+| Activated an automation rule | AutomationRuleActivated | A user activated an automation rule. |\r\n | Deactivated an automation rule | AutomationRuleInactive | A user deactivated an automation rule. |\r\n+| Removed an automation rule | AutomationRuleRemoved | A user removed an automation rule. |\r\n+| Created a generated playbook | GeneratedPlaybookCreated | A user created a generated playbook. |\r\n | Edited a generated playbook | GeneratedPlaybookEdited | A user edited a generated playbook. |\r\n-| Edited an automation rule | AutomationRuleEdited | A user edited an automation rule. |\r\n | Activated a generated playbook | GeneratedPlaybookActivated | A user activated a generated playbook. |\r\n-| Activated an automation rule | AutomationRuleActivated | A user activated an automation rule. |\r\n+| Deactivated a generated playbook | GeneratedPlaybookInactive | A user deactivated a generated playbook. |\r\n | Removed a generated playbook | GeneratedPlaybookRemoved | A user removed a generated playbook. |\r\n-| Removed an automation rule | AutomationRuleRemoved | A user removed an automation rule. |\r\n+| Created an integration | IntegrationCreated | A user created an integration. |\r\n+| Edited an integration | IntegrationEdited | A user edited an integration. |\r\n+| Removed an integration | IntegrationRemoved | A user removed an integration. |\r\n \r\n ## Microsoft Defender XDR case management activities\r\n \r\n",
+      "baseCommitSha": "e849ee6501a3d22b5f4dd644308ead8bdf647d2f",
+      "commitSha": "5edf9e09a6cbf9460218cf2436d8499cac48504d",
+      "commitMessage": "Mirror Learn: 1 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-27 16:25:41 +0000",
+      "githubUrl": "https://github.com/merill/purview-docs-mirror/blob/main/Purview/audit-log-activities.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/purview/audit-log-activities",
+      "eventId": "purview-docs:5edf9e09a6cbf9460218cf2436d8499cac48504d:modified:Purview/audit-log-activities.md",
+      "firstSeenAt": "2026-12-27T20:28:46.360Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "Audit activity list adds action and integration events",
+        "summary": "The audit activity documentation now lists action triggered, approved, and rejected events, plus integration creation, editing, and removal events. Automation rule and generated playbook entries were reorganized.",
+        "adminImpact": "When reviewing audit logs, administrators should recognize these event names. ActionTriggered indicates an accepted request, not successful execution.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    }
+  ],
+  "deletedFiles": [],
+  "messageCenterItems": [],
+  "summary": {
+    "totalCommits": 1,
+    "totalFiles": 1,
+    "authors": [
+      "github-actions[bot]"
+    ]
+  },
+  "englishSummary": {
+    "overview": "Today's report includes 0 new, 1 updated, and 0 removed Microsoft Purview documentation files across 1 documentation area.",
+    "groups": [
+      {
+        "category": "Doc update",
+        "title": "Microsoft Purview",
+        "summary": "The audit activity documentation now lists action triggered, approved, and rejected events, plus integration creation, editing, and removal events. Automation rule and generated playbook entries were reorganized.",
+        "sourceFiles": [
+          "Purview/audit-log-activities.md"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "category": "Doc update",
+        "headline": "Microsoft Purview",
+        "detail": "The audit activity documentation now lists action triggered, approved, and rejected events, plus integration creation, editing, and removal events. Automation rule and generated playbook entries were reorganized."
+      }
+    ],
+    "generatedBy": "fallback"
+  }
+}
