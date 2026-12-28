@@ -1,0 +1,61 @@
+{
+  "newFiles": [],
+  "modifiedFiles": [
+    {
+      "filename": "Purview/enable-autoexpanding-archiving.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 4,
+      "changes": 5,
+      "patch": "diff --git a/Purview/enable-autoexpanding-archiving.md b/Purview/enable-autoexpanding-archiving.md\nindex 8501882..16316cb 100644\n--- a/Purview/enable-autoexpanding-archiving.md\n+++ b/Purview/enable-autoexpanding-archiving.md\n@@ -26,7 +26,7 @@ ms.assetid: e2a789f2-9962-4960-9fd4-a00aa063559e\n ms.custom:\n - seo-marvel-apr2020\n - sfi-ga-nochange\n-- msecd-doc-authoring-1030\n+- msecd-doc-authoring-1033\n document_id: e0c30e53-4e1e-cd3d-5f85-5477bab31eb3\n document_version_independent_id: e0c30e53-4e1e-cd3d-5f85-5477bab31eb3\n original_content_git_url: https://github.com/MicrosoftDocs/Purview-pr/blob/live/Purview/enable-autoexpanding-archiving.md\n@@ -77,9 +77,6 @@ If auto-expanding archiving is already enabled, no additional configuration or p\n \r\n     - After you turn on auto-expanding archiving for your organization or for a specific user, it can't be turned off.\r\n     - Administrators can't adjust the storage quota for auto-expanding archiving.\r\n-    - Auto-expanding archiving prevents you from recovering or restoring an [inactive mailbox](inactive-mailboxes-in-office-365#what-are-inactive-mailboxes). This means if you enable auto-expanding archiving for a mailbox, and the mailbox becomes inactive in the future, you won't be able to [recover the inactive mailbox](recover-an-inactive-mailbox) or [restore it](restore-an-inactive-mailbox).\r\n-\r\n-        After you enable auto-expanding archiving for an inactive mailbox, the only way to recover data is by using the content search tool in the Microsoft Purview portal to export the data from the mailbox and import to another mailbox. For more information, see the [Inactive mailboxes and auto-expanding archives](inactive-mailboxes-in-office-365#inactive-mailboxes-and-auto-expanding-archives).\r\n - To enable auto-expanding archiving, you must be a global administrator in your organization or a member of the Organization Management role group in your Exchange Online organization. Alternately, to enable auto-expanding archiving for specific users, you must be a member of a role group that includes the Mail Recipients role.\r\n - A user's mailbox must already be [enabled for archive](enable-archive-mailboxes) before you can enable auto-expanding archiving.\r\n - After you turn on auto-expanding archiving, an archive mailbox is converted to an auto-expanding archive when the archive mailbox (including the Recoverable Items folder) reaches 90 GB. It can take up to 30 days for the additional storage space to be provisioned.\r\n",
+      "baseCommitSha": "5edf9e09a6cbf9460218cf2436d8499cac48504d",
+      "commitSha": "55fbfdaec963905236457f80b81ab4423aa33dce",
+      "commitMessage": "Mirror Learn: 1 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-28 10:26:09 +0000",
+      "githubUrl": "https://github.com/merill/purview-docs-mirror/blob/main/Purview/enable-autoexpanding-archiving.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/purview/enable-autoexpanding-archiving",
+      "eventId": "purview-docs:55fbfdaec963905236457f80b81ab4423aa33dce:modified:Purview/enable-autoexpanding-archiving.md",
+      "firstSeenAt": "2026-12-28T14:29:04.623Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "Inactive mailbox guidance removed from auto-expanding archiving article",
+        "summary": "The article no longer includes statements about being unable to recover or restore a mailbox that becomes inactive after auto-expanding archiving is enabled, or the documented content-search export and import workaround. Authoring metadata was also updated.",
+        "adminImpact": "Administrators will see different guidance when reviewing inactive mailbox recovery and restoration scenarios.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    }
+  ],
+  "deletedFiles": [],
+  "messageCenterItems": [],
+  "summary": {
+    "totalCommits": 1,
+    "totalFiles": 1,
+    "authors": [
+      "github-actions[bot]"
+    ]
+  },
+  "englishSummary": {
+    "overview": "Today's report includes 0 new, 1 updated, and 0 removed Microsoft Purview documentation files across 1 documentation area.",
+    "groups": [
+      {
+        "category": "Doc update",
+        "title": "Microsoft Purview",
+        "summary": "The article no longer includes statements about being unable to recover or restore a mailbox that becomes inactive after auto-expanding archiving is enabled, or the documented content-search export and import workaround. Authoring metadata was also updated.",
+        "sourceFiles": [
+          "Purview/enable-autoexpanding-archiving.md"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "category": "Doc update",
+        "headline": "Microsoft Purview",
+        "detail": "The article no longer includes statements about being unable to recover or restore a mailbox that becomes inactive after auto-expanding archiving is enabled, or the documented content-search export and import workaround. Authoring metadata was also updated."
+      }
+    ],
+    "generatedBy": "fallback"
+  }
+}
