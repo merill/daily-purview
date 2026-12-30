@@ -975,6 +975,28 @@
         "outputTokens": 710,
         "costUsd": 0.001057
       }
+    },
+    "2026-12-30": {
+      "headline": "Retention cmdlets guidance specifies Exchange PowerShell 3.9.0 and session setup",
+      "overview": "The Data Lifecycle Retention Cmdlets guidance specifies Exchange Online PowerShell module 3.9.0 or later and the EnableSearchOnlySession switch. It also states that app-only authentication is unsupported and documents a separate version requirement for existing app-only automations.",
+      "adminImpact": "Administrators running retention cmdlets should update their module and connection configuration to avoid connection errors, then review existing app-only automations against the separately documented version requirement.",
+      "keyChanges": [
+        {
+          "title": "Retention cmdlet prerequisites are spelled out",
+          "detail": "The updated guidance names Exchange Online PowerShell module 3.9.0 or later and the EnableSearchOnlySession switch. It also identifies app-only authentication as unsupported and provides separate version guidance for existing app-only automations.",
+          "product": "Data Lifecycle",
+          "sourceId": "doc-2026-12-30-retention-cmdlets-01"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-30T20:28:44.496Z",
+      "usage": {
+        "inputTokens": 1034,
+        "outputTokens": 1079,
+        "costUsd": 0.001502
+      }
     }
   },
   "weeks": {
@@ -1347,13 +1369,19 @@
       }
     },
     "2026-12-28": {
-      "headline": "Autoexpanding archiving guidance drops inactive-mailbox recovery limits and workaround",
-      "overview": "The Enable Autoexpanding Archiving article was updated to remove statements about being unable to recover or restore a mailbox that becomes inactive after auto-expanding archiving is enabled. It also removes the documented content-search export and import workaround; authoring metadata changed as well.",
-      "adminImpact": "Administrators reviewing inactive mailbox recovery and restoration scenarios will see different guidance in the article, including no longer seeing the previously documented limitation or workaround.",
+      "headline": "Retention cmdlet guidance specifies Exchange Online PowerShell 3.9.0, EnableSearchOnlySession",
+      "overview": "The period produced two Data Lifecycle documentation updates. The most consequential change tightens the documented connection requirements for retention cmdlets, while the autoexpanding archiving article removes earlier inactive-mailbox recovery and restoration guidance, including a content-search workaround.",
+      "adminImpact": "Administrators running retention cmdlets must use Exchange Online PowerShell module 3.9.0 or later and configure the EnableSearchOnlySession switch to avoid connection errors. App-only authentication is documented as unsupported, and existing app-only automations should be reviewed against the separate version requirement. Administrators assessing inactive mailbox recovery after auto-expanding archiving is enabled will encounter different guidance and should not rely on the removed statements or workaround.",
       "keyChanges": [
         {
-          "title": "Inactive-mailbox recovery guidance was revised",
-          "detail": "The article no longer includes statements that an inactive mailbox affected by auto-expanding archiving cannot be recovered or restored, nor the content-search export-and-import workaround. The change updates the guidance presented to administrators; it does not specify a replacement procedure.",
+          "title": "Retention Cmdlets",
+          "detail": "The updated guidance specifies Exchange Online PowerShell module 3.9.0 or later and the EnableSearchOnlySession switch. It states that app-only authentication is unsupported and provides separate version guidance for existing app-only automations.",
+          "product": "Data Lifecycle",
+          "sourceId": "doc-2026-12-30-retention-cmdlets-01"
+        },
+        {
+          "title": "Enable Autoexpanding Archiving",
+          "detail": "The article no longer includes statements that an inactive mailbox cannot be recovered or restored after auto-expanding archiving is enabled. It also removes the documented content-search export and import workaround for that scenario.",
           "product": "Data Lifecycle",
           "sourceId": "doc-2026-12-28-enable-autoexpanding-archiving-01"
         }
@@ -1361,11 +1389,11 @@
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-28T14:29:12.953Z",
+      "generatedAt": "2026-12-30T20:28:44.496Z",
       "usage": {
-        "inputTokens": 840,
-        "outputTokens": 724,
-        "costUsd": 0.001037
+        "inputTokens": 974,
+        "outputTokens": 1692,
+        "costUsd": 0.002225
       }
     }
   },
@@ -1417,65 +1445,59 @@
       }
     },
     "2026-12": {
-      "headline": "DSPM classic retires by January 2027 as Cowork DLP protection rolls out",
-      "overview": "December's strongest Purview signals were a fixed DSPM migration deadline, a Communication Compliance capability being turned off, and controls scheduled for the next quarter. DSPM classic and DSPM for AI classic retire by the end of January 2027; Security Copilot contextual summaries in Communication Compliance were turned off by early December; Cowork DLP protection is scheduled for January through March 2027; and priority cleanup is rolling out for approval-gated hard deletes under retention. Adaptive scopes also change their default evaluation to active recipients and site owners. The 48 documentation updates were often metadata or formatting work, but notable operational guidance covered disabled-by-default MP4 support, revised sensitivity-label scope guidance, and documented eDiscovery search limitations.",
-      "adminImpact": "Prioritize moving classic DSPM workflows before the end of January 2027 and tell Communication Compliance reviewers that contextual summaries are unavailable. For Cowork, review and update DLP policies and use simulation mode before enforcement during the January–March rollout. Use the required eDiscovery approval for priority cleanup, and review adaptive-scope queries if inactive or soft-deleted identities must remain in scope. Also verify that MP4 support is enabled where labeled recordings are in scope, use email-enabled users or security groups for sensitivity-label scoping, and account for SensitiveType searches not supporting Exchange Online or Teams content.",
+      "headline": "Purview’s priority cleanup enables approved hard deletes as DSPM classic nears retirement",
+      "overview": "December’s clearest administrator signals are a controlled hard-delete path for retention-protected OneDrive and SharePoint content and an end-of-January 2027 retirement for DSPM classic. Communication Compliance has already lost Security Copilot contextual summaries, while DLP protection for files in Copilot Cowork prompts and web-search processing is scheduled for January–March 2027. Much of the remaining activity was targeted documentation guidance, with new retention-cmdlet requirements standing out for automation owners.",
+      "adminImpact": "Prioritize migration from DSPM classic and DSPM for AI classic before the end-of-January 2027 retirement. If adopting priority cleanup, account for the required eDiscovery approval. Inform Communication Compliance reviewers that contextual summaries are unavailable and update internal guidance. Review DLP policies ahead of the Cowork rollout and use simulation before enforcement. For retention automation, use Exchange Online PowerShell module 3.9.0 or later, configure EnableSearchOnlySession, and review existing app-only connections against the updated requirements.",
       "keyChanges": [
         {
-          "title": "Classic DSPM experiences have a fixed end-of-January 2027 retirement",
-          "detail": "Microsoft is retiring DSPM classic and DSPM for AI classic by the end of January 2027 and consolidating capabilities into a single current DSPM experience with centralized posture management, reporting, and investigation. Organizations using either classic experience need to move their workflows to the current experience.",
-          "product": "DSPM",
-          "sourceId": "MC1481315"
-        },
-        {
-          "title": "Communication Compliance reviewers lose Security Copilot contextual summaries",
-          "detail": "Security Copilot contextual summarization in Purview Communication Compliance was turned off by early December 2026 to address content provenance requirements. Reviewers can no longer generate these summaries, but existing review workflows continue.",
-          "product": "Communication Compliance",
-          "sourceId": "MC1593030"
-        },
-        {
-          "title": "DLP will block sensitive or unlabeled files in Copilot Cowork processing",
-          "detail": "DLP policies will protect files uploaded or referenced in Copilot Cowork prompts, blocking sensitive information types and unlabeled files from processing or web search. Rollout is scheduled for January through March 2027; administrators are told to review and update policies and use simulation mode before enforcement.",
-          "product": "Data Loss Prevention",
-          "sourceId": "MC1606436"
-        },
-        {
-          "title": "Priority cleanup adds approval-gated hard deletes under retention",
-          "detail": "Data Lifecycle Management's priority cleanup workflow can hard-delete selected OneDrive and SharePoint content even when retention policies apply, but requires eDiscovery approval. The rollout runs from mid-August 2026 through February 2027.",
+          "title": "Priority cleanup creates an approval-gated hard-delete path",
+          "detail": "Microsoft Purview Data Lifecycle Management is rolling out a workflow from mid-August 2026 through February 2027 that can hard-delete selected OneDrive and SharePoint content even when retention policies apply. The operation requires eDiscovery approval, so administrators adopting it must account for the controlled review process.",
           "product": "Data Lifecycle Management",
           "sourceId": "MC1261587"
         },
         {
-          "title": "Adaptive scopes default to active recipients and site owners",
-          "detail": "The updated adaptive-scope behavior evaluates only active recipients and site owners by default; administrators can explicitly include inactive or soft-deleted identities. The change also adds ISO 8601 durations in queries and starts rolling out in December 2026. Microsoft says no immediate action is required.",
-          "product": "Purview Adaptive Scopes",
-          "sourceId": "MC1450128"
+          "title": "DSPM classic retirement sets an end-of-January migration deadline",
+          "detail": "DSPM classic and DSPM for AI classic will retire by the end of January 2027 as capabilities move into a single current DSPM experience with centralized posture management, reporting, and investigation features. Organizations using the classic experiences need to transition their workflows before retirement.",
+          "product": "Data Security Posture Management",
+          "sourceId": "MC1481315"
+        },
+        {
+          "title": "Communication Compliance loses Security Copilot contextual summaries",
+          "detail": "Security Copilot contextual summarization in Microsoft Purview Communication Compliance was turned off by early December 2026 to address content-provenance requirements. Reviewers can continue existing review workflows, but they can no longer generate these summaries; reviewer guidance should be updated accordingly.",
+          "product": "Communication Compliance",
+          "sourceId": "MC1593030"
+        },
+        {
+          "title": "DLP protection is extending to files in Copilot Cowork prompts",
+          "detail": "A January–March 2027 rollout will apply Microsoft Purview DLP protection to files uploaded or referenced in Microsoft Copilot Cowork prompts, blocking sensitive information types and unlabeled files from processing or web search. Administrators should review affected policies and use simulation mode before enforcement.",
+          "product": "Data Loss Prevention",
+          "sourceId": "MC1606436"
+        },
+        {
+          "title": "Retention cmdlet guidance adds explicit PowerShell and authentication requirements",
+          "detail": "The Retention Cmdlets guidance now specifies Exchange Online PowerShell module 3.9.0 or later and the EnableSearchOnlySession switch. It also documents app-only authentication as unsupported and gives a separate version requirement for existing app-only automations, so administrators should review connection configurations before running these cmdlets.",
+          "product": "Data Lifecycle Management",
+          "sourceId": "doc-2026-12-30-retention-cmdlets-01"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-28T14:29:12.953Z",
+      "generatedAt": "2026-12-30T20:28:44.496Z",
       "usage": {
-        "inputTokens": 6888,
-        "outputTokens": 6353,
-        "costUsd": 0.009001
+        "inputTokens": 6959,
+        "outputTokens": 4310,
+        "costUsd": 0.006564
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-28T14:29:12.953Z",
+  "generatedAt": "2026-12-30T20:28:44.496Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
   },
   "usageByDay": {
-    "2026-11-24": {
-      "inputTokens": 29981,
-      "outputTokens": 55083,
-      "requests": 9,
-      "costUsd": 0.072096
-    },
     "2026-11-25": {
       "inputTokens": 22615,
       "outputTokens": 30105,
@@ -1589,18 +1611,24 @@
       "outputTokens": 7787,
       "requests": 3,
       "costUsd": 0.011095
+    },
+    "2026-12-30": {
+      "inputTokens": 8967,
+      "outputTokens": 7081,
+      "requests": 3,
+      "costUsd": 0.010291
     }
   },
   "lastRun": {
-    "inputTokens": 8752,
-    "outputTokens": 7787,
+    "inputTokens": 8967,
+    "outputTokens": 7081,
     "requests": 3,
-    "costUsd": 0.011095
+    "costUsd": 0.010291
   },
   "totalUsage": {
-    "inputTokens": 462760,
-    "outputTokens": 566644,
-    "requests": 129,
-    "costUsd": 0.772527
+    "inputTokens": 471727,
+    "outputTokens": 573725,
+    "requests": 132,
+    "costUsd": 0.782818
   }
 }

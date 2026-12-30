@@ -1,0 +1,61 @@
+{
+  "newFiles": [],
+  "modifiedFiles": [
+    {
+      "filename": "Purview/retention-cmdlets.md",
+      "status": "modified",
+      "additions": 15,
+      "deletions": 0,
+      "changes": 15,
+      "patch": "diff --git a/Purview/retention-cmdlets.md b/Purview/retention-cmdlets.md\nindex 93b5945..293bfc2 100644\n--- a/Purview/retention-cmdlets.md\n+++ b/Purview/retention-cmdlets.md\n@@ -16,6 +16,8 @@ audience: Admin\n ms.topic: reference\n ms.service: purview\n ms.subservice: purview-data-lifecycle-management\n+ms.custom: msecd-doc-authoring-1033\n+ai-usage: ai-assisted\n ms.collection:\n - purview-compliance\n - SPO_Content\n@@ -44,6 +46,19 @@ Use the following sections to identify the main PowerShell cmdlets that are avai\n \r\n Before you use these cmdlets, you must first [connect to Security & Compliance PowerShell](/en-us/powershell/exchange/connect-to-scc-powershell).\r\n \r\n+Note\r\n+\r\n+If you plan on running retention cmdlets, the connection must meet the following requirements:\r\n+\r\n+- Version 3.9.0 (August 2025) or later of the Exchange Online PowerShell module.\r\n+- The connect command must include the *EnableSearchOnlySession* switch.\r\n+\r\n+If your Security & Compliance PowerShell connection doesn't meet these requirements, you receive the following error when you try to run retention cmdlets:\r\n+\r\n+`Please close the current PowerShell session and open a new session using Connect-IPPSSession with the -EnableSearchOnlySession flag. This requires using ExchangeOnlineManagement v3.9.0 or higher.`\r\n+\r\n+The minimum module version 3.9.0 described in this section applies to connections that use interactive sign-in. App-only authentication for retention cmdlets is unsupported. For existing app-only automations that continue to use this configuration, use module version 3.10.1 or later and include the *EnableSearchOnlySession* switch.\r\n+\r\n In the descriptions that follow, a policy for retention can refer to a retention policy (no labels), or a retention label policy. Each policy defines whether it's static or adaptive and the locations for the policy to be applied.\r\n \r\n When you use retention policies, the policy requires one rule to complete the configuration, for example, a rule that defines the retention settings, such as retain for five years and then delete.\r\n",
+      "baseCommitSha": "55fbfdaec963905236457f80b81ab4423aa33dce",
+      "commitSha": "a3ee746bcb0ad17213fec7f289d8b0e501da8917",
+      "commitMessage": "Mirror Learn: 1 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-30 16:25:47 +0000",
+      "githubUrl": "https://github.com/merill/purview-docs-mirror/blob/main/Purview/retention-cmdlets.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/purview/retention-cmdlets",
+      "eventId": "purview-docs:a3ee746bcb0ad17213fec7f289d8b0e501da8917:modified:Purview/retention-cmdlets.md",
+      "firstSeenAt": "2026-12-30T20:28:36.481Z",
+      "englishSummary": {
+        "category": "Feature update",
+        "headline": "Retention cmdlets now require updated PowerShell connection prerequisites",
+        "summary": "The documentation specifies Exchange Online PowerShell module 3.9.0 or later and the EnableSearchOnlySession switch. It also states that app-only authentication is unsupported and gives a separate version requirement for existing app-only automations.",
+        "adminImpact": "Administrators running retention cmdlets must update their module and connection configuration to avoid connection errors; review existing app-only automations against the documented requirements.",
+        "actionRequired": true,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    }
+  ],
+  "deletedFiles": [],
+  "messageCenterItems": [],
+  "summary": {
+    "totalCommits": 1,
+    "totalFiles": 1,
+    "authors": [
+      "github-actions[bot]"
+    ]
+  },
+  "englishSummary": {
+    "overview": "Today's report includes 0 new, 1 updated, and 0 removed Microsoft Purview documentation files across 1 documentation area.",
+    "groups": [
+      {
+        "category": "Feature update",
+        "title": "Microsoft Purview",
+        "summary": "The documentation specifies Exchange Online PowerShell module 3.9.0 or later and the EnableSearchOnlySession switch. It also states that app-only authentication is unsupported and gives a separate version requirement for existing app-only automations.",
+        "sourceFiles": [
+          "Purview/retention-cmdlets.md"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "category": "Feature update",
+        "headline": "Microsoft Purview",
+        "detail": "The documentation specifies Exchange Online PowerShell module 3.9.0 or later and the EnableSearchOnlySession switch. It also states that app-only authentication is unsupported and gives a separate version requirement for existing app-only automations."
+      }
+    ],
+    "generatedBy": "fallback"
+  }
+}
